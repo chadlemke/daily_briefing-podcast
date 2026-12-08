@@ -16,7 +16,7 @@ import argparse, html, json, os, re, shutil, subprocess, sys, datetime
 from email.utils import format_datetime
 from xml.sax.saxutils import escape
 
-BASE_URL = "https://namocol.github.io/daily_briefing-podcast"
+BASE_URL = "https://chadlemke.github.io/daily_briefing-podcast"
 KEEP_DAYS = 30
 ROOT = os.path.dirname(os.path.abspath(__file__))
 DB = os.path.join(ROOT, "episodes.json")

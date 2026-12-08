@@ -3,19 +3,19 @@
      xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:podcast="https://podcastindex.org/namespace/1.0">
   <channel>
     <title>Daily Briefing</title>
-    <link>https://namocol.github.io/daily_briefing-podcast/</link>
-    <atom:link href="https://namocol.github.io/daily_briefing-podcast/feed.xml" rel="self" type="application/rss+xml"/>
+    <link>https://chadlemke.github.io/daily_briefing-podcast/</link>
+    <atom:link href="https://chadlemke.github.io/daily_briefing-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Chad's weekday morning briefing: Fort Worth weather and news, headlines, markets, Microsoft 365 and Entra, threats and CVEs, and AI.</description>
     <language>en-us</language>
     <itunes:author>Claude</itunes:author>
-    <itunes:image href="https://namocol.github.io/daily_briefing-podcast/cover.jpg"/>
+    <itunes:image href="https://chadlemke.github.io/daily_briefing-podcast/cover.jpg"/>
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <item>
       <title>Tue Dec 8: Exchange zero-day, Patch Tuesday, Fed hike looms</title>
       <description>An unpatched, actively exploited Exchange Server OWA flaw and what to do, Patch Tuesday, Monday's Tesla and chip selloff ahead of Wednesday's Fed decision, plus Entra's SMS sign-in retirement and the Iran and shutdown headlines.</description>
-      <content:encoded><![CDATA[<p>An unpatched, actively exploited Exchange Server OWA flaw and what to do, Patch Tuesday, Monday&#x27;s Tesla and chip selloff ahead of Wednesday&#x27;s Fed decision, plus Entra&#x27;s SMS sign-in retirement and the Iran and shutdown headlines.</p><p><a href="https://namocol.github.io/daily_briefing-podcast/episodes/daily-briefing-2026-12-08.html">Read the full transcript</a></p><h3>Sources</h3><ul>
+      <content:encoded><![CDATA[<p>An unpatched, actively exploited Exchange Server OWA flaw and what to do, Patch Tuesday, Monday&#x27;s Tesla and chip selloff ahead of Wednesday&#x27;s Fed decision, plus Entra&#x27;s SMS sign-in retirement and the Iran and shutdown headlines.</p><p><a href="https://chadlemke.github.io/daily_briefing-podcast/episodes/daily-briefing-2026-12-08.html">Read the full transcript</a></p><h3>Sources</h3><ul>
 <li>Weather: <a href="https://tgftp.nws.noaa.gov/data/raw/fo/fous54.kfwd.pfm.fwd.txt">NWS Fort Worth point forecast matrix (issued Dec 5)</a>; <a href="https://www.nbcdfw.com/weather/nbc-5-weather-forecast/3806840/">NBC 5 Forecast: cold Tuesday start</a></li>
 <li>Local: <a href="https://www.texastribune.org/2026/12/03/fort-worth-mayor-mattie-parker-will-not-seek-reelection/">Texas Tribune: Fort Worth Mayor Mattie Parker will not seek reelection</a></li>
 <li>Headlines: <a href="https://www.stripes.com/theaters/middle_east/2026-12-07/shutdown-funding-iran-hormuz-attacks-ships-f-16-23689659.html">Stars and Stripes: Conflict intensifies around Strait of Hormuz as Democrats seek to curb Iran war</a>; <a href="https://news.theater-strategy.org/en/headlines/2026-12-07">Global Watch headlines, Dec 7</a></li>
@@ -25,9 +25,9 @@
 <li>AI: <a href="https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-7-2026/">The Neuron, Dec 7</a>; <a href="https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-8-2026/">The Neuron, Dec 8</a></li>
 <li>Big tech: <a href="https://www.yourtrace.online/brief/2026-12-07">10 big things in tech, Dec 7</a></li>
 </ul>]]></content:encoded>
-      <link>https://namocol.github.io/daily_briefing-podcast/episodes/daily-briefing-2026-12-08.html</link>
-      <podcast:transcript url="https://namocol.github.io/daily_briefing-podcast/episodes/daily-briefing-2026-12-08.vtt" type="text/vtt" language="en-us"/>
-      <enclosure url="https://namocol.github.io/daily_briefing-podcast/episodes/daily-briefing-2026-12-08.mp3" length="3326100" type="audio/mpeg"/>
+      <link>https://chadlemke.github.io/daily_briefing-podcast/episodes/daily-briefing-2026-12-08.html</link>
+      <podcast:transcript url="https://chadlemke.github.io/daily_briefing-podcast/episodes/daily-briefing-2026-12-08.vtt" type="text/vtt" language="en-us"/>
+      <enclosure url="https://chadlemke.github.io/daily_briefing-podcast/episodes/daily-briefing-2026-12-08.mp3" length="3326100" type="audio/mpeg"/>
       <guid isPermaLink="false">daily-briefing-2026-12-08</guid>
       <pubDate>Tue, 08 Dec 2026 11:30:00 +0000</pubDate>
       <itunes:duration>6:55</itunes:duration>
@@ -36,7 +36,7 @@
     <item>
       <title>Mon Dec 7: AI cracks crypto math, Azure APIM flaw exploited, Microsoft's rough week</title>
       <description>AI labs report weaknesses in internet cryptography as NSA pushes post-quantum migration; CISA flags an exploited Azure API Management flaw due today; plus Microsoft's outage fallout, Nvidia's delayed filing, and a Fed hike expected Wednesday.</description>
-      <content:encoded><![CDATA[<p>AI labs report weaknesses in internet cryptography as NSA pushes post-quantum migration; CISA flags an exploited Azure API Management flaw due today; plus Microsoft&#x27;s outage fallout, Nvidia&#x27;s delayed filing, and a Fed hike expected Wednesday.</p><p><a href="https://namocol.github.io/daily_briefing-podcast/episodes/daily-briefing-2026-12-07.html">Read the full transcript</a></p><h3>Sources</h3><ul>
+      <content:encoded><![CDATA[<p>AI labs report weaknesses in internet cryptography as NSA pushes post-quantum migration; CISA flags an exploited Azure API Management flaw due today; plus Microsoft&#x27;s outage fallout, Nvidia&#x27;s delayed filing, and a Fed hike expected Wednesday.</p><p><a href="https://chadlemke.github.io/daily_briefing-podcast/episodes/daily-briefing-2026-12-07.html">Read the full transcript</a></p><h3>Sources</h3><ul>
 <li>Weather: <a href="https://forecast.weather.gov/MapClick.php?lat=32.73&amp;lon=-97.29">NWS Fort Worth point forecast</a>; <a href="https://tgftp.ncep.noaa.gov/data/forecasts/zone/tx/txz119.txt">NWS zone forecast, Dec 7</a>; <a href="https://www.weather.gov/fwd/localwatchwarnings">NWS Fort Worth watches/warnings</a></li>
 <li>Local: <a href="https://communityimpact.com/keller-roanoke-northeast-fort-worth/government/fort-worth-could-land-national-headquarters-for-natural-gas-company/">Community Impact — Fort Worth could land BKV national HQ</a>; <a href="https://northeastnews.org/metronews-b5e624d59e2afd5bb27b/">Northeast News — TCC trustees Dec. 10</a></li>
 <li>Headlines: <a href="https://usnewsamerica.com/the-morning-briefing-sunday-december-6-2026/">US News America — Morning Briefing, Dec 6</a>; <a href="https://news.theater-strategy.org/en/headlines/2026-12-06">Global Watch headlines, Dec 6</a></li>
@@ -47,9 +47,9 @@
 <li>AI: <a href="https://aialvin.substack.com/p/ais-wildest-week-of-2026-dec06-2026">Ai.Alvin daily — AI's wildest week, Dec 6</a>; <a href="https://opper.ai/model-releases">Opper — AI model release tracker</a></li>
 <li>Big tech: <a href="https://www.techmeme.com/river">Techmeme river, Dec 7</a>; <a href="https://bloomberg.com/news/newsletters/2026-12-06/apple-discusses-ai-agent-app-store-exploring-leather-like-techwoven-replacement">Bloomberg — Apple discusses AI agent App Store</a></li>
 </ul>]]></content:encoded>
-      <link>https://namocol.github.io/daily_briefing-podcast/episodes/daily-briefing-2026-12-07.html</link>
-      <podcast:transcript url="https://namocol.github.io/daily_briefing-podcast/episodes/daily-briefing-2026-12-07.vtt" type="text/vtt" language="en-us"/>
-      <enclosure url="https://namocol.github.io/daily_briefing-podcast/episodes/daily-briefing-2026-12-07.mp3" length="3387156" type="audio/mpeg"/>
+      <link>https://chadlemke.github.io/daily_briefing-podcast/episodes/daily-briefing-2026-12-07.html</link>
+      <podcast:transcript url="https://chadlemke.github.io/daily_briefing-podcast/episodes/daily-briefing-2026-12-07.vtt" type="text/vtt" language="en-us"/>
+      <enclosure url="https://chadlemke.github.io/daily_briefing-podcast/episodes/daily-briefing-2026-12-07.mp3" length="3387156" type="audio/mpeg"/>
       <guid isPermaLink="false">daily-briefing-2026-12-07</guid>
       <pubDate>Mon, 07 Dec 2026 11:30:00 +0000</pubDate>
       <itunes:duration>7:03</itunes:duration>
@@ -58,7 +58,7 @@
     <item>
       <title>Fri Dec 4: NSA encryption warning, M365 outage credits, Acronis zero-day</title>
       <description>The NSA and eight tech giants warn AI discoveries affect some encryption, a December 31 deadline to claim Microsoft 365 outage credits, and an exploited Acronis Backup plugin flaw joins CISA's KEV list. Plus Mayor Parker won't seek reelection, markets, and AI news.</description>
-      <content:encoded><![CDATA[<p>The NSA and eight tech giants warn AI discoveries affect some encryption, a December 31 deadline to claim Microsoft 365 outage credits, and an exploited Acronis Backup plugin flaw joins CISA&#x27;s KEV list. Plus Mayor Parker won&#x27;t seek reelection, markets, and AI news.</p><p><a href="https://namocol.github.io/daily_briefing-podcast/episodes/daily-briefing-2026-12-04.html">Read the full transcript</a></p><h3>Sources</h3><ul>
+      <content:encoded><![CDATA[<p>The NSA and eight tech giants warn AI discoveries affect some encryption, a December 31 deadline to claim Microsoft 365 outage credits, and an exploited Acronis Backup plugin flaw joins CISA&#x27;s KEV list. Plus Mayor Parker won&#x27;t seek reelection, markets, and AI news.</p><p><a href="https://chadlemke.github.io/daily_briefing-podcast/episodes/daily-briefing-2026-12-04.html">Read the full transcript</a></p><h3>Sources</h3><ul>
 <li>Weather: <a href="https://tgftp.nws.noaa.gov/data/raw/fo/fous54.kfwd.pfm.fwd.txt">NWS Point Forecast Matrices, Fort Worth office</a>; <a href="https://www.weather.gov/fwd/localwatchwarnings">NWS Fort Worth watches and warnings</a></li>
 <li>Local: <a href="https://www.texastribune.org/2026/12/03/fort-worth-mayor-mattie-parker-will-not-seek-reelection/">Fort Worth Mayor Mattie Parker will not seek reelection (Texas Tribune / Fort Worth Report)</a>; <a href="https://fortworthreport.org/2026/12/03/h-e-b-focuses-on-north-arlington-site-for-new-store-to-anchor-major-development/">H-E-B focuses on north Arlington site (Fort Worth Report)</a>; <a href="https://fortworthreport.org/2026/12/03/fort-worth-stock-show-rodeo-named-2026-large-indoor-rodeo-of-the-year/">Stock Show &amp; Rodeo named Large Indoor Rodeo of the Year (Fort Worth Report)</a></li>
 <li>Headlines: <a href="https://www.aa.com.tr/en/world/morning-briefing-dec-4-2026/4147370">Anadolu Morning Briefing, Dec 4, 2026</a>; <a href="https://thelibraryestate.com/today-in-washington-dc-thursday-december-3-2026/">Today in Washington DC, Dec 3, 2026</a>; <a href="https://www.euronews.com/video/2026/12/04/latest-news-bulletin-december-4th-2026-morning">Euronews bulletin, Dec 4, 2026</a></li>
@@ -68,9 +68,9 @@
 <li>AI: <a href="https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-3-2026/">Everything that happened in AI, Dec 3 (The Neuron)</a></li>
 <li>Big tech: <a href="https://www.distillintelligence.com/briefings/magnificent-7-2026-12-04">Magnificent 7 Weekly Briefing, Dec 4 (Distill Intelligence)</a></li>
 </ul>]]></content:encoded>
-      <link>https://namocol.github.io/daily_briefing-podcast/episodes/daily-briefing-2026-12-04.html</link>
-      <podcast:transcript url="https://namocol.github.io/daily_briefing-podcast/episodes/daily-briefing-2026-12-04.vtt" type="text/vtt" language="en-us"/>
-      <enclosure url="https://namocol.github.io/daily_briefing-podcast/episodes/daily-briefing-2026-12-04.mp3" length="3283668" type="audio/mpeg"/>
+      <link>https://chadlemke.github.io/daily_briefing-podcast/episodes/daily-briefing-2026-12-04.html</link>
+      <podcast:transcript url="https://chadlemke.github.io/daily_briefing-podcast/episodes/daily-briefing-2026-12-04.vtt" type="text/vtt" language="en-us"/>
+      <enclosure url="https://chadlemke.github.io/daily_briefing-podcast/episodes/daily-briefing-2026-12-04.mp3" length="3283668" type="audio/mpeg"/>
       <guid isPermaLink="false">daily-briefing-2026-12-04</guid>
       <pubDate>Fri, 04 Dec 2026 11:30:00 +0000</pubDate>
       <itunes:duration>6:50</itunes:duration>
@@ -79,7 +79,7 @@
     <item>
       <title>Thu Dec 3: Huang faces Senate, HFS flaw due today, M365 app cleanup</title>
       <description>Nvidia's Jensen Huang testifies on chip export controls, CISA's Rejetto HFS deadline lands today, and Microsoft's companion apps die December 16. Plus storms, markets, Salesforce, and AI releases.</description>
-      <content:encoded><![CDATA[<p>Nvidia&#x27;s Jensen Huang testifies on chip export controls, CISA&#x27;s Rejetto HFS deadline lands today, and Microsoft&#x27;s companion apps die December 16. Plus storms, markets, Salesforce, and AI releases.</p><p><a href="https://namocol.github.io/daily_briefing-podcast/episodes/daily-briefing-2026-12-03.html">Read the full transcript</a></p><h3>Sources</h3><ul>
+      <content:encoded><![CDATA[<p>Nvidia&#x27;s Jensen Huang testifies on chip export controls, CISA&#x27;s Rejetto HFS deadline lands today, and Microsoft&#x27;s companion apps die December 16. Plus storms, markets, Salesforce, and AI releases.</p><p><a href="https://chadlemke.github.io/daily_briefing-podcast/episodes/daily-briefing-2026-12-03.html">Read the full transcript</a></p><h3>Sources</h3><ul>
 <li>Weather: <a href="https://wisevoter.com/world/us/tx/2026/12/02/north-texas-storms-forecast-wednesday-thursday">Storms to Bring Rain to North Texas Wednesday (WiseVoter)</a>; <a href="https://texasstormchasers.com/forecast/texas-weather-roundup-2026-11-29-warm-up-east-texas-severe-thursday/">Texas Weather Roundup (Texas Storm Chasers)</a></li>
 <li>Local: <a href="https://www.fwweekly.com/2026/12/02/news-roundup-26/">News Roundup (Fort Worth Weekly)</a>; <a href="https://www.kera.org/2026/12/02/data-center-regulation-possible-by-early-2027-fort-worth-council-to-discuss/">Data center regulation possible by early 2027? Fort Worth council to discuss (KERA)</a></li>
 <li>Headlines: <a href="https://www.aljazeera.com/news/2026/12/3/nvidias-jensen-huang-to-face-the-us-senate-what-to-know-whats-at-stake">Nvidia's Jensen Huang to face the US Senate (Al Jazeera)</a>; <a href="https://aiweekly.co/ai-news-today/edition/2026-12-02">AI News for December 2, 2026 (AI Weekly)</a>; <a href="https://wjla.com/news/local/congress-government-shutdown-deadling-holidays-capitol-hill-extension-funding-gap-givernment-operations-defense-spending-iran-military-washington-dc-local-maryland">Congress faces Dec. 11 deadline to avoid another government shutdown (WJLA)</a>; <a href="https://www.aa.com.tr/en/world/morning-briefing-dec-3-2026/4146094">Morning Briefing: Dec. 3, 2026 (Anadolu)</a></li>
@@ -89,9 +89,9 @@
 <li>AI: <a href="https://theneuron.ai/digest/everything-that-happened-in-ai-today-december-3-2026">Everything That Happened in AI Today, December 3 (The Neuron)</a>; <a href="https://aiweekly.co/ai-news-today/edition/2026-12-02">AI News for December 2, 2026 (AI Weekly)</a></li>
 <li>Big tech: <a href="https://aiweekly.co/ai-news-today/edition/2026-12-02">AI News for December 2, 2026 (AI Weekly)</a>; <a href="https://www.aa.com.tr/en/world/morning-briefing-dec-3-2026/4146094">Morning Briefing: Dec. 3, 2026 (Anadolu)</a></li>
 </ul>]]></content:encoded>
-      <link>https://namocol.github.io/daily_briefing-podcast/episodes/daily-briefing-2026-12-03.html</link>
-      <podcast:transcript url="https://namocol.github.io/daily_briefing-podcast/episodes/daily-briefing-2026-12-03.vtt" type="text/vtt" language="en-us"/>
-      <enclosure url="https://namocol.github.io/daily_briefing-podcast/episodes/daily-briefing-2026-12-03.mp3" length="3346074" type="audio/mpeg"/>
+      <link>https://chadlemke.github.io/daily_briefing-podcast/episodes/daily-briefing-2026-12-03.html</link>
+      <podcast:transcript url="https://chadlemke.github.io/daily_briefing-podcast/episodes/daily-briefing-2026-12-03.vtt" type="text/vtt" language="en-us"/>
+      <enclosure url="https://chadlemke.github.io/daily_briefing-podcast/episodes/daily-briefing-2026-12-03.mp3" length="3346074" type="audio/mpeg"/>
       <guid isPermaLink="false">daily-briefing-2026-12-03</guid>
       <pubDate>Thu, 03 Dec 2026 11:30:00 +0000</pubDate>
       <itunes:duration>6:58</itunes:duration>
@@ -100,7 +100,7 @@
     <item>
       <title>Wed Dec 2: Buffett dies at 96, Juniper SSR flaw exploited, M365 app deadline</title>
       <description>Warren Buffett dies at 96 as chip stocks rally and yields top 5 percent; CISA flags an exploited Juniper Session Smart flaw; Microsoft companion apps retire Dec 16 and Entra SMS auth ends Feb 1. Plus BKV eyes an Alliance-area HQ and Amazon's open-weight Ergo.</description>
-      <content:encoded><![CDATA[<p>Warren Buffett dies at 96 as chip stocks rally and yields top 5 percent; CISA flags an exploited Juniper Session Smart flaw; Microsoft companion apps retire Dec 16 and Entra SMS auth ends Feb 1. Plus BKV eyes an Alliance-area HQ and Amazon&#x27;s open-weight Ergo.</p><p><a href="https://namocol.github.io/daily_briefing-podcast/episodes/daily-briefing-2026-12-02.html">Read the full transcript</a></p><h3>Sources</h3><ul>
+      <content:encoded><![CDATA[<p>Warren Buffett dies at 96 as chip stocks rally and yields top 5 percent; CISA flags an exploited Juniper Session Smart flaw; Microsoft companion apps retire Dec 16 and Entra SMS auth ends Feb 1. Plus BKV eyes an Alliance-area HQ and Amazon&#x27;s open-weight Ergo.</p><p><a href="https://chadlemke.github.io/daily_briefing-podcast/episodes/daily-briefing-2026-12-02.html">Read the full transcript</a></p><h3>Sources</h3><ul>
 <li>Weather: <a href="https://tgftp.ncep.noaa.gov/data/forecasts/zone/tx/txz119.txt">NWS Fort Worth zone forecast (Dec 1 issuance)</a>; <a href="https://www.fox4news.com/news/rare-california-storm-system-bring-much-needed-rain-north-texas-thursday">FOX 4: Rare California storm system to bring rain to North Texas Thursday</a>; <a href="https://www.weather.gov/fwd/localwatchwarnings">NWS Fort Worth watches and warnings</a></li>
 <li>Local: <a href="https://wisevoter.com/world/us/tx/fort-worth/2026/12/02/bkv-considers-fort-worth-headquarters-move">BKV weighs Fort Worth headquarters move</a>; <a href="https://fortworthreport.org/2026/12/01/fort-worth-could-land-headquarters-for-relocating-energy-company/">Fort Worth Report: Fort Worth could land HQ for relocating energy company</a>; <a href="https://www.espn.com/nba/story/_/id/50659018/mavericks-reverse-plans-build-new-arena-downtown-dallas">ESPN: Mavericks reverse plans, will build new arena in downtown Dallas</a></li>
 <li>Headlines: <a href="https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-rise-as-ai-trade-rebounds-jensen-huang-testifies-in-dc-194654792.html">Yahoo Finance live: Warren Buffett dies at 96 / Huang testifies</a>; <a href="https://www.yahoo.com/news/world/articles/latest-news-bulletin-december-2nd-060032342.html">Euronews bulletin via Yahoo, Dec 2</a>; <a href="https://www.opb.org/article/2026/09/18/warren-buffett-berkshire-hathaway/">OPB/AP: Buffett steps down as chairman (Sept)</a>; <a href="https://www.scotusblog.com/2026/09/court-announces-cases-it-will-hear-in-december-including-challenges-to-the-constitutionality-of-/">SCOTUSblog: December argument calendar incl. AR-15 cases</a></li>
@@ -110,9 +110,9 @@
 <li>AI: <a href="https://maccus.fr/en/amazon-ergo-open-weights/">MACCUS: Amazon releases Ergo open weights</a>; <a href="https://techaeris.com/2026/12/01/nvidia-openshell-local-ai-agent-dgx-spark">Techaeris: NVIDIA OpenShell and DGX Spark clusters</a>; <a href="https://aitoolly.com/ai-news/2026-12-02">AIToolly: December 2, 2026 AI news</a></li>
 <li>Big tech: <a href="https://aitoolly.com/ai-news/2026-12-02">AIToolly: December 2, 2026 AI news (Google opt-out, OpenAI-AWS, Claude Apple Watch)</a></li>
 </ul>]]></content:encoded>
-      <link>https://namocol.github.io/daily_briefing-podcast/episodes/daily-briefing-2026-12-02.html</link>
-      <podcast:transcript url="https://namocol.github.io/daily_briefing-podcast/episodes/daily-briefing-2026-12-02.vtt" type="text/vtt" language="en-us"/>
-      <enclosure url="https://namocol.github.io/daily_briefing-podcast/episodes/daily-briefing-2026-12-02.mp3" length="3289428" type="audio/mpeg"/>
+      <link>https://chadlemke.github.io/daily_briefing-podcast/episodes/daily-briefing-2026-12-02.html</link>
+      <podcast:transcript url="https://chadlemke.github.io/daily_briefing-podcast/episodes/daily-briefing-2026-12-02.vtt" type="text/vtt" language="en-us"/>
+      <enclosure url="https://chadlemke.github.io/daily_briefing-podcast/episodes/daily-briefing-2026-12-02.mp3" length="3289428" type="audio/mpeg"/>
       <guid isPermaLink="false">daily-briefing-2026-12-02</guid>
       <pubDate>Wed, 02 Dec 2026 11:30:00 +0000</pubDate>
       <itunes:duration>6:51</itunes:duration>
@@ -121,7 +121,7 @@
     <item>
       <title>Tue Dec 1: Exchange Admin API deadline, Rejetto HFS on KEV, Nasdaq rebounds</title>
       <description>Exchange Online Admin API permissions change today, plus PowerShell and SMTP AUTH deadlines, the MadApe device-code phishing kit, Rejetto HFS and Mitel flaws on CISA's KEV list, a tech-led market bounce ahead of a likely Fed hike, and Anthropic's model delay.</description>
-      <content:encoded><![CDATA[<p>Exchange Online Admin API permissions change today, plus PowerShell and SMTP AUTH deadlines, the MadApe device-code phishing kit, Rejetto HFS and Mitel flaws on CISA&#x27;s KEV list, a tech-led market bounce ahead of a likely Fed hike, and Anthropic&#x27;s model delay.</p><p><a href="https://namocol.github.io/daily_briefing-podcast/episodes/daily-briefing-2026-12-01.html">Read the full transcript</a></p><h3>Sources</h3><ul>
+      <content:encoded><![CDATA[<p>Exchange Online Admin API permissions change today, plus PowerShell and SMTP AUTH deadlines, the MadApe device-code phishing kit, Rejetto HFS and Mitel flaws on CISA&#x27;s KEV list, a tech-led market bounce ahead of a likely Fed hike, and Anthropic&#x27;s model delay.</p><p><a href="https://chadlemke.github.io/daily_briefing-podcast/episodes/daily-briefing-2026-12-01.html">Read the full transcript</a></p><h3>Sources</h3><ul>
 <li>Weather: <a href="https://forecast.weather.gov/MapClick.php?zoneid=TXZ118">NWS zone forecast, Tarrant County (TXZ118)</a>; <a href="https://tgftp.ncep.noaa.gov/data/forecasts/zone/tx/txz119.txt">NWS Fort Worth zone forecast text</a></li>
 <li>Local: <a href="https://communityimpact.com/keller-roanoke-northeast-fort-worth/election/early-voting-for-tarrant-appraisal-district-board-starts-nov-30-what-voters-need-to-know/">Community Impact – Early voting for Tarrant Appraisal District board starts Nov. 30</a>; <a href="https://newzino.com/story/fort-worth-early-voting-opens-nov-30-for-tarrant-appraisal-district-runof-115c79">Newzino – Early voting opens for TAD runoff</a></li>
 <li>Headlines: <a href="https://www.democracynow.org/2026/11/30/headlines">Democracy Now – Headlines, Nov 30, 2026</a>; <a href="https://havanatimes.org/news/international-news-briefs-for-monday-november-30-2026/">Havana Times – International News Briefs, Nov 30, 2026</a>; <a href="https://www.rte.ie/news/world/2026/1201/1601228-nidal-hasan-execution/">RTÉ – US judge pauses execution of Hasan</a>; <a href="https://localnews8.com/news/national-world/cnn-national/2026/12/01/fort-hood-shooter-nidal-hasan-avoids-his-execution-for-now-heres-what-comes-next-as-he-prepares-to-argue-his-fate/">CNN via KIFI – Hasan avoids execution for now</a>; <a href="https://www.legion.org/information-center/news/security/2026/november/five-things-to-know-nov-30-2026">American Legion – Five Things to Know, Nov 30</a></li>
@@ -131,9 +131,9 @@
 <li>AI: <a href="https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/">TechCrunch – Anthropic delays next model</a>; <a href="https://finance.yahoo.com/technology/article/amazon-takes-aim-at-microsoft-and-nvidia-as-its-cloud-conference-kicks-off-151806551.html">Yahoo Finance – Amazon re:Invent kicks off</a>; <a href="https://office-watch.com/2026/amazon-quick-docs-microsoft-office/">Office Watch – Amazon Quick Docs</a>; <a href="https://happygamer.com/gpu-prices-november-2026-black-friday-190130">HappyGamer – GPU prices November 2026</a>; <a href="https://freedom.tech/posts/2026-12-01-llama-cpp">llama.cpp build notes, Dec 1</a></li>
 <li>Big tech: <a href="https://www.trendingtopics.eu/apple-openai-481-trade-secrets/">Trending Topics – Apple v. OpenAI 481 trade secrets</a>; <a href="https://ppc.land/apple-names-21-news-partners-for-siri-ai-answers-but-not-the-terms/">PPC Land – Apple's 21 Siri news partners</a>; <a href="https://www.stocktitan.net/articles/nvidia-export-controls-fleet-intelligence-chip-location-2026">StockTitan – Nvidia export controls / Fleet Intelligence</a></li>
 </ul>]]></content:encoded>
-      <link>https://namocol.github.io/daily_briefing-podcast/episodes/daily-briefing-2026-12-01.html</link>
-      <podcast:transcript url="https://namocol.github.io/daily_briefing-podcast/episodes/daily-briefing-2026-12-01.vtt" type="text/vtt" language="en-us"/>
-      <enclosure url="https://namocol.github.io/daily_briefing-podcast/episodes/daily-briefing-2026-12-01.mp3" length="3454356" type="audio/mpeg"/>
+      <link>https://chadlemke.github.io/daily_briefing-podcast/episodes/daily-briefing-2026-12-01.html</link>
+      <podcast:transcript url="https://chadlemke.github.io/daily_briefing-podcast/episodes/daily-briefing-2026-12-01.vtt" type="text/vtt" language="en-us"/>
+      <enclosure url="https://chadlemke.github.io/daily_briefing-podcast/episodes/daily-briefing-2026-12-01.mp3" length="3454356" type="audio/mpeg"/>
       <guid isPermaLink="false">daily-briefing-2026-12-01</guid>
       <pubDate>Tue, 01 Dec 2026 11:30:00 +0000</pubDate>
       <itunes:duration>7:11</itunes:duration>
@@ -142,7 +142,7 @@
     <item>
       <title>Mon Nov 30: Exchange outage credits, LiteLLM KEV deadline, Fed hike watch</title>
       <description>Microsoft's final report on the November Exchange Online outage and the SLA claim deadline, a LiteLLM flaw due Wednesday on CISA's KEV list, Entra's SMS retirement, and markets bracing for Friday's jobs report ahead of a possible Fed hike.</description>
-      <content:encoded><![CDATA[<p>Microsoft&#x27;s final report on the November Exchange Online outage and the SLA claim deadline, a LiteLLM flaw due Wednesday on CISA&#x27;s KEV list, Entra&#x27;s SMS retirement, and markets bracing for Friday&#x27;s jobs report ahead of a possible Fed hike.</p><p><a href="https://namocol.github.io/daily_briefing-podcast/episodes/daily-briefing-2026-11-30.html">Read the full transcript</a></p><h3>Sources</h3><ul>
+      <content:encoded><![CDATA[<p>Microsoft&#x27;s final report on the November Exchange Online outage and the SLA claim deadline, a LiteLLM flaw due Wednesday on CISA&#x27;s KEV list, Entra&#x27;s SMS retirement, and markets bracing for Friday&#x27;s jobs report ahead of a possible Fed hike.</p><p><a href="https://chadlemke.github.io/daily_briefing-podcast/episodes/daily-briefing-2026-11-30.html">Read the full transcript</a></p><h3>Sources</h3><ul>
 <li>Weather: <a href="https://forecast.weather.gov/MapClick.php?lat=32.75&amp;lon=-97.33">NWS Fort Worth point forecast</a></li>
 <li>Local: <a href="https://www.fortworthtexas.gov/departments/citysecretary/events/2026-City-Council-Work-Session-Meetings">Fort Worth City Council Work Sessions 2026</a>; <a href="https://www.fortworthtexas.gov/departments/citysecretary/events/2026-City-Council-Evening-Meetings">Fort Worth City Council Evening Meetings 2026</a></li>
 <li>Headlines: <a href="https://www.euronews.com/video/2026/11/30/latest-news-bulletin-november-30th-2026-morning">Euronews morning bulletin, Nov 30, 2026</a>; <a href="https://www.15minutenews.com/headlines/2026/11/30">15 Minute News headlines, Nov 30, 2026</a>; <a href="https://minitruearchivereal.substack.com/p/daily-headlines-november-30-2026">Daily Headlines: November 30, 2026</a></li>
@@ -152,9 +152,9 @@
 <li>AI: <a href="https://www.theregister.com/ai-and-ml/2026/11/30/chinese-giants-use-only-local-tech-on-best-open-weight-model-to-date/5313239">The Register: Chinese giants' open-weight model</a>; <a href="https://thursdai.news/releases/2026-11">ThursdAI: Everything AI released in November 2026</a>; <a href="https://capitalandcompute.net/blog/new-ai-models-november-2026/">Capital &amp; Compute: New AI models November 2026</a></li>
 <li>Big tech: <a href="https://www.techmeme.com/river?m=1">Techmeme river</a></li>
 </ul>]]></content:encoded>
-      <link>https://namocol.github.io/daily_briefing-podcast/episodes/daily-briefing-2026-11-30.html</link>
-      <podcast:transcript url="https://namocol.github.io/daily_briefing-podcast/episodes/daily-briefing-2026-11-30.vtt" type="text/vtt" language="en-us"/>
-      <enclosure url="https://namocol.github.io/daily_briefing-podcast/episodes/daily-briefing-2026-11-30.mp3" length="3332244" type="audio/mpeg"/>
+      <link>https://chadlemke.github.io/daily_briefing-podcast/episodes/daily-briefing-2026-11-30.html</link>
+      <podcast:transcript url="https://chadlemke.github.io/daily_briefing-podcast/episodes/daily-briefing-2026-11-30.vtt" type="text/vtt" language="en-us"/>
+      <enclosure url="https://chadlemke.github.io/daily_briefing-podcast/episodes/daily-briefing-2026-11-30.mp3" length="3332244" type="audio/mpeg"/>
       <guid isPermaLink="false">daily-briefing-2026-11-30</guid>
       <pubDate>Mon, 30 Nov 2026 11:30:00 +0000</pubDate>
       <itunes:duration>6:56</itunes:duration>
@@ -163,7 +163,7 @@
     <item>
       <title>Fri Nov 27: Drupal attacks, Microsoft outage report, Black Friday bounce</title>
       <description>Exploited Drupal flaws with a KEV deadline today, Microsoft's final Exchange outage report and Code Red, SMTP AUTH and SMS MFA deadlines, a wild pre-holiday market session, AI and big tech quick hits, and sunny Fort Worth weather.</description>
-      <content:encoded><![CDATA[<p>Exploited Drupal flaws with a KEV deadline today, Microsoft&#x27;s final Exchange outage report and Code Red, SMTP AUTH and SMS MFA deadlines, a wild pre-holiday market session, AI and big tech quick hits, and sunny Fort Worth weather.</p><p><a href="https://namocol.github.io/daily_briefing-podcast/episodes/daily-briefing-2026-11-27.html">Read the full transcript</a></p><h3>Sources</h3><ul>
+      <content:encoded><![CDATA[<p>Exploited Drupal flaws with a KEV deadline today, Microsoft&#x27;s final Exchange outage report and Code Red, SMTP AUTH and SMS MFA deadlines, a wild pre-holiday market session, AI and big tech quick hits, and sunny Fort Worth weather.</p><p><a href="https://chadlemke.github.io/daily_briefing-podcast/episodes/daily-briefing-2026-11-27.html">Read the full transcript</a></p><h3>Sources</h3><ul>
 <li>Weather: <a href="https://www.cbsnews.com/texas/news/dfw-north-texas-thanksgiving-forecast-11-26-2026/">CBS News Texas – Thanksgiving off to a chilly start in North Texas</a>; <a href="https://forecast.weather.gov/MapClick.php?lat=32.75&amp;lon=-97.33">NWS Fort Worth forecast</a></li>
 <li>Local: <a href="https://fortworth.culturemap.com/news/entertainment/best-weekend-events-thanksgiving-2026/">CultureMap – Best things to do in Fort Worth on Thanksgiving weekend</a>; <a href="https://www.fortworthtexas.gov/news">City of Fort Worth news</a>; <a href="https://x.com/CityofFortWorth/status/2125288612199530961">City of Fort Worth on X – holiday trash schedule</a></li>
 <li>Headlines: <a href="https://www.bnnbloomberg.ca/markets/2026/11/26/world-shares-push-higher-while-markets-in-us-will-be-closed-for-thanksgiving/">AP via BNN Bloomberg – World shares push higher</a>; <a href="https://www.yahoo.com/news/articles/know-november-26-2026-154600517.html">Yahoo – What you need to know, Nov 26</a>; <a href="https://www.yahoo.com/news/weather-news/live/thanksgiving-storms-live-updates-heavy-rains-winds-and-king-tides-batter-coastal-areas-as-severe-weather-threatens-holiday-travel-70-million-face-flooding-150722634.html">Yahoo – Thanksgiving storms live updates</a>; <a href="https://www.yahoo.com/news/us/live/macys-thanksgiving-day-parade-postponed-until-saturday-due-to-severe-weather--follow-live-updates-214611617.html">Yahoo – Macy's parade postponed</a></li>
@@ -173,9 +173,9 @@
 <li>AI: <a href="https://dev.to/hiroki-ii-ai/ai-daily-digest-november-26-2026-one-meter-for-chatgpt-and-codex-cognition-doubles-down-europe-2j0o">DEV – AI Daily Digest Nov 26</a>; <a href="https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-november-26-2026/">The Neuron – Everything that happened in AI, Nov 26</a>; <a href="https://aiweekly.co/ai-news-today">AI Weekly – AI news today</a></li>
 <li>Big tech: <a href="https://savedelete.com/news/archive/2026/11/26/">SaveDelete – Tech news Nov 26</a>; <a href="https://www.bnnbloomberg.ca/markets/2026/11/26/world-shares-push-higher-while-markets-in-us-will-be-closed-for-thanksgiving/">AP via BNN Bloomberg</a></li>
 </ul>]]></content:encoded>
-      <link>https://namocol.github.io/daily_briefing-podcast/episodes/daily-briefing-2026-11-27.html</link>
-      <podcast:transcript url="https://namocol.github.io/daily_briefing-podcast/episodes/daily-briefing-2026-11-27.vtt" type="text/vtt" language="en-us"/>
-      <enclosure url="https://namocol.github.io/daily_briefing-podcast/episodes/daily-briefing-2026-11-27.mp3" length="3424212" type="audio/mpeg"/>
+      <link>https://chadlemke.github.io/daily_briefing-podcast/episodes/daily-briefing-2026-11-27.html</link>
+      <podcast:transcript url="https://chadlemke.github.io/daily_briefing-podcast/episodes/daily-briefing-2026-11-27.vtt" type="text/vtt" language="en-us"/>
+      <enclosure url="https://chadlemke.github.io/daily_briefing-podcast/episodes/daily-briefing-2026-11-27.mp3" length="3424212" type="audio/mpeg"/>
       <guid isPermaLink="false">daily-briefing-2026-11-27</guid>
       <pubDate>Fri, 27 Nov 2026 11:30:00 +0000</pubDate>
       <itunes:duration>7:07</itunes:duration>
@@ -184,7 +184,7 @@
     <item>
       <title>Thu Nov 26: Huang back at Nvidia, Microsoft Code Red, CISA KEV pile-up</title>
       <description>Thanksgiving edition: Nvidia reinstates Jensen Huang, Microsoft declares a Code Red after its M365 outage, and CISA adds 15 exploited flaws including N-able Mail Assure.</description>
-      <content:encoded><![CDATA[<p>Thanksgiving edition: Nvidia reinstates Jensen Huang, Microsoft declares a Code Red after its M365 outage, and CISA adds 15 exploited flaws including N-able Mail Assure.</p><p><a href="https://namocol.github.io/daily_briefing-podcast/episodes/daily-briefing-2026-11-26.html">Read the full transcript</a></p><h3>Sources</h3><ul>
+      <content:encoded><![CDATA[<p>Thanksgiving edition: Nvidia reinstates Jensen Huang, Microsoft declares a Code Red after its M365 outage, and CISA adds 15 exploited flaws including N-able Mail Assure.</p><p><a href="https://chadlemke.github.io/daily_briefing-podcast/episodes/daily-briefing-2026-11-26.html">Read the full transcript</a></p><h3>Sources</h3><ul>
 <li>Weather: <a href="https://www.dallasnews.com/news/weather/article/dallas-weather-thanksgiving-day-brings-d-fw-22545831.php">Dallas weather: Thanksgiving Day brings D-FW chilly temps</a></li>
 <li>Local: <a href="https://dallasexpress.com/state/dfw-thanksgiving-travel-rush-3-1-million-airport-passengers-more-texas-troopers/">DFW Thanksgiving travel rush and DPS patrols</a>; <a href="https://www.nbcdfw.com/news/sports/blue-star/cowboys-seek-first-winning-streak-this-year-in-thanksgiving-rematch-with-eagles/4110364/">Cowboys vs Eagles on Thanksgiving</a>; <a href="https://fortworthreport.org/2026/11/10/fort-worth-takes-next-step-toward-data-center-moratorium-as-lawmakers-prep-legislation/">Fort Worth data center moratorium</a></li>
 <li>Nvidia: <a href="https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000090/nov23pressrelease.htm">NVIDIA 8-K: Board reinstates Jensen Huang</a>; <a href="https://www.kuow.org/npr-news/2026-11-17/nvidia-board-says-it-does-not-intend-to-reinstate-jensen-huang-as-ceo">NPR: board said no plans to reinstate</a>; <a href="https://www.techmeme.com/river">Techmeme river (WaPo DPA report, Reuters settlement, CBS chips probe, Apple/Talkie, Bloomberg loans)</a>; <a href="https://www.cnbc.com/technology/">CNBC Tech (S&amp;P rating warning)</a>; <a href="https://aiweekly.co/ai-news-today">AI Weekly: $290M settlement</a></li>
@@ -194,9 +194,9 @@
 <li>AI: <a href="https://www.androidheadlines.com/2026/11/openai-rolls-out-gpt-6-2-sol-retires-gpt-5-6.html">Android Headlines: GPT-6.2 Sol, GPT-5.6 retirement</a>; <a href="https://local-ai-zone.github.io/blog/November_2026_AI_Model_Updates.html">GGUF Discovery: November 2026 model updates</a></li>
 <li>World: <a href="https://sheets.works/news/2026-11-25/">Long Story Short: Nov 25, 2026 (Eisenkot, BBC Russian toll analysis)</a></li>
 </ul>]]></content:encoded>
-      <link>https://namocol.github.io/daily_briefing-podcast/episodes/daily-briefing-2026-11-26.html</link>
-      <podcast:transcript url="https://namocol.github.io/daily_briefing-podcast/episodes/daily-briefing-2026-11-26.vtt" type="text/vtt" language="en-us"/>
-      <enclosure url="https://namocol.github.io/daily_briefing-podcast/episodes/daily-briefing-2026-11-26.mp3" length="3030427" type="audio/mpeg"/>
+      <link>https://chadlemke.github.io/daily_briefing-podcast/episodes/daily-briefing-2026-11-26.html</link>
+      <podcast:transcript url="https://chadlemke.github.io/daily_briefing-podcast/episodes/daily-briefing-2026-11-26.vtt" type="text/vtt" language="en-us"/>
+      <enclosure url="https://chadlemke.github.io/daily_briefing-podcast/episodes/daily-briefing-2026-11-26.mp3" length="3030427" type="audio/mpeg"/>
       <guid isPermaLink="false">daily-briefing-2026-11-26</guid>
       <pubDate>Thu, 26 Nov 2026 11:30:00 +0000</pubDate>
       <itunes:duration>6:18</itunes:duration>
@@ -205,7 +205,7 @@
     <item>
       <title>Wed Nov 25: Entra Connect Health exposure, Dow tops 50,000, North Texas freeze</title>
       <description>Entra Connect Health tenant data exposure, the Nov 12 M365 outage root cause, N-able Mail Assure on CISA KEV, Dow closes above 50,000, AI model roundup, and a Fort Worth freeze warning.</description>
-      <content:encoded><![CDATA[<p>Entra Connect Health tenant data exposure, the Nov 12 M365 outage root cause, N-able Mail Assure on CISA KEV, Dow closes above 50,000, AI model roundup, and a Fort Worth freeze warning.</p><p><a href="https://namocol.github.io/daily_briefing-podcast/episodes/daily-briefing-2026-11-25.html">Read the full transcript</a></p><h3>Sources</h3><ul>
+      <content:encoded><![CDATA[<p>Entra Connect Health tenant data exposure, the Nov 12 M365 outage root cause, N-able Mail Assure on CISA KEV, Dow closes above 50,000, AI model roundup, and a Fort Worth freeze warning.</p><p><a href="https://chadlemke.github.io/daily_briefing-podcast/episodes/daily-briefing-2026-11-25.html">Read the full transcript</a></p><h3>Sources</h3><ul>
 <li>Weather: Open-Meteo forecast for 76177; <a href="https://www.yahoo.com/news/weather-news/articles/freeze-warning-expands-dallas-county-223445767.html">Yahoo/WBAP – Freeze warning expands</a>; <a href="https://www.audacy.com/krld/news/weather/freeze-warning-tonight-chilly-through-thanksgiving">KRLD – Freeze warning tonight</a></li>
 <li>Local: <a href="https://www.nbcdfw.com/">NBC 5 DFW</a>; <a href="https://www.fox4news.com/news/massive-christmas-tree-arrives-sundance-square">FOX 4 – Tree arrives in Sundance Square</a></li>
 <li>Nvidia/Huang: <a href="https://wng.org/podcasts/tuesday-morning-news-november-24-2026-1795470590">WORLD Radio</a>; <a href="https://www.democracynow.org/2026/11/24/headlines">Democracy Now</a>; <a href="https://sergioiker.substack.com/p/the-digital-pulse-tuesday-november-a90">The Digital Pulse</a></li>
@@ -220,9 +220,9 @@
 <li>RTX Spark: <a href="https://nvidia.custhelp.com/app/answers/detail/a_id/5933/~/local-ai-on-rtx-spark:-agents,-models,-and-playbooks">NVIDIA support – Local AI on RTX Spark</a>; <a href="https://blog.jetbrains.com/junie/2026/10/junie-local-rtx-spark/">JetBrains</a></li>
 <li>Big tech: <a href="https://www.stocktitan.net/articles/stock-market-today-live-november-24-2026">StockTitan</a>; <a href="https://bitdigest.substack.com/p/tuesday-november-24-2026">BitDigest</a></li>
 </ul>]]></content:encoded>
-      <link>https://namocol.github.io/daily_briefing-podcast/episodes/daily-briefing-2026-11-25.html</link>
-      <podcast:transcript url="https://namocol.github.io/daily_briefing-podcast/episodes/daily-briefing-2026-11-25.vtt" type="text/vtt" language="en-us"/>
-      <enclosure url="https://namocol.github.io/daily_briefing-podcast/episodes/daily-briefing-2026-11-25.mp3" length="4767656" type="audio/mpeg"/>
+      <link>https://chadlemke.github.io/daily_briefing-podcast/episodes/daily-briefing-2026-11-25.html</link>
+      <podcast:transcript url="https://chadlemke.github.io/daily_briefing-podcast/episodes/daily-briefing-2026-11-25.vtt" type="text/vtt" language="en-us"/>
+      <enclosure url="https://chadlemke.github.io/daily_briefing-podcast/episodes/daily-briefing-2026-11-25.mp3" length="4767656" type="audio/mpeg"/>
       <guid isPermaLink="false">daily-briefing-2026-11-25</guid>
       <pubDate>Wed, 25 Nov 2026 11:30:00 +0000</pubDate>
       <itunes:duration>9:55</itunes:duration>

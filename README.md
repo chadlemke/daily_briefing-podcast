@@ -2,7 +2,7 @@
 
 A weekday-morning news briefing, generated and narrated automatically.
 
-**Feed:** https://namocol.github.io/daily_briefing-podcast/feed.xml
+**Feed:** https://chadlemke.github.io/daily_briefing-podcast/feed.xml
 
 To follow it in Apple Podcasts, go to Library, tap **⋯**, then **Follow a Show by URL**, and paste the feed URL. In Overcast, tap **+**, then **Add URL**.
 
