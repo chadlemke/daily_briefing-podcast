@@ -13,6 +13,26 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <item>
+      <title>Thu Dec 10: Exchange zero-day deadline, CISA KEV adds, Fed hikes</title>
+      <description>Exchange OWA zero-day mitigation due today, CISA adds exploited .NET, F5 and Cisco flaws, Entra Connect SyncJacking fix, the Fed's second hike of 2026 ahead of CPI, and Qwen4 for local LLMs.</description>
+      <content:encoded><![CDATA[<p>Exchange OWA zero-day mitigation due today, CISA adds exploited .NET, F5 and Cisco flaws, Entra Connect SyncJacking fix, the Fed&#x27;s second hike of 2026 ahead of CPI, and Qwen4 for local LLMs.</p><p><a href="https://chadlemke.github.io/daily_briefing-podcast/episodes/daily-briefing-2026-12-10.html">Read the full transcript</a></p><h3>Sources</h3><ul>
+<li>Weather: <a href="https://www.cbsnews.com/texas/news/north-texas-dfw-weather-forecast-12-9-2026/">North Texas to warm slightly over the next few days as wind picks up (CBS Texas)</a>; <a href="https://www.weather.gov/fwd/localwatchwarnings">NWS Fort Worth local watches and warnings</a></li>
+<li>Local: <a href="https://wisevoter.com/world/us/tx/fort-worth/2026/12/08/fort-worth-botanic-garden-parking-fee-vote">Fort Worth Council to Vote on Botanic Garden Parking Fees (Wisevoter)</a>; <a href="https://wisevoter.com/world/us/tx/fort-worth/2026/12/08/fort-worth-hispanic-chamber-2026-results">Fort Worth Hispanic Chamber Reports Record 2026 Results (Wisevoter)</a></li>
+<li>Headlines: <a href="https://www.worldinsummary.com/editions/2026-12-09/">December 09, 2026 — World news (World in Summary)</a>; <a href="https://www.yahoo.com/news/articles/today-top-stories-december-9-231049900.html">Today's Top Stories: December 9, 2026 (Yahoo)</a></li>
+<li>Markets: <a href="https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211912648.html">How major US stock indexes fared Wednesday 12/9/2026 (AP via Yahoo Finance)</a>; <a href="https://vistapglobal.com/sp-500-dow-and-nasdaq-close-little-changed-as-the-fed-signals-more-hikes-bitcoin-gold-micron-and-chewy-in-focus-december-9-2026-ant-avgo-chwy-coin-eprx-jpm-modd-mu-nvda-ser-s/">S&amp;P 500, Dow and Nasdaq Close Little Changed as the Fed Signals More Hikes (Vista Partners)</a></li>
+<li>Threats &amp; CVEs: <a href="https://windowsforum.com/news/december-2026-patch-tuesday-record-1-541-flaws-exchange-zero-day-fix-status-unclear.455967/">December 2026 Patch Tuesday: Record 1,541 Flaws, Exchange Zero-Day Fix Status Unclear (WindowsForum)</a>; <a href="https://securityaffairs.com/205132/security/u-s-cisa-adds-whatsapp-linux-kernel-microsoft-net-framework-f5-and-cisco-secure-email-gateway-flaws-to-its-known-exploited-vulnerabilities-catalog.html">CISA adds WhatsApp, Linux Kernel, .NET Framework, F5, and Cisco flaws to KEV (Security Affairs)</a>; <a href="https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog">CISA Adds Six Known Exploited Vulnerabilities to Catalog (CISA)</a></li>
+<li>AI: <a href="https://writingmate.ai/blog/ai-news-week-of-2026-12-08">AI News, Week of December 8: Qwen4-35B-A3B, MiniMax M4, Amazon Ergo (Writingmate)</a>; <a href="https://www.aienews.org/digest/2026-12-09/">AI News December 9, 2026 (AI E-News)</a></li>
+<li>Big tech: <a href="https://fortune.com/2026/12/09/microsoft-copilot-jacob-andreou-nature-is-healing-brainstorm-ai">Microsoft Copilot chief Jacob Andreou (Fortune)</a>; <a href="https://cryptobriefing.com/microsoft-shares-fall-worst-drop-since-june/">Microsoft shares fall 4% in worst daily drop since June (Crypto Briefing)</a>; <a href="https://www.techmeme.com/river">Techmeme River</a></li>
+</ul>]]></content:encoded>
+      <link>https://chadlemke.github.io/daily_briefing-podcast/episodes/daily-briefing-2026-12-10.html</link>
+      <podcast:transcript url="https://chadlemke.github.io/daily_briefing-podcast/episodes/daily-briefing-2026-12-10.vtt" type="text/vtt" language="en-us"/>
+      <enclosure url="https://chadlemke.github.io/daily_briefing-podcast/episodes/daily-briefing-2026-12-10.mp3" length="3338004" type="audio/mpeg"/>
+      <guid isPermaLink="false">daily-briefing-2026-12-10</guid>
+      <pubDate>Thu, 10 Dec 2026 11:30:00 +0000</pubDate>
+      <itunes:duration>6:57</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Wed Dec 9: Record Patch Tuesday, Exchange zero-day, Fed decision day</title>
       <description>A record Microsoft Patch Tuesday with an exploited Exchange flaw due tomorrow on CISA's list, an expected Fed rate hike, and the Dec. 11 shutdown deadline. Plus M365 year-end retirements, the Nvidia chip-smuggling indictment, and new open AI models.</description>
       <content:encoded><![CDATA[<p>A record Microsoft Patch Tuesday with an exploited Exchange flaw due tomorrow on CISA&#x27;s list, an expected Fed rate hike, and the Dec. 11 shutdown deadline. Plus M365 year-end retirements, the Nvidia chip-smuggling indictment, and new open AI models.</p><p><a href="https://chadlemke.github.io/daily_briefing-podcast/episodes/daily-briefing-2026-12-09.html">Read the full transcript</a></p><h3>Sources</h3><ul>
