@@ -1,0 +1,401 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:00.827
+Narrator: Good morning, Chad!
+
+2
+00:00:00.827 --> 00:00:03.658
+Narrator: It's Monday, December 7, and welcome back to your Daily Briefing.
+
+3
+00:00:03.658 --> 00:00:11.669
+Narrator: Today: A.I. labs say they found real weaknesses in internet cryptography, a critical Azure flaw is under active attack, and Microsoft just had its worst stock week since twenty twenty.
+
+4
+00:00:12.019 --> 00:00:13.582
+Narrator: Let's start with the sky over Alliance.
+
+5
+00:00:13.582 --> 00:00:16.107
+Narrator: After the weekend storms, you get a calm, sunny, chilly Monday.
+
+6
+00:00:16.107 --> 00:00:19.674
+Narrator: The National Weather Service has a high in the low fifties today with a light north wind.
+
+7
+00:00:19.674 --> 00:00:23.601
+Narrator: Tonight drops into the low thirties, so grab a jacket and maybe check the church sprinkler timers.
+
+8
+00:00:23.601 --> 00:00:28.290
+Narrator: Tuesday turns cloudy in the mid fifties, then we warm up all week, reaching the upper sixties by Friday and Saturday.
+
+9
+00:00:28.290 --> 00:00:30.494
+Narrator: No watches or warnings for Tarrant County this morning.
+
+10
+00:00:30.844 --> 00:00:33.620
+Narrator: Around town, there's a business item right in your backyard.
+
+11
+00:00:33.620 --> 00:00:43.522
+Narrator: Fort Worth City Council votes tomorrow on an incentive deal to bring BKV Corporation, a natural gas company, from Denver to a national headquarters at fourteen six hundred Heritage Parkway, up in the Alliance area.
+
+12
+00:00:43.522 --> 00:00:50.463
+Narrator: BKV commits to at least one hundred ten jobs averaging one hundred thousand dollars a year by twenty thirty, and twenty million dollars in investment.
+
+13
+00:00:50.463 --> 00:00:55.137
+Narrator: The city would pay up to three thousand dollars per job per year, with clawbacks if the targets slip.
+
+14
+00:00:55.487 --> 00:00:58.141
+Narrator: Now the national and world headlines, straight down the middle.
+
+15
+00:00:58.141 --> 00:01:00.964
+Narrator: First, Congress is up against a December eleventh funding deadline.
+
+16
+00:01:00.964 --> 00:01:09.516
+Narrator: Republican leaders, Democrats, and White House officials are negotiating a deal that would limit funding for new offensive operations against Iran in exchange for tens of billions for Pentagon munitions.
+
+17
+00:01:09.516 --> 00:01:10.569
+Narrator: There's no agreement yet.
+
+18
+00:01:10.919 --> 00:01:13.307
+Narrator: Second, tensions in the Strait of Hormuz continue.
+
+19
+00:01:13.307 --> 00:01:22.951
+Narrator: U.S. forces destroyed another Iranian sea drone there over the weekend, and Qatar's energy minister says the disruption has cost his country billions and is delaying its liquefied natural gas expansion.
+
+20
+00:01:23.301 --> 00:01:28.364
+Narrator: Third, Senator Chuck Schumer of New York says he will retire in twenty twenty-eight and won't seek re-election.
+
+21
+00:01:28.364 --> 00:01:31.557
+Narrator: CNN reports he'll stay on as Senate Democratic leader in the meantime.
+
+22
+00:01:31.907 --> 00:01:32.807
+Narrator: Okay, on to the money.
+
+23
+00:01:32.807 --> 00:01:34.361
+Narrator: Friday was rough, especially for tech.
+
+24
+00:01:34.361 --> 00:01:38.859
+Narrator: The Dow fell about four hundred points, or point eight percent, to roughly fifty thousand seven hundred sixty.
+
+25
+00:01:38.859 --> 00:01:42.417
+Narrator: The S and P five hundred dropped one point five percent to about seventy-three hundred.
+
+26
+00:01:42.417 --> 00:01:46.670
+Narrator: The Nasdaq took the worst of it, down two point four percent to around twenty-four thousand two hundred.
+
+27
+00:01:47.020 --> 00:01:48.095
+Narrator: Two stories drove that.
+
+28
+00:01:48.095 --> 00:01:52.673
+Narrator: First, Nvidia fell seven point eight percent after it delayed its quarterly report with the S.E.C.
+
+29
+00:01:52.673 --> 00:02:01.597
+Narrator: The company says its prior internal-control assessment should no longer be relied on, and it identified material weaknesses tied to undisclosed personal relationships among senior management.
+
+30
+00:02:01.597 --> 00:02:04.026
+Narrator: That's part of the board's investigation into C.E.O.
+
+31
+00:02:04.026 --> 00:02:04.633
+Narrator: Jensen Huang.
+
+32
+00:02:04.633 --> 00:02:09.819
+Narrator: Nvidia says no past financial statements were misstated, and it plans to file by Wednesday's extended deadline.
+
+33
+00:02:10.169 --> 00:02:17.976
+Narrator: Second, the Wall Street Journal reported OpenAI ended November with about fifty billion dollars in annualized revenue, nearly twenty percent below its internal target.
+
+34
+00:02:17.976 --> 00:02:21.482
+Narrator: That hit chip stocks and Microsoft, which owns roughly a quarter of OpenAI.
+
+35
+00:02:21.482 --> 00:02:22.884
+Narrator: More on Microsoft in a minute.
+
+36
+00:02:23.234 --> 00:02:29.037
+Narrator: On the economy, Friday's jobs report showed employers cut six thousand jobs in November, while unemployment ticked down to four percent.
+
+37
+00:02:29.037 --> 00:02:36.631
+Narrator: Even so, the Federal Reserve meets Tuesday and Wednesday, and markets are pricing in a quarter-point rate hike on Wednesday, because inflation is still running well above target.
+
+38
+00:02:36.631 --> 00:02:38.637
+Narrator: November's consumer price index lands Thursday.
+
+39
+00:02:38.987 --> 00:02:42.017
+Narrator: Alright, here's the big one, and it's right in your CISSP wheelhouse.
+
+40
+00:02:42.017 --> 00:02:44.563
+Narrator: On Friday, Anthropic and OpenAI put out a joint statement.
+
+41
+00:02:44.563 --> 00:02:49.657
+Narrator: Using unreleased A.I. models, each company independently found weaknesses in cryptography that secures the internet.
+
+42
+00:02:49.657 --> 00:02:53.873
+Narrator: They say the problems come from the underlying math of certain algorithms, not from coding bugs.
+
+43
+00:02:53.873 --> 00:02:58.044
+Narrator: They haven't named the algorithms, and they say NIST's post-quantum standards are not affected.
+
+44
+00:02:58.044 --> 00:03:00.547
+Narrator: Both companies call it no immediate threat to the public.
+
+45
+00:03:00.547 --> 00:03:05.114
+Narrator: But both are pulling their own post-quantum migrations forward to the first half of twenty twenty-seven.
+
+46
+00:03:05.464 --> 00:03:06.344
+Narrator: Here's the context.
+
+47
+00:03:06.344 --> 00:03:14.174
+Narrator: Last Wednesday, the N.S.A. urged organizations to move to NIST's post-quantum standards, warning that adversaries are already harvesting encrypted data to decrypt later.
+
+48
+00:03:14.174 --> 00:03:17.787
+Narrator: Microsoft, Google, Apple, Amazon, Cloudflare, and Oracle backed that guidance.
+
+49
+00:03:17.787 --> 00:03:25.895
+Narrator: Separately, Google plans to stop trusting certificates from certificate authorities that use P two fifty-six elliptic curve keys starting March fifteenth, twenty twenty-seven.
+
+50
+00:03:25.895 --> 00:03:32.381
+Narrator: And over the weekend, Reuters and Axios reported the N.S.A. asked Google, OpenAI, and Anthropic to pause certain A.I. cryptography research.
+
+51
+00:03:32.731 --> 00:03:35.911
+Narrator: Why it matters to you: the timeline for crypto agility just got shorter.
+
+52
+00:03:35.911 --> 00:03:37.015
+Narrator: Start a crypto inventory.
+
+53
+00:03:37.015 --> 00:03:46.555
+Narrator: Know where you depend on elliptic curve certificates, on V.P.N.s, firewalls, Wi-Fi, and any internal certificate authority, and ask your vendors for their post-quantum roadmaps now rather than in a panic next spring.
+
+54
+00:03:46.905 --> 00:03:49.679
+Narrator: Next up, Microsoft three sixty-five and Entra, and there's a lot.
+
+55
+00:03:49.679 --> 00:03:53.991
+Narrator: Microsoft's stock fell eight point seven percent last week, its worst week since March twenty twenty.
+
+56
+00:03:53.991 --> 00:04:00.096
+Narrator: Beyond OpenAI, Microsoft's commercial chief told a conference the mid-November outage will trim cloud growth by one to two points this quarter.
+
+57
+00:04:00.096 --> 00:04:09.615
+Narrator: His words: "We let the world down." That's the outage of November twelfth and thirteenth, when Exchange Online was down for close to twenty-four hours and took Teams, Copilot, Defender, Purview, and Intune features with it.
+
+58
+00:04:09.615 --> 00:04:12.049
+Narrator: Here's the action item: S.L.A. credits are not automatic.
+
+59
+00:04:12.049 --> 00:04:15.720
+Narrator: You have to file the claim for each tenant, and the deadline is December thirty-first.
+
+60
+00:04:16.070 --> 00:04:20.824
+Narrator: Second Microsoft item: the dash Credential parameter for Connect dash Exchange Online and Connect dash I.P.P.S.
+
+61
+00:04:20.824 --> 00:04:22.366
+Narrator: Session is being retired this month.
+
+62
+00:04:22.366 --> 00:04:23.480
+Narrator: New module builds drop it.
+
+63
+00:04:23.480 --> 00:04:32.561
+Narrator: If you've got scheduled tasks or scripts that sign in with a stored username and password, move them to app-only auth with an Entra app registration and a certificate, or a managed identity for Azure-hosted jobs.
+
+64
+00:04:32.911 --> 00:04:34.687
+Narrator: Which brings us to threats and C.V.E.s.
+
+65
+00:04:34.687 --> 00:04:36.918
+Narrator: Okay, here's the one you'll want to act on today.
+
+66
+00:04:36.918 --> 00:04:44.158
+Narrator: C.I.S.A. added three actively exploited flaws to its Known Exploited Vulnerabilities catalog on Friday, all with a federal due date of today, December seventh.
+
+67
+00:04:44.158 --> 00:04:47.072
+Narrator: The headliner is an incorrect-authorization flaw in Azure A.P.I.
+
+68
+00:04:47.072 --> 00:04:49.713
+Narrator: Management, the Classic tier only, rated nine point eight.
+
+69
+00:04:49.713 --> 00:04:54.768
+Narrator: An unauthenticated attacker can send crafted requests and perform admin operations, including managing secrets.
+
+70
+00:04:54.768 --> 00:04:59.003
+Narrator: Microsoft fixed it on the service side on November nineteenth, so there's nothing to install.
+
+71
+00:04:59.003 --> 00:05:02.190
+Narrator: But the fix does not invalidate credentials that were already exposed.
+
+72
+00:05:02.190 --> 00:05:03.693
+Narrator: If any of your tenants run A.P.I.
+
+73
+00:05:03.693 --> 00:05:10.979
+Narrator: Management Classic, rotate the secrets stored in it, rotate any Key Vault secrets it references, and check for unusual activity wherever those credentials work.
+
+74
+00:05:11.329 --> 00:05:17.180
+Narrator: The other two are privilege flaws in PingIDM, Ping Identity's identity management platform, both rated nine point three.
+
+75
+00:05:17.180 --> 00:05:19.862
+Narrator: If you have PingIDM anywhere, apply the vendor patches.
+
+76
+00:05:20.212 --> 00:05:21.572
+Narrator: Also, Patch Tuesday is tomorrow.
+
+77
+00:05:21.572 --> 00:05:26.589
+Narrator: Heads up: Windows eleven version twenty-three H two reached end of support in November, so those machines get nothing.
+
+78
+00:05:26.589 --> 00:05:32.073
+Narrator: And Windows Server twenty sixteen is heading into the paid Extended Security Updates program, so budget for ESU or plan the move.
+
+79
+00:05:32.073 --> 00:05:38.025
+Narrator: And a quick breach note: Reuters reports battery maker LG Energy Solution halted production at all its plants worldwide after a cyberattack.
+
+80
+00:05:38.375 --> 00:05:38.836
+Narrator: On to A.I.
+
+81
+00:05:38.836 --> 00:05:43.028
+Narrator: Alibaba released Qwen four, thirty-five B A three B, under the Apache two point oh license.
+
+82
+00:05:43.028 --> 00:05:48.925
+Narrator: It's a mixture-of-experts model with about three billion active parameters, image input, and a one-million-token context window.
+
+83
+00:05:48.925 --> 00:05:56.159
+Narrator: The smallest compressed version needs roughly nine point three gigabytes of memory, so it's very friendly to a unified-memory Mac or a single consumer G.P.U.
+
+84
+00:05:56.159 --> 00:06:00.996
+Narrator: Amazon released Ergo, an open-weight coding and agent model with one point one trillion total parameters.
+
+85
+00:06:00.996 --> 00:06:04.912
+Narrator: Google rolled out Gemini four Live to developers for real-time voice and translation.
+
+86
+00:06:04.912 --> 00:06:11.039
+Narrator: And Anthropic is reportedly holding back general release of its next frontier models and pushing its next pretraining run to January.
+
+87
+00:06:11.039 --> 00:06:19.793
+Narrator: On the hardware side, Micron's C.E.O. says the company is basically out of smartphone flash memory and is shifting output to data center S.S.D.s, so don't expect storage prices to ease soon.
+
+88
+00:06:20.143 --> 00:06:21.092
+Narrator: Quick big tech hits.
+
+89
+00:06:21.092 --> 00:06:24.176
+Narrator: Bloomberg reports Apple is weighing an App Store for A.I. agents.
+
+90
+00:06:24.176 --> 00:06:28.494
+Narrator: Amazon is preparing to sell its Trainium four and Graviton five chips to outside customers.
+
+91
+00:06:28.494 --> 00:06:32.623
+Narrator: And Cursor, the A.I. code editor, is being renamed Grok Build after SpaceX acquired it.
+
+92
+00:06:32.973 --> 00:06:34.683
+Narrator: Okay, let's recap your action items.
+
+93
+00:06:34.683 --> 00:06:36.393
+Narrator: One: if any tenant uses Azure A.P.I.
+
+94
+00:06:36.393 --> 00:06:41.191
+Narrator: Management Classic, rotate its secrets and referenced Key Vault secrets today, and patch any PingIDM.
+
+95
+00:06:41.191 --> 00:06:45.610
+Narrator: Two: file S.L.A. credit claims for the November Exchange outage before December thirty-first.
+
+96
+00:06:45.610 --> 00:06:50.075
+Narrator: Three: find and migrate any Exchange Online scripts still using the dash Credential parameter.
+
+97
+00:06:50.075 --> 00:06:54.209
+Narrator: Four: get ready for Patch Tuesday tomorrow, and flag those Server twenty sixteen boxes.
+
+98
+00:06:54.209 --> 00:06:58.247
+Narrator: And five: start that post-quantum crypto inventory, beginning with your certificates.
+
+99
+00:06:58.597 --> 00:06:59.685
+Narrator: That's your briefing, Chad.
+
+100
+00:06:59.685 --> 00:07:02.949
+Narrator: Stay warm tonight, have a great Monday at Compass, and I'll talk to you tomorrow!
