@@ -13,6 +13,27 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <item>
+      <title>Tue Dec 15: NemesIIS IIS attacks, unpatched Exchange zero-day, Azure outage</title>
+      <description>IIS servers are under mass attack via the NemesIIS flaw and an Exchange OWA zero-day remains unpatched; plus Monday's market reversal, today's PPI, a major Azure storage outage, and new AI models.</description>
+      <content:encoded><![CDATA[<p>IIS servers are under mass attack via the NemesIIS flaw and an Exchange OWA zero-day remains unpatched; plus Monday&#x27;s market reversal, today&#x27;s PPI, a major Azure storage outage, and new AI models.</p><p><a href="https://chadlemke.github.io/daily_briefing-podcast/episodes/daily-briefing-2026-12-15.html">Read the full transcript</a></p><h3>Sources</h3><ul>
+<li>Weather: <a href="https://tgftp.ncep.noaa.gov/data/forecasts/discussion/forth_worth.txt">NWS Fort Worth Area Forecast Discussion</a>; <a href="https://forecast.weather.gov/MapClick.php?lat=32.78&amp;lon=-97.35">NWS Forecast, Fort Worth</a></li>
+<li>Local: <a href="https://fortworthreport.org/2026/12/14/fort-worths-new-customer-service-store-expected-to-draw-63k-toll-customers-annually/">Fort Worth's new customer service store expected to draw 63K toll customers annually (Fort Worth Report)</a>; <a href="https://fortworthreport.org/">Fort Worth Report</a></li>
+<li>Headlines: <a href="https://www.10things.news/p/10-things-global-news-14th-december">10 Things Global News, Dec 14 2026</a>; <a href="https://openchronicle.org/2026/12/14/53416/">Global News Brief: Dec 14 2026 (Open Chronicle)</a></li>
+<li>Markets: <a href="https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212215163.html">How major US stock indexes fared Monday 12/14/2026 (AP via Yahoo Finance)</a>; <a href="https://vistapglobal.com/stocks-reverse-hard-as-tech-and-banks-drag-with-oracle-earnings-and-the-fed-rate-path-in-focus-daily-market-summary-for-monday-december-14-2026-amc-ant-eprx-googl-meta-modd-mu-orcl-ser/">Daily Market Summary, Dec 14 2026 (Vista Partners)</a></li>
+<li>Microsoft cloud: <a href="https://fourweekmba.com/ai-azure-storage-outage-hits-58-regions-no-eta-for-full-fix/">Azure Storage Outage Hits 58 Regions (FourWeekMBA)</a>; <a href="https://www.techiessphere.com/2026/12/daily-tech-digest-14-dec-2026-major.html">Daily Tech Digest, 14 Dec 2026 (Techies Sphere)</a></li>
+<li>Threats &amp; CVEs: <a href="https://csoonline.com/article/4258791/critical-microsoft-nemesiis-flaw-exploited-broadly-hours-after-patch.html">Critical Microsoft NemesIIS flaw exploited broadly hours after patch (CSO)</a>; <a href="https://www.ghacks.net/2026/12/07/microsoft-warns-of-an-exploited-exchange-server-zero-day-with-no-patch-yet/">Microsoft warns of an exploited Exchange Server zero-day with no patch yet (gHacks)</a>; <a href="https://securityweek.com/microsofts-december-patches-fix-1300-flaws-but-not-the-exchange-zero-day">Microsoft's December patches fix 1,300 flaws but not the Exchange zero-day (SecurityWeek)</a>; <a href="https://www.squaredtech.co/exploited-vulnerabilities-this-week-12-new-cisa-kev-entries-dec-713">CISA KEV Weekly: 12 New Exploited Flaws, Dec 7–13 (SquaredTech)</a>; <a href="https://bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services">HashiCorp confirms Terraform cloud breach (BleepingComputer)</a></li>
+<li>AI: <a href="https://www.thecodew.com/2026/12/ai-watch-december-14-2026.html">AI Watch: December 14, 2026 (The CODEW)</a>; <a href="https://theneuron.ai/digest/everything-that-happened-in-ai-today-december-14-2026">Everything That Happened in AI Today, Dec 14 (The Neuron)</a></li>
+<li>Big tech: <a href="https://www.techiessphere.com/2026/12/daily-tech-digest-14-dec-2026-major.html">Daily Tech Digest, 14 Dec 2026 (Techies Sphere)</a></li>
+</ul>]]></content:encoded>
+      <link>https://chadlemke.github.io/daily_briefing-podcast/episodes/daily-briefing-2026-12-15.html</link>
+      <podcast:transcript url="https://chadlemke.github.io/daily_briefing-podcast/episodes/daily-briefing-2026-12-15.vtt" type="text/vtt" language="en-us"/>
+      <enclosure url="https://chadlemke.github.io/daily_briefing-podcast/episodes/daily-briefing-2026-12-15.mp3" length="3425172" type="audio/mpeg"/>
+      <guid isPermaLink="false">daily-briefing-2026-12-15</guid>
+      <pubDate>Tue, 15 Dec 2026 11:30:00 +0000</pubDate>
+      <itunes:duration>7:08</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Mon Dec 14: Emergency IIS patch, Exchange zero-day, North Texas snow</title>
       <description>Reboot after Microsoft's emergency IIS fix, mitigate the unpatched Exchange Server zero-day, and patch Fortinet and Palo Alto gear; plus a wet-snow chance, the Fed hike fallout, and the Meta outage.</description>
       <content:encoded><![CDATA[<p>Reboot after Microsoft&#x27;s emergency IIS fix, mitigate the unpatched Exchange Server zero-day, and patch Fortinet and Palo Alto gear; plus a wet-snow chance, the Fed hike fallout, and the Meta outage.</p><p><a href="https://chadlemke.github.io/daily_briefing-podcast/episodes/daily-briefing-2026-12-14.html">Read the full transcript</a></p><h3>Sources</h3><ul>
