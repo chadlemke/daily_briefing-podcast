@@ -13,6 +13,26 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <item>
+      <title>Thu Dec 17: 22 CISA KEV flaws, chip rebound, SCOTUS takes Carroll case</title>
+      <description>CISA adds 22 exploited flaws with a Friday deadline, led by a perfect-ten Cisco ASA bug; chips lead a market rebound on the Micron-Apple deal; plus the prisoner swap, the Carroll appeal, AI news, and a Friday freeze.</description>
+      <content:encoded><![CDATA[<p>CISA adds 22 exploited flaws with a Friday deadline, led by a perfect-ten Cisco ASA bug; chips lead a market rebound on the Micron-Apple deal; plus the prisoner swap, the Carroll appeal, AI news, and a Friday freeze.</p><p><a href="https://chadlemke.github.io/daily_briefing-podcast/episodes/daily-briefing-2026-12-17.html">Read the full transcript</a></p><h3>Sources</h3><ul>
+<li>Weather: <a href="https://tgftp.ncep.noaa.gov/data/forecasts/discussion/forth_worth.txt">NWS Fort Worth Area Forecast Discussion</a>; <a href="https://www.weather.gov/fwd/localwatchwarnings">NWS Fort Worth local watches and warnings</a></li>
+<li>Local: <a href="https://hyperlocalloop.com/heritage-homeowners-association-drops-lawsuits-as-keller-isd-moves-to-block-future-district-splits/">Heritage Homeowners Association drops lawsuits as Keller ISD moves to block future district splits</a>; <a href="https://www.kera.org/2026/12/16/fort-worth-homeowners-drop-lawsuits-over-failed-keller-isd-split/">Fort Worth homeowners drop lawsuits over failed Keller ISD split (KERA)</a></li>
+<li>Threats &amp; CVEs: <a href="https://theterminal.space/security/cisa-kev-22-additions-three-day-deadline-cisco-asa-10-0">CISA KEV adds 22 flaws, 18 due Dec. 19, incl. Cisco ASA 10.0</a>; <a href="https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog">CISA Adds 22 Known Exploited Vulnerabilities to Catalog</a></li>
+<li>Headlines: <a href="https://www.cbsnews.com/news/russia-ukraine-war-kushner-witkoff-prisoner-swap-second-day/">Kushner and Witkoff meet with Russian and Ukrainian officials on second day of mass prisoner swap (CBS News)</a>; <a href="https://kyivindependent.com/exclusive-trumps-envoys-expected-to-attend-major-ukraine-russia-pow-exchange-on-dec-16/">Trump's envoys expected to attend major POW exchange (Kyiv Independent)</a>; <a href="https://qz.com/supreme-court-trump-carroll-defamation-appeal-121626">Supreme Court takes up Trump appeal of $83 million Carroll verdict (Quartz)</a>; <a href="https://mprnews.org/story/2026/12/15/border-patrol-agent-charged-with-murder-in-alex-pretti-killing-during-minnesota-ice-surge">Border Patrol agent charged with murder in killing of Alex Pretti (MPR News)</a></li>
+<li>Financial: <a href="https://portfolio-terminal.com/markets/stock-market-close/december-16-2026">Stock Market Close December 16, 2026</a>; <a href="https://thecompanychronicle.com/story/stocks-close-chips-jump-6-percent-10-year-4-90-december-16-2026">Stocks close higher: chip stocks jump 6%</a></li>
+<li>AI: <a href="https://creati.ai/ai-news/2026-12-16/">AI News - December 16, 2026 (Creati.ai)</a>; <a href="https://llmcheck.net/blog/state-of-open-source-local-llms-december-2026/">Best Local LLMs for Mac, December 2026: Qwen 4 Takes #1</a>; <a href="https://www.techmeme.com/261215/p10">Techmeme, Dec 15, 2026</a></li>
+<li>Big tech: <a href="https://www.techmeme.com/261215/p10">Techmeme, Dec 15, 2026</a></li>
+</ul>]]></content:encoded>
+      <link>https://chadlemke.github.io/daily_briefing-podcast/episodes/daily-briefing-2026-12-17.html</link>
+      <podcast:transcript url="https://chadlemke.github.io/daily_briefing-podcast/episodes/daily-briefing-2026-12-17.vtt" type="text/vtt" language="en-us"/>
+      <enclosure url="https://chadlemke.github.io/daily_briefing-podcast/episodes/daily-briefing-2026-12-17.mp3" length="2958036" type="audio/mpeg"/>
+      <guid isPermaLink="false">daily-briefing-2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 11:30:00 +0000</pubDate>
+      <itunes:duration>6:09</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Wed Dec 16: vCenter flaw under attack, Dow drops 786, Azure outages</title>
       <description>A VMware vCenter auth-bypass flaw hits CISA's KEV list with a Friday deadline, stocks slide on Fed rate-hike talk, and Microsoft's cloud has a rough few days. Plus the G20 Christmas ceasefire, a windy forecast, and AI news.</description>
       <content:encoded><![CDATA[<p>A VMware vCenter auth-bypass flaw hits CISA&#x27;s KEV list with a Friday deadline, stocks slide on Fed rate-hike talk, and Microsoft&#x27;s cloud has a rough few days. Plus the G20 Christmas ceasefire, a windy forecast, and AI news.</p><p><a href="https://chadlemke.github.io/daily_briefing-podcast/episodes/daily-briefing-2026-12-16.html">Read the full transcript</a></p><h3>Sources</h3><ul>
