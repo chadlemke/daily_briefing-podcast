@@ -1,0 +1,345 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:00.844
+Narrator: Good morning, Chad!
+
+2
+00:00:00.844 --> 00:00:04.266
+Narrator: It's Thursday, December seventeenth, and welcome back to your Daily Briefing.
+
+3
+00:00:04.266 --> 00:00:12.043
+Narrator: Today: CISA drops twenty-two exploited flaws on the catalog with a Friday deadline, chip stocks roar back on a big Micron and Apple deal, and the Supreme Court takes up the E.
+
+4
+00:00:12.043 --> 00:00:12.843
+Narrator: Jean Carroll case.
+
+5
+00:00:13.193 --> 00:00:14.051
+Narrator: Let's start outside.
+
+6
+00:00:14.051 --> 00:00:20.793
+Narrator: The National Weather Service in Fort Worth has us dry and cooler today, with clear skies and highs in the mid to upper fifties after a night in the thirties.
+
+7
+00:00:20.793 --> 00:00:22.468
+Narrator: Yesterday's gusty south winds are gone.
+
+8
+00:00:22.468 --> 00:00:29.425
+Narrator: Friday, another cold front slides through with breezy southwest winds, highs in the low sixties, and lows Friday night down in the upper twenties to mid thirties.
+
+9
+00:00:29.425 --> 00:00:31.443
+Narrator: So yes, scrape the windshield Saturday morning.
+
+10
+00:00:31.443 --> 00:00:36.682
+Narrator: Then it warms up fast, back into the low to mid seventies by Monday, with a chance of storms Tuesday night into Wednesday.
+
+11
+00:00:36.682 --> 00:00:38.915
+Narrator: No watches or warnings for Tarrant County right now.
+
+12
+00:00:39.265 --> 00:00:41.780
+Narrator: Closer to home, some news from right in your neighborhood.
+
+13
+00:00:41.780 --> 00:00:49.414
+Narrator: The Heritage Homeowners Association in north Fort Worth voted Monday to drop its two lawsuits against former Keller I.S.D. trustees over that failed plan to split the district.
+
+14
+00:00:49.414 --> 00:00:51.626
+Narrator: No settlement, and no court ever found a violation.
+
+15
+00:00:51.626 --> 00:00:59.736
+Narrator: The association's chairman said the move follows new district leadership and a proposed policy that would stop the board from starting a district split just by passing a board resolution.
+
+16
+00:00:59.736 --> 00:01:01.775
+Narrator: Trustees are set to consider that policy today.
+
+17
+00:01:01.775 --> 00:01:07.760
+Narrator: And the leftover money from the residents' task force, which raised over seventy thousand dollars, is going back to Keller I.S.D. schools.
+
+18
+00:01:08.110 --> 00:01:09.816
+Narrator: Okay, here's the one you'll want to act on.
+
+19
+00:01:09.816 --> 00:01:15.132
+Narrator: On Wednesday, CISA added twenty-two actively exploited vulnerabilities to its Known Exploited Vulnerabilities catalog in a single day.
+
+20
+00:01:15.132 --> 00:01:18.187
+Narrator: Eighteen of them have a federal due date of this Friday, December nineteenth.
+
+21
+00:01:18.187 --> 00:01:21.281
+Narrator: That's a three-day window, which tells you how seriously CISA is taking these.
+
+22
+00:01:21.281 --> 00:01:26.201
+Narrator: The other four, covering Google Chromium, Adobe Experience Manager, Grafana, and Liferay Portal, are due December thirtieth.
+
+23
+00:01:26.551 --> 00:01:32.107
+Narrator: The headliner is a remote code execution flaw in Cisco's Adaptive Security Appliance and Firepower Threat Defense software.
+
+24
+00:01:32.107 --> 00:01:33.191
+Narrator: It scores a perfect ten.
+
+25
+00:01:33.191 --> 00:01:38.069
+Narrator: An attacker with no credentials can send crafted web requests to the V.P.N. web server and run code as root.
+
+26
+00:01:38.069 --> 00:01:43.128
+Narrator: If you or any of your clients have an internet-facing Cisco firewall doing V.P.N., that is job one this morning.
+
+27
+00:01:43.128 --> 00:01:57.627
+Narrator: Also on the Friday list: a critical flaw in Fortinet's FortiWeb, a perfect-ten bug in SAP NetWeaver, a critical flaw in Veeam Service Provider Console, an old Zyxel firewall bug, the Next dot J S middleware authorization bypass, and a Windows H.T.T.P. dot sys flaw that's reportedly being chained with another I.I.S. bug.
+
+28
+00:01:57.977 --> 00:01:59.794
+Narrator: Why does this matter to you specifically?
+
+29
+00:01:59.794 --> 00:02:01.965
+Narrator: Veeam Service Provider Console is M.S.P. tooling.
+
+30
+00:02:01.965 --> 00:02:06.971
+Narrator: If you run it, or a backup vendor runs it on your behalf, it's a front door to a lot of clients' backups at once.
+
+31
+00:02:06.971 --> 00:02:11.268
+Narrator: And that H.T.T.P. dot sys flaw lands right after the I.I.S. attacks we covered earlier this week.
+
+32
+00:02:11.268 --> 00:02:12.154
+Narrator: So here's the order.
+
+33
+00:02:12.154 --> 00:02:13.616
+Narrator: Cisco A.S.A. and Firepower first.
+
+34
+00:02:13.616 --> 00:02:18.002
+Narrator: Then FortiWeb, Veeam Service Provider Console, and SAP, since those can be hit without credentials.
+
+35
+00:02:18.002 --> 00:02:20.926
+Narrator: Then Windows H.T.T.P. dot sys on anything exposed to the internet.
+
+36
+00:02:20.926 --> 00:02:24.382
+Narrator: CISA hasn't said who's exploiting these or how, so assume the worst and patch.
+
+37
+00:02:24.732 --> 00:02:25.519
+Narrator: Now the headlines.
+
+38
+00:02:25.519 --> 00:02:30.813
+Narrator: First, the largest prisoner exchange of the Russia and Ukraine war continued Wednesday at the Ukraine and Belarus border.
+
+39
+00:02:30.813 --> 00:02:37.988
+Narrator: Five hundred prisoners from each side were swapped Tuesday, and Russia's ambassador to Belarus said five hundred two more from each side were handed over Wednesday.
+
+40
+00:02:37.988 --> 00:02:42.231
+Narrator: U.S. envoys Steve Witkoff and Jared Kushner attended and met briefly with both negotiating teams.
+
+41
+00:02:42.231 --> 00:02:48.006
+Narrator: The full deal covers three thousand four hundred four prisoners, with another exchange of about seven hundred planned by year's end.
+
+42
+00:02:48.006 --> 00:02:53.825
+Narrator: Separately, the two sides have agreed to a holiday ceasefire over Christmas, New Year's Day, and Orthodox Christmas in early January.
+
+43
+00:02:54.175 --> 00:02:59.478
+Narrator: Second, the Supreme Court agreed Wednesday to hear the Justice Department's appeal of the eighty-three million dollar defamation verdict E.
+
+44
+00:02:59.478 --> 00:03:01.043
+Narrator: Jean Carroll won against President Trump.
+
+45
+00:03:01.043 --> 00:03:04.744
+Narrator: The question is whether his twenty nineteen statements were made as part of his job as president.
+
+46
+00:03:04.744 --> 00:03:09.246
+Narrator: If so, a federal law called the Westfall Act would make the government the defendant and could get the case dismissed.
+
+47
+00:03:09.246 --> 00:03:12.223
+Narrator: The Court declined to take up Trump's separate presidential immunity argument.
+
+48
+00:03:12.573 --> 00:03:22.603
+Narrator: Third, prosecutors in Hennepin County, Minnesota charged a Border Patrol agent with two counts of second-degree murder in the January shooting death of Alex Pretti, an intensive care nurse, during a federal immigration operation in Minneapolis.
+
+49
+00:03:22.603 --> 00:03:25.398
+Narrator: It's the first criminal charge against a federal agent in that case.
+
+50
+00:03:25.398 --> 00:03:30.578
+Narrator: A nationwide arrest warrant has been issued, and the Department of Homeland Security called the charges politically motivated.
+
+51
+00:03:30.928 --> 00:03:31.596
+Narrator: Let's talk money.
+
+52
+00:03:31.596 --> 00:03:34.231
+Narrator: Wall Street snapped back Wednesday after a rough start to the week.
+
+53
+00:03:34.231 --> 00:03:39.381
+Narrator: The Dow gained about two hundred three points, or zero point four percent, to close near forty-seven thousand nine hundred sixteen.
+
+54
+00:03:39.381 --> 00:03:43.313
+Narrator: The S and P five hundred rose one point two percent to about six thousand nine hundred seventy-four.
+
+55
+00:03:43.313 --> 00:03:47.205
+Narrator: The Nasdaq jumped one point five percent to roughly twenty-three thousand four hundred forty-eight.
+
+56
+00:03:47.555 --> 00:03:48.694
+Narrator: Chips did the heavy lifting.
+
+57
+00:03:48.694 --> 00:03:51.215
+Narrator: The Philadelphia semiconductor index soared about six percent.
+
+58
+00:03:51.215 --> 00:04:00.244
+Narrator: Micron rose nearly eight percent after it and Apple announced roughly eight and a half billion dollars in commitments for memory chips made in Manassas, Virginia, though production isn't expected until twenty twenty-eight.
+
+59
+00:04:00.244 --> 00:04:01.626
+Narrator: A.M.D. climbed about nine percent.
+
+60
+00:04:01.626 --> 00:04:07.889
+Narrator: Nvidia rose about three and a half percent, helped by Beijing's account of a Trump and Xi dinner saying the U.S. is willing to export more chips to China.
+
+61
+00:04:07.889 --> 00:04:10.166
+Narrator: Worth noting, that's China's version, with no specifics.
+
+62
+00:04:10.166 --> 00:04:18.381
+Narrator: Meanwhile, the ten-year Treasury yield climbed to about four point nine percent, and gold futures slipped about one point six percent to around three thousand six hundred seventy-eight dollars an ounce.
+
+63
+00:04:18.381 --> 00:04:20.659
+Narrator: Today, watch weekly jobless claims and building permits.
+
+64
+00:04:21.009 --> 00:04:21.376
+Narrator: Now A.I.
+
+65
+00:04:21.376 --> 00:04:25.192
+Narrator: OpenAI launched Skydive, a ChatGPT feature that controls your Mac by voice or text.
+
+66
+00:04:25.192 --> 00:04:31.720
+Narrator: It's rolling out on mac O S for Pro and Business Premium users, and OpenAI says it responds seventeen times faster than its previous approach.
+
+67
+00:04:31.720 --> 00:04:38.754
+Narrator: From a security angle, that's another agent with hands on the keyboard, so expect it to show up in conversations about what's allowed on managed devices.
+
+68
+00:04:38.754 --> 00:04:45.236
+Narrator: Nvidia released Nemotron three point five, an open eight billion parameter model built for routing and safety checks in A.I. agent workflows.
+
+69
+00:04:45.236 --> 00:04:48.914
+Narrator: Anthropic named Arm a lead co-developer of a hardware standard for physical A.I.
+
+70
+00:04:48.914 --> 00:04:58.798
+Narrator: And on the local L.L.M. front, Alibaba's open-weight Qwen four, a thirty-five billion parameter mixture-of-experts model with only about three billion parameters active per token, is topping local rankings for Macs.
+
+71
+00:04:58.798 --> 00:05:07.119
+Narrator: It needs about twenty-seven gigabytes, so a thirty-two gigabyte unified-memory Mac is the minimum, and community tests report well over a hundred tokens per second on an M five Max.
+
+72
+00:05:07.469 --> 00:05:08.347
+Narrator: Big tech quick hits.
+
+73
+00:05:08.347 --> 00:05:14.447
+Narrator: Oracle posted second-quarter revenue up thirty-eight percent to twenty-two point one billion dollars, with cloud revenue up eighty percent.
+
+74
+00:05:14.447 --> 00:05:20.855
+Narrator: Oracle also confirmed Microsoft wound down a large cloud contract, and Oracle resold that G.P.U. cluster within hours at a twelve percent premium.
+
+75
+00:05:20.855 --> 00:05:22.961
+Narrator: That tells you how tight G.P.U. supply still is.
+
+76
+00:05:22.961 --> 00:05:28.140
+Narrator: Reuters reports Nvidia told Chinese customers it's halting shipments of four chips that comply with U.S. export rules.
+
+77
+00:05:28.140 --> 00:05:35.951
+Narrator: French regulators fined Meta two hundred seventy-five million euros, about two hundred ninety-five million dollars, for abusing its dominance in the local social media ad market.
+
+78
+00:05:35.951 --> 00:05:41.042
+Narrator: And European Union member states voted to back Tesla's assisted driving rollout across the twenty-seven nation bloc.
+
+79
+00:05:41.392 --> 00:05:43.169
+Narrator: Alright, let's recap your action items.
+
+80
+00:05:43.169 --> 00:05:46.587
+Narrator: One: patch internet-facing Cisco A.S.A. and Firepower V.P.N. devices today.
+
+81
+00:05:46.587 --> 00:05:49.504
+Narrator: That flaw is a perfect ten and the federal deadline is tomorrow.
+
+82
+00:05:49.504 --> 00:05:56.431
+Narrator: Two: check FortiWeb, SAP NetWeaver, and especially Veeam Service Provider Console across your clients, then Windows H.T.T.P. dot sys on exposed servers.
+
+83
+00:05:56.431 --> 00:06:00.351
+Narrator: Three: if you've got any Next dot J S apps around, confirm they're on a fixed version.
+
+84
+00:06:00.351 --> 00:06:04.042
+Narrator: And four: bring the plants in Friday night, because we're flirting with freezing.
+
+85
+00:06:04.392 --> 00:06:06.106
+Narrator: That's your Daily Briefing for Thursday.
+
+86
+00:06:06.106 --> 00:06:09.320
+Narrator: Go knock out those firewalls, stay warm, and I'll catch you tomorrow, Chad!
