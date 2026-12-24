@@ -1,0 +1,401 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:00.818
+Narrator: Good morning, Chad!
+
+2
+00:00:00.818 --> 00:00:04.219
+Narrator: It's Thursday, December twenty-fourth, and welcome back to your Daily Briefing.
+
+3
+00:00:04.219 --> 00:00:05.080
+Narrator: Merry Christmas Eve!
+
+4
+00:00:05.080 --> 00:00:14.208
+Narrator: Today: an A.I.-driven attack that used stolen Ivanti credentials to get into Entra I.D. tenants, an Apple zero-day with a Christmas Day patch deadline, and the Dow closing above fifty thousand for the first time.
+
+5
+00:00:14.558 --> 00:00:15.431
+Narrator: Let's start outside.
+
+6
+00:00:15.431 --> 00:00:16.130
+Narrator: It's a cold one.
+
+7
+00:00:16.130 --> 00:00:23.333
+Narrator: The Fort Worth National Weather Service office has a low around twenty-nine at D.F.W. this morning, so up here around Alliance you're starting in the upper twenties.
+
+8
+00:00:23.333 --> 00:00:26.607
+Narrator: Expect partly cloudy skies, a high near fifty-one, and zero chance of rain.
+
+9
+00:00:26.607 --> 00:00:30.755
+Narrator: Christmas Day looks even better: sunny, a low near thirty-three, and a high around sixty-three.
+
+10
+00:00:30.755 --> 00:00:37.216
+Narrator: The storms and the arctic front came through earlier in the week, and none of the sources I checked list any watches or warnings for Tarrant County.
+
+11
+00:00:37.216 --> 00:00:40.621
+Narrator: Bundle up for the Christmas Eve services tonight, but the roads should be dry.
+
+12
+00:00:40.971 --> 00:00:43.550
+Narrator: Local news, and this one is literally in your neighborhood.
+
+13
+00:00:43.550 --> 00:00:51.067
+Narrator: Governor Abbott has set a special election for Texas House District ninety-three, which sits entirely in Tarrant County and covers parts of Fort Worth, Saginaw, and Haslet.
+
+14
+00:00:51.067 --> 00:00:57.405
+Narrator: Democrat Ericka Lomick won the seat in November but was ruled ineligible over a two thousand eleven mortgage fraud guilty plea in North Carolina.
+
+15
+00:00:57.405 --> 00:00:59.153
+Narrator: The do-over is Tuesday, February second.
+
+16
+00:00:59.153 --> 00:01:04.747
+Narrator: Early voting runs January twentieth through the twenty-ninth, and candidates have until five P.M. on December thirtieth to file.
+
+17
+00:01:04.747 --> 00:01:10.341
+Narrator: Also, for something lighter, the Fort Worth Report says the Armed Forces Bowl in Fort Worth is getting an F-thirty-five flyover.
+
+18
+00:01:10.691 --> 00:01:11.466
+Narrator: Now the headlines.
+
+19
+00:01:11.466 --> 00:01:16.805
+Narrator: First, Russia and Ukraine began a forty-eight-hour Christmas ceasefire Wednesday evening, running through the end of Friday.
+
+20
+00:01:16.805 --> 00:01:23.178
+Narrator: It's the first of three holiday truces brokered by the United States, and the last is planned for Orthodox Christmas, January fifth through seventh.
+
+21
+00:01:23.178 --> 00:01:24.340
+Narrator: It came after a deadly day.
+
+22
+00:01:24.340 --> 00:01:31.789
+Narrator: Al Jazeera reports that Russian attacks killed at least twenty people across Ukraine in the day before the truce, including at least five in Kyiv and eleven in Zaporizhzhia.
+
+23
+00:01:31.789 --> 00:01:35.965
+Narrator: Both sides say they'll observe it, but talks on a permanent end to the war haven't made progress.
+
+24
+00:01:36.315 --> 00:01:42.383
+Narrator: Second, President Trump was scheduled to sign the farm bill Wednesday afternoon at Mar-a-Lago, and CBS has since run a headline that he signed it.
+
+25
+00:01:42.383 --> 00:01:47.828
+Narrator: It's the first five-year farm bill since two thousand eighteen, projected at nearly one point four trillion dollars over ten years.
+
+26
+00:01:47.828 --> 00:01:54.769
+Narrator: It allows year-round sales of E fifteen gasoline nationwide, raises farm loan limits, and delays some state cost-sharing changes to SNAP food assistance for two years.
+
+27
+00:01:55.119 --> 00:02:00.430
+Narrator: Third, in Lebanon, Hezbollah supporters blocked roads in and around Beirut as protests against the government intensified.
+
+28
+00:02:00.430 --> 00:02:06.394
+Narrator: The protests began December first, after the cabinet sent a case about smuggled Hezbollah explosives to the country's top security court.
+
+29
+00:02:06.394 --> 00:02:10.137
+Narrator: One protester was shot and killed in Beirut on Sunday, and police arrested the gunman.
+
+30
+00:02:10.487 --> 00:02:10.942
+Narrator: Money time.
+
+31
+00:02:10.942 --> 00:02:12.223
+Narrator: Wednesday was a strong session.
+
+32
+00:02:12.223 --> 00:02:17.390
+Narrator: The Dow gained three hundred twenty-five points, about seven tenths of a percent, to close at fifty thousand one hundred six.
+
+33
+00:02:17.390 --> 00:02:19.416
+Narrator: That's its first close ever above fifty thousand.
+
+34
+00:02:19.416 --> 00:02:27.394
+Narrator: The S and P five hundred rose about eight tenths of a percent to seven thousand three hundred seventy-eight, and the Nasdaq jumped about one point one percent to just over twenty-five thousand.
+
+35
+00:02:27.394 --> 00:02:30.990
+Narrator: Chip stocks bounced, with Nvidia up around three to four percent after a rough Tuesday.
+
+36
+00:02:30.990 --> 00:02:35.454
+Narrator: Anthropic shares rose more than nine percent, recovering most of an eleven percent drop earlier in the week.
+
+37
+00:02:35.454 --> 00:02:40.704
+Narrator: Rare earth names MP Materials and USA Rare Earth gained six to seven percent on reports that Beijing may tighten export limits.
+
+38
+00:02:40.704 --> 00:02:43.143
+Narrator: Trump Media fell about seven percent, near an all-time low.
+
+39
+00:02:43.493 --> 00:02:45.429
+Narrator: And the stock rally ignored some hot data.
+
+40
+00:02:45.429 --> 00:02:49.348
+Narrator: Core P C E inflation came in at three point four percent year over year for November.
+
+41
+00:02:49.348 --> 00:02:52.252
+Narrator: That's above expectations and the highest in about three years.
+
+42
+00:02:52.252 --> 00:02:54.327
+Narrator: Headline P C E was three point eight percent.
+
+43
+00:02:54.327 --> 00:02:58.200
+Narrator: Traders now price in better than an eighty percent chance of a rate hike in January.
+
+44
+00:02:58.200 --> 00:03:05.253
+Narrator: The ten-year Treasury yield sits around five point oh three percent, and gold rose almost one percent to about thirty-six hundred forty dollars an ounce.
+
+45
+00:03:05.253 --> 00:03:09.172
+Narrator: Heads up: U.S. stock markets close early today and are closed tomorrow for Christmas.
+
+46
+00:03:09.522 --> 00:03:13.143
+Narrator: Okay, here's the one you'll want to act on, and it hits your M S P world directly.
+
+47
+00:03:13.143 --> 00:03:18.088
+Narrator: Ivanti pulled all of its I T S M cloud environments offline on Monday after what it calls an A.I.-driven attack.
+
+48
+00:03:18.088 --> 00:03:23.916
+Narrator: Attackers used an A.I. penetration-testing framework called ARTEX to abuse normal I T S M features and harvest customer credentials.
+
+49
+00:03:23.916 --> 00:03:26.698
+Narrator: Microsoft tracks the campaign as Storm thirty-four twenty-nine.
+
+50
+00:03:26.698 --> 00:03:32.747
+Narrator: It says the activity started December nineteenth and went after Ivanti service principals and app integrations inside Entra I.D. tenants.
+
+51
+00:03:32.747 --> 00:03:37.647
+Narrator: With stolen client secrets, the attackers got into Microsoft Graph, searched mailboxes, and set up persistence.
+
+52
+00:03:37.647 --> 00:03:43.564
+Narrator: Arctic Wolf says the attacker tried to get into forty-two customer environments, and Ivanti hasn't given a date for restoring service.
+
+53
+00:03:43.914 --> 00:03:50.747
+Narrator: Why it matters to you: this is third-party app risk that user-focused Conditional Access policies won't stop, because service principals don't do M F A.
+
+54
+00:03:50.747 --> 00:03:54.569
+Narrator: So, if any tenant you manage has an Ivanti integration, rotate those app secrets now.
+
+55
+00:03:54.569 --> 00:03:57.446
+Narrator: Then review service principal sign-in logs for anything unusual.
+
+56
+00:03:57.446 --> 00:04:00.413
+Narrator: Ivanti saw suspicious logins from Hong Kong, China, and Singapore.
+
+57
+00:04:00.413 --> 00:04:04.639
+Narrator: And look for credentials that were added to app registrations without anyone authorizing them.
+
+58
+00:04:04.639 --> 00:04:09.135
+Narrator: Ivanti also published indicators of compromise and recommends blocking Tencent-based I.P. addresses.
+
+59
+00:04:09.135 --> 00:04:15.204
+Narrator: And honestly, it's a good excuse to audit every enterprise app with Mail dot Read or other broad Graph permissions across your tenants.
+
+60
+00:04:15.554 --> 00:04:25.183
+Narrator: Quick hit on Microsoft itself: last week brought a string of outages, including sign-in failures and five-oh-three errors on the seventeenth, and an Azure D N S problem on the fourteenth that hit Entra I.D. and Graph.
+
+61
+00:04:25.183 --> 00:04:27.757
+Narrator: Microsoft hasn't said whether the incidents are connected.
+
+62
+00:04:28.107 --> 00:04:29.041
+Narrator: Threats and C V Es.
+
+63
+00:04:29.041 --> 00:04:33.367
+Narrator: On Tuesday, CISA added an Apple zero-day to its Known Exploited Vulnerabilities catalog.
+
+64
+00:04:33.367 --> 00:04:39.265
+Narrator: It's an S Q L injection flaw in the MobileBackup component of i O S and iPad O S, where a crafted database can run code.
+
+65
+00:04:39.265 --> 00:04:43.886
+Narrator: Apple says it may have been used in an extremely sophisticated attack against specific people.
+
+66
+00:04:43.886 --> 00:04:49.834
+Narrator: The fix is in i O S and iPad O S twenty-seven point three point one, and the federal due date is tomorrow, Christmas Day.
+
+67
+00:04:49.834 --> 00:04:51.899
+Narrator: CISA also added a critical ServiceNow A.I.
+
+68
+00:04:51.899 --> 00:04:57.650
+Narrator: Platform flaw, an unsafe reflection bug that lets an unauthenticated attacker escape the script sandbox and run code.
+
+69
+00:04:57.650 --> 00:05:03.992
+Narrator: ServiceNow says it has patched its hosted instances, so if you or a client self-host, check every instance's build and update it.
+
+70
+00:05:03.992 --> 00:05:10.185
+Narrator: Priority order: Ivanti credential rotation first, then iPhones and iPads, staff devices included, then self-hosted ServiceNow.
+
+71
+00:05:10.535 --> 00:05:11.017
+Narrator: A.I. news.
+
+72
+00:05:11.017 --> 00:05:14.971
+Narrator: Anthropic released Claude Opus five point six and Sonnet five point six this week.
+
+73
+00:05:14.971 --> 00:05:23.698
+Narrator: Opus keeps the same per-token price as five point five, adds visual and spatial capabilities, and scored about fifty-seven percent on the FrontierCode two point oh coding benchmark.
+
+74
+00:05:23.698 --> 00:05:27.748
+Narrator: One catch for admins: Opus five point six needs data retention turned on by default.
+
+75
+00:05:27.748 --> 00:05:33.100
+Narrator: API accounts set up for zero data retention will get an error unless they're eligible or they enable retention.
+
+76
+00:05:33.450 --> 00:05:34.225
+Narrator: Now for your Macs.
+
+77
+00:05:34.225 --> 00:05:37.410
+Narrator: The open-weight model worth a look is Qwen four, thirty-five B, A three B.
+
+78
+00:05:37.410 --> 00:05:40.207
+Narrator: It came out December third under the Apache two point oh license.
+
+79
+00:05:40.207 --> 00:05:46.318
+Narrator: It's a mixture-of-experts model with thirty-five billion total parameters, but only about three billion are active at a time, so it runs fast.
+
+80
+00:05:46.318 --> 00:05:50.149
+Narrator: The four-bit GGUF is about thirty-three gigabytes, and the eight-bit is about forty-nine.
+
+81
+00:05:50.149 --> 00:05:55.873
+Narrator: That makes it a great fit for the Mac Studio: four-bit with plenty of room for context, or even eight-bit if you keep context modest.
+
+82
+00:05:55.873 --> 00:06:01.597
+Narrator: Pull it in Ollama with "ollama run qwen four" on version zero point four zero point two one or newer, and there's an M L X build too.
+
+83
+00:06:01.597 --> 00:06:02.888
+Narrator: It's too big for the Mac mini.
+
+84
+00:06:02.888 --> 00:06:09.129
+Narrator: For the mini, Liquid A.I.'s L F M three, one point seven B, is about one point one gigabytes at four-bit, which leaves Homebridge plenty of room.
+
+85
+00:06:09.129 --> 00:06:15.068
+Narrator: On the tools side, an Apple Silicon build of llama dot c p p's llama-server now comes packaged with Datasette for one-command local setup.
+
+86
+00:06:15.068 --> 00:06:16.962
+Narrator: No benchmarks were published for it, though.
+
+87
+00:06:16.962 --> 00:06:19.027
+Narrator: Nothing major on the smart home front this week.
+
+88
+00:06:19.377 --> 00:06:19.775
+Narrator: Big tech.
+
+89
+00:06:19.775 --> 00:06:24.816
+Narrator: A federal judge ordered changes to Google's ad-tech business but rejected the government's request to break it up.
+
+90
+00:06:24.816 --> 00:06:27.070
+Narrator: The details of the written order aren't public yet.
+
+91
+00:06:27.070 --> 00:06:30.475
+Narrator: Amazon's F T C antitrust trial is still set for March of twenty twenty-seven.
+
+92
+00:06:30.475 --> 00:06:34.012
+Narrator: And the Arc browser has shut down, as its maker shifts its security work to Dia.
+
+93
+00:06:34.362 --> 00:06:35.922
+Narrator: Okay, let's recap your action items.
+
+94
+00:06:35.922 --> 00:06:42.507
+Narrator: One: for any tenant with an Ivanti integration, rotate its Entra app secrets, review service principal sign-ins, and check for unauthorized credentials.
+
+95
+00:06:42.507 --> 00:06:46.536
+Narrator: Two: push i O S and iPad O S twenty-seven point three point one to church and client devices.
+
+96
+00:06:46.536 --> 00:06:49.309
+Narrator: Three: confirm any self-hosted ServiceNow instances are patched.
+
+97
+00:06:49.309 --> 00:06:52.645
+Narrator: And four, the fun one: download Qwen four to the Mac Studio over the holiday.
+
+98
+00:06:52.995 --> 00:06:54.185
+Narrator: That's your Daily Briefing.
+
+99
+00:06:54.185 --> 00:06:58.549
+Narrator: Have a wonderful Christmas Eve service tonight, Chad, and a merry Christmas to you and your family.
+
+100
+00:06:58.549 --> 00:06:58.989
+Narrator: Talk soon!
