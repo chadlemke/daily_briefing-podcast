@@ -1,0 +1,441 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:00.812
+Narrator: Good morning, Chad!
+
+2
+00:00:00.812 --> 00:00:04.059
+Narrator: It's Friday, December twenty-fifth, and welcome back to your Daily Briefing.
+
+3
+00:00:04.059 --> 00:00:04.743
+Narrator: Merry Christmas!
+
+4
+00:00:04.743 --> 00:00:14.485
+Narrator: Today: four exploited flaws with a patch deadline tomorrow, an unpatched Windows file-sharing bug you can mitigate now, a big chip export bill headed for a signature, and some fresh local models sized nicely for your Mac Studio.
+
+5
+00:00:14.835 --> 00:00:17.082
+Narrator: Let's start with the weather up in north Fort Worth.
+
+6
+00:00:17.082 --> 00:00:20.408
+Narrator: Christmas morning is cold, right around freezing, with a low near thirty-one.
+
+7
+00:00:20.408 --> 00:00:21.315
+Narrator: But it warms up fast.
+
+8
+00:00:21.315 --> 00:00:24.210
+Narrator: Look for a high around sixty-two this afternoon, well above normal.
+
+9
+00:00:24.210 --> 00:00:28.270
+Narrator: It'll be breezy, with south-southwest winds around twenty miles an hour and gusts near thirty.
+
+10
+00:00:28.270 --> 00:00:31.035
+Narrator: Humidity drops way down, roughly fifteen to twenty-five percent.
+
+11
+00:00:31.035 --> 00:00:31.381
+Narrator: No rain.
+
+12
+00:00:31.381 --> 00:00:37.126
+Narrator: The National Weather Service didn't list any watches or warnings for our area, but it does flag elevated fire weather concerns today.
+
+13
+00:00:37.126 --> 00:00:40.928
+Narrator: So if anyone's thinking about a backyard fire pit after dinner, maybe hold that thought.
+
+14
+00:00:40.928 --> 00:00:43.779
+Narrator: Saturday looks dry and even warmer, with highs in the mid sixties.
+
+15
+00:00:44.129 --> 00:00:46.429
+Narrator: Local news, and it's a light one on Christmas Day.
+
+16
+00:00:46.429 --> 00:00:53.929
+Narrator: D-F-W Airport expected about four point eight million travelers between December seventeenth and January fifth, with Wednesday the twenty-third as the busiest day.
+
+17
+00:00:53.929 --> 00:00:57.426
+Narrator: So if you're picking someone up after the holiday, give yourself extra time.
+
+18
+00:00:57.426 --> 00:01:03.085
+Narrator: And in a year-end look back, D Magazine reminds us that Dickies Arena is now Ariat Arena, after a new ten-year naming deal.
+
+19
+00:01:03.085 --> 00:01:06.352
+Narrator: The Dickies brand moved its headquarters to New York after it was sold.
+
+20
+00:01:06.702 --> 00:01:07.514
+Narrator: Now the headlines.
+
+21
+00:01:07.514 --> 00:01:11.437
+Narrator: Story one: Russia and Ukraine began a two-day Christmas ceasefire late Wednesday night.
+
+22
+00:01:11.437 --> 00:01:14.414
+Narrator: It's U.S.-brokered and runs until about eleven tonight, Kyiv time.
+
+23
+00:01:14.414 --> 00:01:18.698
+Narrator: It started right after a Russian missile and drone barrage that killed at least sixteen people.
+
+24
+00:01:18.698 --> 00:01:20.818
+Narrator: Both sides now accuse each other of violations.
+
+25
+00:01:20.818 --> 00:01:25.103
+Narrator: Zelensky says long-range strikes stopped, but drones and artillery kept firing along the front.
+
+26
+00:01:25.103 --> 00:01:26.546
+Narrator: Putin says the truce is holding.
+
+27
+00:01:26.546 --> 00:01:31.507
+Narrator: This is the first of three short truces planned over two weeks, and Moscow hasn't answered calls to extend it.
+
+28
+00:01:31.857 --> 00:01:35.377
+Narrator: Story two: President Trump signed a five-year farm bill on Wednesday at Mar-a-Lago.
+
+29
+00:01:35.377 --> 00:01:37.582
+Narrator: It's the first full farm bill since twenty eighteen.
+
+30
+00:01:37.582 --> 00:01:45.386
+Narrator: It permanently allows year-round sales of E fifteen gasoline, delays a rule that would make some states share SNAP costs by two years, and restores country-of-origin labeling for beef.
+
+31
+00:01:45.386 --> 00:01:49.627
+Narrator: He also signed an executive order requiring states to audit SNAP eligibility on part of their rolls.
+
+32
+00:01:49.977 --> 00:01:54.787
+Narrator: Story three: Finnish fighter jets shot down a suspected drone or missile that crossed into Finland from Russia.
+
+33
+00:01:54.787 --> 00:01:56.391
+Narrator: Officials didn't say who launched it.
+
+34
+00:01:56.391 --> 00:02:02.457
+Narrator: Finland's air force commander believes it's the first time Finland has fired on a hostile target over its own territory since World War Two.
+
+35
+00:02:02.807 --> 00:02:03.599
+Narrator: Quick money check.
+
+36
+00:02:03.599 --> 00:02:06.108
+Narrator: Markets are closed today for Christmas and reopen Monday.
+
+37
+00:02:06.108 --> 00:02:08.352
+Narrator: Thursday was a shortened session ending at one p.m.
+
+38
+00:02:08.352 --> 00:02:10.333
+Narrator: Eastern, and all three indexes closed higher.
+
+39
+00:02:10.333 --> 00:02:15.790
+Narrator: The Dow rose four hundred thirty-three points, about point nine percent, to roughly fifty thousand five hundred thirty-nine.
+
+40
+00:02:15.790 --> 00:02:20.499
+Narrator: The S and P five hundred gained about point seven percent to around seven thousand four hundred thirty-one.
+
+41
+00:02:20.499 --> 00:02:24.988
+Narrator: And the Nasdaq added about point six percent to roughly twenty-five thousand one hundred eighty-seven.
+
+42
+00:02:24.988 --> 00:02:26.308
+Narrator: All three are up for the week.
+
+43
+00:02:26.308 --> 00:02:27.760
+Narrator: The big movers were deal stories.
+
+44
+00:02:27.760 --> 00:02:32.645
+Narrator: X-P-L-R Infrastructure nearly doubled after an Ares Management fund agreed to buy it for eleven dollars a unit.
+
+45
+00:02:32.645 --> 00:02:36.210
+Narrator: Commerce dot com jumped twenty-eight percent on a buyout from Haveli Investments.
+
+46
+00:02:36.210 --> 00:02:43.075
+Narrator: On the downside, WhiteFiber fell about eleven percent after cutting its cloud revenue outlook and filing to sell up to half a billion dollars in securities.
+
+47
+00:02:43.075 --> 00:02:47.124
+Narrator: Chip stocks lagged, with the Philadelphia semiconductor index down about point nine percent.
+
+48
+00:02:47.124 --> 00:02:54.781
+Narrator: The ten-year Treasury yield sits around five point zero four percent, and gold slipped to around thirty-six hundred an ounce earlier this week as those higher yields hurt it.
+
+49
+00:02:54.781 --> 00:02:59.974
+Narrator: For context, November's P-C-E inflation came in at three point eight percent year over year, core at three point four.
+
+50
+00:02:59.974 --> 00:03:00.987
+Narrator: No economic data today.
+
+51
+00:03:01.337 --> 00:03:03.304
+Narrator: Okay, here's the one you'll want to act on.
+
+52
+00:03:03.304 --> 00:03:10.761
+Narrator: On Wednesday, CISA added four actively exploited flaws to its Known Exploited Vulnerabilities catalog, and the federal deadline is tomorrow, December twenty-sixth.
+
+53
+00:03:10.761 --> 00:03:13.323
+Narrator: Two are in Six Apart's Movable Type publishing platform.
+
+54
+00:03:13.323 --> 00:03:16.526
+Narrator: The first is an unauthenticated command injection in the setup wizard.
+
+55
+00:03:16.526 --> 00:03:18.630
+Narrator: If you can't patch, delete that wizard script.
+
+56
+00:03:18.630 --> 00:03:21.741
+Narrator: The second is an unauthenticated information leak in the Data A.P.I.
+
+57
+00:03:21.741 --> 00:03:23.891
+Narrator: The other two hit Quantum's CatDV media server.
+
+58
+00:03:23.891 --> 00:03:28.466
+Narrator: One is a missing authentication bug that lets an attacker create accounts, including admin accounts.
+
+59
+00:03:28.466 --> 00:03:31.165
+Narrator: The other is a SQL injection that needs a privileged login.
+
+60
+00:03:31.165 --> 00:03:33.133
+Narrator: Quantum confirmed a customer was exploited.
+
+61
+00:03:33.133 --> 00:03:37.296
+Narrator: The fixes are CatDV Server ten point eight point one and the current Movable Type releases.
+
+62
+00:03:37.296 --> 00:03:42.466
+Narrator: Realistically, this matters if you or a client has a church media team running CatDV or an old Movable Type site.
+
+63
+00:03:42.466 --> 00:03:44.845
+Narrator: Check for unknown admin accounts while you're at it.
+
+64
+00:03:45.195 --> 00:03:46.686
+Narrator: Next, the one with no patch yet.
+
+65
+00:03:46.686 --> 00:03:52.929
+Narrator: Microsoft disclosed a Windows S-M-B signing flaw affecting Windows eleven and Windows Server twenty twenty-two and twenty twenty-five.
+
+66
+00:03:52.929 --> 00:03:59.405
+Narrator: Nonce reuse in A-E-S G-MAC signing, during multichannel sessions, can let an attacker who can intercept traffic forge signed S-M-B traffic.
+
+67
+00:03:59.405 --> 00:04:02.527
+Narrator: That means reading, changing, or deleting files the user can reach.
+
+68
+00:04:02.527 --> 00:04:06.533
+Narrator: Microsoft rates exploitation less likely, and nobody has reported attacks in the wild.
+
+69
+00:04:06.533 --> 00:04:12.637
+Narrator: Mitigations: require S-M-B encryption on sensitive shares, or remove A-E-S G-MAC from the signing algorithms, which needs a reboot.
+
+70
+00:04:12.637 --> 00:04:16.783
+Narrator: Test before you push that, because some workarounds can crash systems using S-M-B Direct.
+
+71
+00:04:17.133 --> 00:04:18.090
+Narrator: Two more quick hits.
+
+72
+00:04:18.090 --> 00:04:24.449
+Narrator: Trellix H-X endpoint appliances, version ten point oh point five and earlier, have three critical flaws under active zero-day attack.
+
+73
+00:04:24.449 --> 00:04:27.366
+Narrator: Patch, and pull those management interfaces off the internet.
+
+74
+00:04:27.366 --> 00:04:31.717
+Narrator: And MongoDB Ops Manager has a critical password-reset flaw that can lead to admin takeover.
+
+75
+00:04:31.717 --> 00:04:35.207
+Narrator: Upgrade to eight point oh point twenty-nine or nine point oh point three.
+
+76
+00:04:35.207 --> 00:04:40.658
+Narrator: Patch order: Movable Type and CatDV first if you have them, then Trellix, then MongoDB, then the S-M-B mitigation.
+
+77
+00:04:41.008 --> 00:04:41.463
+Narrator: On to A.I.
+
+78
+00:04:41.463 --> 00:04:45.554
+Narrator: No headline frontier model launches this week, but plenty landed for your Macs this month.
+
+79
+00:04:45.554 --> 00:04:51.692
+Narrator: Qwen four, thirty-five B A three B, is a mixture-of-experts model with only about three billion active parameters, which keeps it fast.
+
+80
+00:04:51.692 --> 00:04:54.329
+Narrator: Ollama's four-bit version is about thirty-seven gigabytes.
+
+81
+00:04:54.329 --> 00:04:57.738
+Narrator: That fits your Mac Studio with room left, but it's a no-go on the Mac mini.
+
+82
+00:04:57.738 --> 00:05:02.512
+Narrator: Meta's Muse Glimmer one point five is a thirty billion parameter model that takes text, image, and video.
+
+83
+00:05:02.512 --> 00:05:07.604
+Narrator: The four-bit file is about sixteen gigabytes, so the Mac Studio handles it easily, and eight-bit should fit too.
+
+84
+00:05:07.604 --> 00:05:11.150
+Narrator: Mistral five Nano is a ninety-five billion parameter mixture-of-experts model.
+
+85
+00:05:11.150 --> 00:05:13.423
+Narrator: At four-bit, it needs about fifty-three gigabytes.
+
+86
+00:05:13.423 --> 00:05:18.151
+Narrator: Technically that squeezes onto your sixty-four gig Studio, but it's tight, with little room for context.
+
+87
+00:05:18.151 --> 00:05:20.697
+Narrator: There's also a roughly twenty-seven gig two-bit version.
+
+88
+00:05:21.047 --> 00:05:28.440
+Narrator: For the Mac mini, look at Nanbeige four point three, a three billion parameter model that's under three gigs at four-bit, leaving Homebridge plenty of breathing room.
+
+89
+00:05:28.440 --> 00:05:33.561
+Narrator: NVIDIA's Nemotron three point five Decision eight B is built for agent routing, at about seven gigabytes in Ollama.
+
+90
+00:05:33.561 --> 00:05:36.099
+Narrator: That's possible on the mini but tight next to Homebridge.
+
+91
+00:05:36.099 --> 00:05:37.569
+Narrator: It's a better fit for the Studio.
+
+92
+00:05:37.569 --> 00:05:44.739
+Narrator: On runtimes, Ollama added Mistral five Nano and Muse Glimmer to its M-L-X runner, and M-L-X zero point thirty-three added a faster eight-bit quantized math path.
+
+93
+00:05:44.739 --> 00:05:47.411
+Narrator: Heads up: it dropped prebuilt binaries for mac O S fourteen.
+
+94
+00:05:47.411 --> 00:05:49.415
+Narrator: Nothing new on the smart home side this week.
+
+95
+00:05:49.765 --> 00:05:50.165
+Narrator: Big tech.
+
+96
+00:05:50.165 --> 00:05:55.821
+Narrator: President Trump told NBC he'll sign the Export Controls Modernization Act, which passed both chambers without a single no vote.
+
+97
+00:05:55.821 --> 00:06:00.587
+Narrator: It tightens A.I. chip sales to China and adds congressional oversight of Commerce Department chip licenses.
+
+98
+00:06:00.587 --> 00:06:03.838
+Narrator: Chip stocks dipped Thursday, while rare earth miners rallied on the news.
+
+99
+00:06:03.838 --> 00:06:09.672
+Narrator: Separately, Intel reportedly has Chinese interest in over two million of its Crescent Island A.I. chips, though no firm orders yet.
+
+100
+00:06:09.672 --> 00:06:13.813
+Narrator: And SpaceX caught both the Super Heavy booster and the Starship spacecraft on Flight sixteen.
+
+101
+00:06:13.813 --> 00:06:17.599
+Narrator: That's the first time both stages of an orbital rocket were recovered on one mission.
+
+102
+00:06:17.949 --> 00:06:19.440
+Narrator: Let's recap your action items.
+
+103
+00:06:19.440 --> 00:06:23.318
+Narrator: One: check for any Movable Type or CatDV systems, and patch or mitigate today.
+
+104
+00:06:23.318 --> 00:06:24.760
+Narrator: Federal deadline is tomorrow.
+
+105
+00:06:24.760 --> 00:06:30.179
+Narrator: Two: plan the S-M-B signing mitigation for Windows file servers, test first, and watch for Microsoft's patch.
+
+106
+00:06:30.179 --> 00:06:33.758
+Narrator: Three: if a client runs Trellix H-X or MongoDB Ops Manager, patch those.
+
+107
+00:06:33.758 --> 00:06:39.873
+Narrator: And four, the fun one: if you get some quiet time, pull Qwen four thirty-five B onto the Mac Studio and take it for a spin.
+
+108
+00:06:40.223 --> 00:06:41.110
+Narrator: That's your briefing.
+
+109
+00:06:41.110 --> 00:06:45.715
+Narrator: Now go enjoy Christmas with your family, keep that fire pit unlit in this wind, and I'll catch you next time.
+
+110
+00:06:45.715 --> 00:06:46.645
+Narrator: Merry Christmas, Chad!
