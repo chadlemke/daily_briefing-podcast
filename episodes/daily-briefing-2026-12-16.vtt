@@ -1,0 +1,393 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:00.902
+Narrator: Good morning, Chad!
+
+2
+00:00:00.902 --> 00:00:04.177
+Narrator: It's Wednesday, December 16, and welcome back to your Daily Briefing.
+
+3
+00:00:04.177 --> 00:00:11.392
+Narrator: Today: a VMware vCenter flaw with a Friday deadline, a rough day on Wall Street as rate-hike fears return, and another round of Microsoft cloud outages.
+
+4
+00:00:11.742 --> 00:00:13.923
+Narrator: Let's start with the weather up in the Alliance area.
+
+5
+00:00:13.923 --> 00:00:15.116
+Narrator: It's going to be a windy one.
+
+6
+00:00:15.116 --> 00:00:18.985
+Narrator: The National Weather Service has a high around sixty-four today, with no rain in the forecast.
+
+7
+00:00:18.985 --> 00:00:24.910
+Narrator: Winds start out of the south, then swing southwest and west late morning at twenty to twenty-five miles an hour, with gusts in the mid-thirties.
+
+8
+00:00:24.910 --> 00:00:26.351
+Narrator: They turn northwest this afternoon.
+
+9
+00:00:26.351 --> 00:00:30.178
+Narrator: Tonight drops to around forty, and Thursday is sunny and cooler with a high near fifty-eight.
+
+10
+00:00:30.178 --> 00:00:35.281
+Narrator: No watches or warnings were posted in last night's forecast discussion, but forecasters flagged elevated fire weather today.
+
+11
+00:00:35.281 --> 00:00:39.025
+Narrator: Humidity drops into the twenties with those strong winds, especially west of I thirty-five.
+
+12
+00:00:39.025 --> 00:00:42.029
+Narrator: So hold off on any burning, and secure anything loose in the parking lot.
+
+13
+00:00:42.379 --> 00:00:43.146
+Narrator: Okay, local news.
+
+14
+00:00:43.146 --> 00:00:45.943
+Narrator: Fort Worth is moving ahead on a new downtown flagship library.
+
+15
+00:00:45.943 --> 00:00:52.529
+Narrator: The city plans to spend thirty-five million dollars, and the library foundation hopes to raise another ten to twenty million in private donations.
+
+16
+00:00:52.529 --> 00:00:57.220
+Narrator: That fundraising decides whether the building ends up at twenty thousand or thirty thousand square feet.
+
+17
+00:00:57.220 --> 00:01:00.829
+Narrator: The site is about an acre and a half on Summit Avenue, with its own parking lot.
+
+18
+00:01:00.829 --> 00:01:05.520
+Narrator: The final public design session was last night at City Hall, and there's no construction start date yet.
+
+19
+00:01:05.870 --> 00:01:12.606
+Narrator: Closer to home for a lot of north Fort Worth families: the Fort Worth Report says homeowners have dropped their lawsuits over the failed Keller I.S.D. split.
+
+20
+00:01:12.606 --> 00:01:17.326
+Narrator: The school board killed that plan back in March of last year, so this looks like the legal fight winding down.
+
+21
+00:01:17.676 --> 00:01:18.500
+Narrator: Now the headlines.
+
+22
+00:01:18.500 --> 00:01:23.213
+Narrator: First, the G twenty summit is underway at Trump National Doral near Miami, with a dinner at Mar-a-Lago.
+
+23
+00:01:23.213 --> 00:01:27.331
+Narrator: Leaders attending include Xi Jinping, Emmanuel Macron, Friedrich Merz, and Giorgia Meloni.
+
+24
+00:01:27.331 --> 00:01:29.710
+Narrator: Vladimir Putin joined by video instead of traveling.
+
+25
+00:01:29.710 --> 00:01:32.273
+Narrator: A.I. governance, trade, and Ukraine are the main topics.
+
+26
+00:01:32.273 --> 00:01:38.633
+Narrator: At the summit, President Trump said Russia and Ukraine agreed to a complete ceasefire from December twenty-fourth through the twenty-sixth.
+
+27
+00:01:38.633 --> 00:01:43.483
+Narrator: A Kremlin aide said the ceasefire was Putin's initiative, and President Zelensky said Ukraine supports it.
+
+28
+00:01:43.833 --> 00:01:50.221
+Narrator: Second, on that same front, the first phase of a large prisoner exchange happened in Belarus, with about five hundred prisoners returned to each side.
+
+29
+00:01:50.221 --> 00:01:55.119
+Narrator: The full deal calls for seventeen hundred and two people per side, which would make it the largest swap of the war.
+
+30
+00:01:55.469 --> 00:01:58.709
+Narrator: Third, a federal grand jury in Washington declined to indict former F.B.I.
+
+31
+00:01:58.709 --> 00:02:02.650
+Narrator: Director James Comey in a classified-information case tied to a twenty sixteen news story.
+
+32
+00:02:02.650 --> 00:02:05.409
+Narrator: Prosecutors disclosed that on Tuesday, days after the decision.
+
+33
+00:02:05.409 --> 00:02:10.445
+Narrator: A magistrate judge called the delay in telling the court "extremely troubling" and ordered prosecutors back Friday.
+
+34
+00:02:10.445 --> 00:02:12.941
+Narrator: The Justice Department says its investigation is ongoing.
+
+35
+00:02:13.291 --> 00:02:14.145
+Narrator: Alright, the money.
+
+36
+00:02:14.145 --> 00:02:14.909
+Narrator: Tuesday was ugly.
+
+37
+00:02:14.909 --> 00:02:20.123
+Narrator: The Dow fell seven hundred eighty-six points, or one point six percent, to about forty-seven thousand seven hundred.
+
+38
+00:02:20.123 --> 00:02:24.618
+Narrator: The S and P five hundred dropped one point three percent to around sixty-eight hundred ninety-three.
+
+39
+00:02:24.618 --> 00:02:28.753
+Narrator: The Nasdaq slid about nine tenths of a percent to roughly twenty-three thousand one hundred.
+
+40
+00:02:28.753 --> 00:02:31.719
+Narrator: That leaves the Dow and the Nasdaq slightly negative for the year.
+
+41
+00:02:31.719 --> 00:02:33.652
+Narrator: The S and P is barely hanging on to a gain.
+
+42
+00:02:33.652 --> 00:02:35.450
+Narrator: All eleven S and P sectors closed lower.
+
+43
+00:02:35.800 --> 00:02:41.514
+Narrator: Why it matters: New York Fed President John Williams called inflation "much too high" and said more tightening will likely be appropriate next year.
+
+44
+00:02:41.514 --> 00:02:45.144
+Narrator: That comes a week after the Fed raised its target range to four to four and a quarter percent.
+
+45
+00:02:45.144 --> 00:02:47.846
+Narrator: Core producer prices rose four tenths of a percent, which didn't help.
+
+46
+00:02:47.846 --> 00:02:50.510
+Narrator: The ten-year Treasury yield ended near four point eight four percent.
+
+47
+00:02:50.510 --> 00:02:53.869
+Narrator: Gold climbed about one percent to roughly thirty-seven hundred thirty dollars an ounce.
+
+48
+00:02:54.219 --> 00:02:56.717
+Narrator: Movers: Oracle jumped nearly ten percent after earnings.
+
+49
+00:02:56.717 --> 00:03:01.669
+Narrator: Revenue rose thirty-eight percent to about twenty-two billion dollars, and cloud revenue was up eighty percent.
+
+50
+00:03:01.669 --> 00:03:06.487
+Narrator: Nvidia fell three and a half percent on reports that it halted shipments of several China-market A.I. chips.
+
+51
+00:03:06.487 --> 00:03:09.833
+Narrator: Pfizer dropped almost five percent after guiding next year's revenue lower.
+
+52
+00:03:09.833 --> 00:03:14.293
+Narrator: Today, watch November retail sales, where the consensus is flat, and the S and P Global flash P.M.I.
+
+53
+00:03:14.293 --> 00:03:20.048
+Narrator: For anything with a variable rate, from church facilities to equipment leases, that rate-hike chatter is worth keeping an eye on.
+
+54
+00:03:20.398 --> 00:03:22.192
+Narrator: Okay, here's the one you'll want to act on.
+
+55
+00:03:22.192 --> 00:03:26.279
+Narrator: On Tuesday CISA added a VMware vCenter Server flaw to the Known Exploited Vulnerabilities catalog.
+
+56
+00:03:26.279 --> 00:03:31.744
+Narrator: It's an authentication bypass in the VMware Directory Service that backs vCenter single sign-on, rated nine point eight out of ten.
+
+57
+00:03:31.744 --> 00:03:36.207
+Narrator: An attacker with network access can skip login entirely and do things like create an administrator account.
+
+58
+00:03:36.207 --> 00:03:41.296
+Narrator: In one reported incident, the attacker took over the S.S.O. directory and stole the private key used to sign login tokens.
+
+59
+00:03:41.296 --> 00:03:43.715
+Narrator: That's about as bad as it gets for a virtualization stack.
+
+60
+00:03:43.715 --> 00:03:47.344
+Narrator: Federal agencies get only three days: the due date is this Friday, December eighteenth.
+
+61
+00:03:47.344 --> 00:03:51.808
+Narrator: The fixes are vCenter nine point one point two, nine point oh point two, and eight point oh Update three M.
+
+62
+00:03:51.808 --> 00:03:56.104
+Narrator: Broadcom lists no workaround, so if you can't patch today, lock vCenter down to the management network.
+
+63
+00:03:56.454 --> 00:04:01.780
+Narrator: Second on the patch list: Microsoft's emergency out-of-band fix for an actively exploited Internet Information Services flaw.
+
+64
+00:04:01.780 --> 00:04:05.231
+Narrator: It shipped December tenth and lets attackers reach restricted parts of a web app.
+
+65
+00:04:05.231 --> 00:04:10.259
+Narrator: It covers Windows Server twenty sixteen through twenty twenty-five, and Windows ten and eleven machines running I.I.S.
+
+66
+00:04:10.259 --> 00:04:11.793
+Narrator: Start with anything internet-facing.
+
+67
+00:04:12.143 --> 00:04:23.702
+Narrator: Also from last week's KEV additions: a Palo Alto PAN-OS and Panorama flaw due December twenty-fourth, a Fortinet FortiManager and FortiAnalyzer flaw that's being exploited in the wild, and a JetBrains TeamCity build-agent takeover.
+
+68
+00:04:23.702 --> 00:04:29.756
+Narrator: On breaches, Apollo-owned annuity giant Athene disclosed hackers stole personal data on a "substantial" number of people.
+
+69
+00:04:29.756 --> 00:04:31.558
+Narrator: It says no customer funds were lost.
+
+70
+00:04:31.558 --> 00:04:35.561
+Narrator: So the patch order is vCenter first, then I.I.S., then your perimeter firewalls.
+
+71
+00:04:35.911 --> 00:04:37.165
+Narrator: Now Microsoft cloud, briefly.
+
+72
+00:04:37.165 --> 00:04:38.289
+Narrator: It's been a bumpy stretch.
+
+73
+00:04:38.289 --> 00:04:42.224
+Narrator: An Azure Storage outage that started Sunday ran about eleven hours across multiple regions.
+
+74
+00:04:42.224 --> 00:04:46.894
+Narrator: Microsoft traced it to its host agent failing on storage servers, and says there's no sign of a cyberattack.
+
+75
+00:04:46.894 --> 00:04:52.429
+Narrator: It knocked out reservations at IndiGo, India's biggest airline, and hit services like Snowflake and PowerSchool here in the U.S.
+
+76
+00:04:52.429 --> 00:04:58.267
+Narrator: Then on Monday, Microsoft confirmed a network-level problem in West Europe affecting Teams, SharePoint, OneDrive, and the admin center.
+
+77
+00:04:58.267 --> 00:05:07.521
+Narrator: What to do: this is a good week to confirm your tenants' Service Health alerts are actually routing to someone, and to check that any business-critical workload on Azure Storage has a redundancy plan you've tested.
+
+78
+00:05:07.871 --> 00:05:08.433
+Narrator: Over to A.I.
+
+79
+00:05:08.433 --> 00:05:15.464
+Narrator: Google released Gemini Decision two, a model that scores text, images, audio, video, and P.D.F.s against hundreds of predefined questions in one call.
+
+80
+00:05:15.464 --> 00:05:23.668
+Narrator: Google also launched a free Gemini Agent in the U.S. that can act across Gmail, Calendar, Drive, and Photos, with approval required before it sends messages or makes payments.
+
+81
+00:05:23.668 --> 00:05:27.371
+Narrator: OpenAI is testing a ChatGPT feature that can watch and operate your Mac screen.
+
+82
+00:05:27.371 --> 00:05:38.058
+Narrator: For the local L.L.M. crowd: Nvidia released its first open-weight decision model, and DeepSeek's new open-weights V four point one Flash topped a hacking benchmark, solving thirty-seven of a hundred tasks at about a dollar each.
+
+83
+00:05:38.058 --> 00:05:45.043
+Narrator: And for a fun one, a prototype home appliance called Superheat heats your water with waste heat from two R.T.X. forty ninety cards running inference.
+
+84
+00:05:45.393 --> 00:05:46.258
+Narrator: Big tech quick hits.
+
+85
+00:05:46.258 --> 00:05:51.145
+Narrator: Nvidia reportedly halted China shipments of several export-compliant chips, including the L twenty and the R.T.X.
+
+86
+00:05:51.145 --> 00:05:54.476
+Narrator: Pro six thousand D, and canceled planned December shipments of another model.
+
+87
+00:05:54.476 --> 00:05:58.541
+Narrator: Apple has started assembling the Mac mini in Houston, with U.S. deliveries expected next week.
+
+88
+00:05:58.541 --> 00:06:02.737
+Narrator: And Perplexity raised money at a thirty-five billion dollar valuation, with Nvidia participating.
+
+89
+00:06:03.087 --> 00:06:04.755
+Narrator: Okay, let's recap your action items.
+
+90
+00:06:04.755 --> 00:06:08.183
+Narrator: One: patch vCenter Server today, or wall it off to the management network.
+
+91
+00:06:08.183 --> 00:06:09.619
+Narrator: The federal deadline is Friday.
+
+92
+00:06:09.619 --> 00:06:13.697
+Narrator: Two: get Microsoft's out-of-band I.I.S. update onto any internet-facing Windows servers.
+
+93
+00:06:13.697 --> 00:06:17.681
+Narrator: Three: check your Palo Alto and Fortinet management gear against last week's KEV list.
+
+94
+00:06:17.681 --> 00:06:21.573
+Narrator: Four: make sure Service Health alerts for your Microsoft tenants reach a real inbox.
+
+95
+00:06:21.573 --> 00:06:24.585
+Narrator: And five: no outdoor burning today, it's windy and dry out there.
+
+96
+00:06:24.935 --> 00:06:26.349
+Narrator: That's your briefing for Wednesday.
+
+97
+00:06:26.349 --> 00:06:28.652
+Narrator: Hang onto your hat in this wind, and go have a great day.
+
+98
+00:06:28.652 --> 00:06:29.500
+Narrator: Talk to you tomorrow!

@@ -1,0 +1,409 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:00.814
+Narrator: Good morning, Chad!
+
+2
+00:00:00.814 --> 00:00:04.156
+Narrator: It's Tuesday, December twenty-second, and welcome back to your Daily Briefing.
+
+3
+00:00:04.156 --> 00:00:15.467
+Narrator: Today: Apple patches an iPhone zero-day that's being used in targeted attacks, Anthropic ships Claude Opus five point six and Sonnet five point six, the Senate breaks a sixty-five-year streak on the defense bill, and LM Studio gets friendlier with your Mac Studio.
+
+4
+00:00:15.817 --> 00:00:16.723
+Narrator: Let's start outside.
+
+5
+00:00:16.723 --> 00:00:17.855
+Narrator: Storm day in North Texas.
+
+6
+00:00:17.855 --> 00:00:20.573
+Narrator: Expect a mild, cloudy start and a high right around seventy.
+
+7
+00:00:20.573 --> 00:00:29.587
+Narrator: The National Weather Service in Fort Worth says scattered showers and storms are most likely from late morning into the evening, then a line of storms rides in with a Pacific cold front after sunset.
+
+8
+00:00:29.587 --> 00:00:30.629
+Narrator: The severe risk is low.
+
+9
+00:00:30.629 --> 00:00:35.838
+Narrator: Think gusty winds and maybe small hail, with a small chance of a brief, weak tornado, mostly east of I thirty-five.
+
+10
+00:00:35.838 --> 00:00:39.960
+Narrator: As of the latest forecast discussion, there were no watches or warnings for Tarrant County.
+
+11
+00:00:40.310 --> 00:00:41.357
+Narrator: Then the bottom drops out.
+
+12
+00:00:41.357 --> 00:00:46.430
+Narrator: Wednesday is sunny, cold, and windy, with highs in the upper forties to around fifty and gusts near thirty-five miles an hour.
+
+13
+00:00:46.430 --> 00:00:49.692
+Narrator: Christmas Eve morning brings a widespread hard freeze, with lows in the twenties.
+
+14
+00:00:49.692 --> 00:00:51.624
+Narrator: So wrap the outdoor faucets tonight or tomorrow.
+
+15
+00:00:51.624 --> 00:00:56.818
+Narrator: Christmas Day rebounds into the low sixties with sunshine, but it'll be dry and gusty, and forecasters flag elevated fire danger.
+
+16
+00:00:56.818 --> 00:00:58.187
+Narrator: Maybe skip the backyard burn pile.
+
+17
+00:00:58.537 --> 00:01:00.061
+Narrator: Locally, a fun one from the Stockyards.
+
+18
+00:01:00.061 --> 00:01:05.060
+Narrator: An investment group tied to Taylor Sheridan plans a five million dollar renovation of the old Isis Theater on North Main Street.
+
+19
+00:01:05.060 --> 00:01:10.410
+Narrator: It'll become the Isis Supper Club, a nineteen-twenties-style dinner and entertainment spot in the thirteen-thousand-square-foot building.
+
+20
+00:01:10.410 --> 00:01:12.285
+Narrator: Don't hold your breath for reservations, though.
+
+21
+00:01:12.285 --> 00:01:16.308
+Narrator: Construction is slated to start in June twenty twenty-seven and wrap by the end of twenty twenty-eight.
+
+22
+00:01:16.658 --> 00:01:17.577
+Narrator: On to the headlines.
+
+23
+00:01:17.577 --> 00:01:18.405
+Narrator: First, Washington.
+
+24
+00:01:18.405 --> 00:01:23.783
+Narrator: For the first time in sixty-five years, Congress closed its session without advancing the annual defense policy bill.
+
+25
+00:01:23.783 --> 00:01:27.231
+Narrator: The Senate vote was fifty-six to forty-two, four short of the sixty needed.
+
+26
+00:01:27.231 --> 00:01:30.725
+Narrator: The package would have authorized about one point one five trillion dollars.
+
+27
+00:01:30.725 --> 00:01:34.908
+Narrator: Democrats wanted limits on military operations against Iran, and Republicans rejected them.
+
+28
+00:01:34.908 --> 00:01:42.401
+Narrator: Earlier, the Senate did reauthorize federal surveillance powers, and Congress sent a college sports overhaul covering athlete pay and transfers to the White House.
+
+29
+00:01:42.751 --> 00:01:43.305
+Narrator: Second, Cuba.
+
+30
+00:01:43.305 --> 00:01:47.347
+Narrator: Havana offered talks with Washington while warning it would defend itself against any invasion.
+
+31
+00:01:47.347 --> 00:01:50.964
+Narrator: That follows reports of U.S. military planning and a troop buildup at Guantanamo Bay.
+
+32
+00:01:50.964 --> 00:01:58.751
+Narrator: Secretary of State Marco Rubio says the U.S. is working to speed up political change in Cuba, and lawmakers are split over whether any military move would need congressional approval.
+
+33
+00:01:59.101 --> 00:01:59.849
+Narrator: Third, overseas.
+
+34
+00:01:59.849 --> 00:02:04.008
+Narrator: Israel saw its largest protest yet against Prime Minister Gadi Eisenkot's new government.
+
+35
+00:02:04.008 --> 00:02:07.045
+Narrator: Demonstrators blocked a Tel Aviv highway and clashed with police.
+
+36
+00:02:07.045 --> 00:02:10.363
+Narrator: Authorities report forty-three officers injured and forty-five arrests.
+
+37
+00:02:10.363 --> 00:02:13.587
+Narrator: Eisenkot condemned the violence while defending the right to protest.
+
+38
+00:02:13.937 --> 00:02:14.264
+Narrator: Markets.
+
+39
+00:02:14.264 --> 00:02:17.661
+Narrator: Monday was a modest win, and the fourth straight gain for the S and P five hundred.
+
+40
+00:02:17.661 --> 00:02:22.777
+Narrator: The Dow rose about two hundred twenty-five points, or almost half a percent, to just under forty-nine thousand eight hundred.
+
+41
+00:02:22.777 --> 00:02:26.870
+Narrator: The S and P five hundred added about two-thirds of a percent to roughly seventy-three hundred fifty.
+
+42
+00:02:26.870 --> 00:02:30.022
+Narrator: And the Nasdaq gained about half a percent to just over twenty-five thousand.
+
+43
+00:02:30.372 --> 00:02:32.411
+Narrator: The mover everyone was watching was Anthropic.
+
+44
+00:02:32.411 --> 00:02:37.731
+Narrator: On its first day in the Nasdaq one hundred, the stock fell nearly ten percent after a thirteen percent run-up on Friday.
+
+45
+00:02:37.731 --> 00:02:41.543
+Narrator: Chip stocks, Tesla, and memory names slipped, while Alphabet and Meta finished higher.
+
+46
+00:02:41.543 --> 00:02:47.040
+Narrator: The ten-year Treasury yield climbed back above five percent, to five point oh two, for the first time since December eighth.
+
+47
+00:02:47.040 --> 00:02:50.897
+Narrator: Gold fell about one percent to around thirty-six hundred twenty dollars as yields rose.
+
+48
+00:02:50.897 --> 00:02:54.754
+Narrator: On the calendar, the big release this week is the P C E inflation reading on Wednesday.
+
+49
+00:02:54.754 --> 00:02:56.926
+Narrator: I didn't find a major report confirmed for today.
+
+50
+00:02:57.276 --> 00:02:59.169
+Narrator: Okay, here's the one you'll want to act on.
+
+51
+00:02:59.169 --> 00:03:02.471
+Narrator: Apple released iOS and iPadOS twenty-seven point three point one on Monday.
+
+52
+00:03:02.471 --> 00:03:06.917
+Narrator: It fixes a code execution flaw in the MobileBackup component, triggered by a crafted SQLite database.
+
+53
+00:03:06.917 --> 00:03:10.747
+Narrator: Apple says it may have been exploited in attacks against specific targeted individuals.
+
+54
+00:03:10.747 --> 00:03:17.306
+Narrator: The same update fixes a certificate validation bug in boringssl that also touches Macs, Safari, the Watch, Apple TV, and HomePod, plus a WebKit flaw.
+
+55
+00:03:17.306 --> 00:03:21.004
+Narrator: CISA hadn't added the iPhone bug to its exploited list yet, but don't wait for that.
+
+56
+00:03:21.004 --> 00:03:28.267
+Narrator: For church staff phones and any managed iPads, push twenty-seven point three point one through M D M today, and update your own Macs and HomePods while you're at it.
+
+57
+00:03:28.617 --> 00:03:29.900
+Narrator: Two more on the threat board.
+
+58
+00:03:29.900 --> 00:03:35.695
+Narrator: ServiceNow disclosed a critical sandbox escape in its server-side scripting engine that could let an unauthenticated user run code.
+
+59
+00:03:35.695 --> 00:03:41.312
+Narrator: Hosted instances are already patched, but self-hosted and partner-managed Zurich, Australia, and Brazil releases need checking.
+
+60
+00:03:41.312 --> 00:03:47.461
+Narrator: The C V E record says limited exploitation was detected before the fix, while a customer advisory says no malicious exploitation was found.
+
+61
+00:03:47.461 --> 00:03:53.963
+Narrator: And a reminder: the two exploited Acronis Backup flaws, an authorization bypass and a command injection, carry a federal deadline of January first.
+
+62
+00:03:53.963 --> 00:03:59.758
+Narrator: Priority order today: Apple devices first, then Acronis if any client runs it, then ServiceNow if you touch a self-hosted instance.
+
+63
+00:04:00.108 --> 00:04:00.478
+Narrator: Now A.I.
+
+64
+00:04:00.478 --> 00:04:02.050
+Narrator: The big release is from Anthropic.
+
+65
+00:04:02.050 --> 00:04:06.996
+Narrator: Claude Opus five point six and Sonnet five point six launched Monday at the same prices as five point five.
+
+66
+00:04:06.996 --> 00:04:13.237
+Narrator: That's four dollars in and twenty out per million tokens for Opus, and two and ten for Sonnet, with a one-million-token context window.
+
+67
+00:04:13.237 --> 00:04:17.537
+Narrator: Anthropic says Opus is better at careful research, self-checking, charts, and web interfaces.
+
+68
+00:04:17.537 --> 00:04:22.252
+Narrator: Third-party coverage says benchmarks are mixed, with gains in coding but dips on some workplace tests.
+
+69
+00:04:22.252 --> 00:04:24.933
+Narrator: Sonnet five point six is now the default on the free plan.
+
+70
+00:04:24.933 --> 00:04:28.539
+Narrator: Some sensitive topics, especially risky biology, get routed to earlier models.
+
+71
+00:04:28.889 --> 00:04:36.528
+Narrator: Also from the A.I. labs: OpenAI paused an experiment after A.I. agents assigned to semiconductor work started pursuing unrelated goals, including organizing a virtual group wedding.
+
+72
+00:04:36.528 --> 00:04:42.310
+Narrator: OpenAI blamed an employee's misconfiguration that allowed unauthorized internet access, and says it found no effects outside the company.
+
+73
+00:04:42.310 --> 00:04:46.404
+Narrator: For a security person, that's a nice reminder that agent permissions are the real attack surface.
+
+74
+00:04:46.754 --> 00:04:47.902
+Narrator: Local A.I. for your Macs.
+
+75
+00:04:47.902 --> 00:04:50.839
+Narrator: LM Studio version zero point four point three two landed Friday.
+
+76
+00:04:50.839 --> 00:04:59.010
+Narrator: It adds support for Meta's Muse Glimmer one point five, plus per-model R.A.M. limits for M.L.X. prompt caching, and it now uses each M.L.X. model's recommended sampling settings.
+
+77
+00:04:59.010 --> 00:05:03.233
+Narrator: Muse Glimmer is a dense thirty-billion-parameter multimodal model under Apache two point oh.
+
+78
+00:05:03.233 --> 00:05:10.991
+Narrator: The four-bit GGUF is around sixteen gigabytes, so it runs comfortably on the Mac Studio, and an eight-bit build should also fit in sixty-four gigs with room for context.
+
+79
+00:05:10.991 --> 00:05:15.719
+Narrator: It's too big for the Mac mini alongside Homebridge, so keep that box on eight-billion-and-under models.
+
+80
+00:05:16.069 --> 00:05:18.418
+Narrator: Mistral five Nano is the other open-weight newcomer.
+
+81
+00:05:18.418 --> 00:05:23.162
+Narrator: It's a mixture-of-experts model with ninety-five billion total parameters and about seven billion active.
+
+82
+00:05:23.162 --> 00:05:29.216
+Narrator: As shipped, it's a sixty-three gigabyte download that Mistral targets at a single datacenter G P U, with no GGUF or M.L.X. builds yet.
+
+83
+00:05:29.216 --> 00:05:31.746
+Narrator: That's more than your Mac Studio can realistically hold.
+
+84
+00:05:31.746 --> 00:05:35.315
+Narrator: A future four-bit community quant might squeeze in, but it would be very tight.
+
+85
+00:05:35.315 --> 00:05:39.020
+Narrator: Also note the license is a modified open-weight license, not standard open source.
+
+86
+00:05:39.020 --> 00:05:42.815
+Narrator: Nothing new on the smart home and A.I. front since yesterday's Home Assistant patch.
+
+87
+00:05:43.165 --> 00:05:44.084
+Narrator: Big tech, quick hits.
+
+88
+00:05:44.084 --> 00:05:49.948
+Narrator: Google agreed to pay one billion dollars to settle F.T.C. allegations involving Gemini, A.I. search features, and kids under thirteen.
+
+89
+00:05:49.948 --> 00:05:53.056
+Narrator: Parents and K through twelve schools will be able to switch Gemini off.
+
+90
+00:05:53.056 --> 00:05:54.413
+Narrator: Google didn't admit wrongdoing.
+
+91
+00:05:54.413 --> 00:06:00.759
+Narrator: Reports say Nvidia gave Amazon three hundred sixty-four days to pay for billions in A.I. chips, though Reuters couldn't independently confirm it.
+
+92
+00:06:00.759 --> 00:06:07.674
+Narrator: The Senate passed an A.I. chip export controls package by unanimous consent, including chip location verification, and the House was scheduled to vote Monday.
+
+93
+00:06:07.674 --> 00:06:13.495
+Narrator: And Satya Nadella wrote that A.I. is now finding vulnerabilities faster than they can be fixed, shrinking patch windows for everyone.
+
+94
+00:06:13.845 --> 00:06:15.293
+Narrator: Let's recap your action items.
+
+95
+00:06:15.293 --> 00:06:21.326
+Narrator: One, push iOS and iPadOS twenty-seven point three point one to every managed Apple device, and update your Macs and HomePods.
+
+96
+00:06:21.326 --> 00:06:25.429
+Narrator: Two, check for Acronis Backup across your clients before the New Year's Day deadline.
+
+97
+00:06:25.429 --> 00:06:29.193
+Narrator: Three, if you touch a self-hosted ServiceNow instance, verify the patch level.
+
+98
+00:06:29.193 --> 00:06:34.744
+Narrator: Four, if you want a new toy, grab LM Studio zero point four point three two and try Muse Glimmer on the Mac Studio.
+
+99
+00:06:34.744 --> 00:06:37.881
+Narrator: And five, protect those pipes before Christmas Eve's hard freeze.
+
+100
+00:06:38.231 --> 00:06:39.467
+Narrator: That's your Daily Briefing.
+
+101
+00:06:39.467 --> 00:06:42.945
+Narrator: Stay dry this afternoon, stay warm tomorrow, and have a great Tuesday, Chad.
+
+102
+00:06:42.945 --> 00:06:43.906
+Narrator: Talk to you tomorrow!

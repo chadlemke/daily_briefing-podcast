@@ -1,0 +1,389 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:00.780
+Narrator: Good morning, Chad!
+
+2
+00:00:00.780 --> 00:00:03.488
+Narrator: It's Monday, December 14, and welcome back to your Daily Briefing.
+
+3
+00:00:03.488 --> 00:00:11.776
+Narrator: Today: an emergency I.I.S. patch you need to finish rebooting, a still-unpatched Exchange Server zero-day, a little wet snow on the north side, and a Fed rate hike that's still rippling through markets.
+
+4
+00:00:12.126 --> 00:00:14.242
+Narrator: Let's start outside, because it's a jacket morning.
+
+5
+00:00:14.242 --> 00:00:22.169
+Narrator: A cold front came through overnight, and there's a brief chance of wet snow mixed with light rain before about nine or ten this morning, with the best odds on the north side of the Metroplex.
+
+6
+00:00:22.169 --> 00:00:23.580
+Narrator: That's your Alliance neighborhood.
+
+7
+00:00:23.580 --> 00:00:24.618
+Narrator: Accumulation is unlikely.
+
+8
+00:00:24.618 --> 00:00:29.390
+Narrator: At most, a quick dusting on grass and rooftops that melts within an hour or two, and no travel trouble is expected.
+
+9
+00:00:29.390 --> 00:00:30.552
+Narrator: The bigger deal is the wind.
+
+10
+00:00:30.552 --> 00:00:34.910
+Narrator: Northwest gusts up to forty miles an hour, and wind chills around twenty-five in Fort Worth this morning.
+
+11
+00:00:34.910 --> 00:00:37.026
+Narrator: Highs today may struggle to get out of the forties.
+
+12
+00:00:37.026 --> 00:00:42.712
+Narrator: Tomorrow morning brings a hard freeze, with lows in the twenties to low thirties, then a slow warm-up into the fifties Tuesday afternoon.
+
+13
+00:00:42.712 --> 00:00:49.642
+Narrator: One honest note: I couldn't pull a fresh National Weather Service alert list for Tarrant County this morning, so give weather dot gov a quick look before you head out.
+
+14
+00:00:49.642 --> 00:00:54.290
+Narrator: And if the church campus has any exposed irrigation or backflow preventers, tonight's the night to protect them.
+
+15
+00:00:54.640 --> 00:00:55.334
+Narrator: Now, local news.
+
+16
+00:00:55.334 --> 00:00:57.198
+Narrator: Fort Worth landed a corporate headquarters.
+
+17
+00:00:57.198 --> 00:01:04.784
+Narrator: At its December eighth meeting, the City Council unanimously approved incentives to bring B K V Corporation, a publicly traded natural gas producer, from Denver to Fort Worth.
+
+18
+00:01:04.784 --> 00:01:09.422
+Narrator: B K V is taking over the former Galderma building on Heritage Parkway, which is right in your part of town.
+
+19
+00:01:09.422 --> 00:01:14.321
+Narrator: The deal is a seven-year agreement worth up to three thousand dollars per job for the first one hundred ten jobs.
+
+20
+00:01:14.321 --> 00:01:22.080
+Narrator: In return, B K V commits to twenty million dollars in capital investment and one hundred ten new jobs by twenty thirty, at an average salary of about one hundred thousand dollars.
+
+21
+00:01:22.080 --> 00:01:26.762
+Narrator: The same meeting approved the city's public art work plan, funding thirty-nine new and in-progress projects.
+
+22
+00:01:27.112 --> 00:01:27.948
+Narrator: Okay, the headlines.
+
+23
+00:01:27.948 --> 00:01:34.515
+Narrator: In Serbia, a series of massive explosions early Saturday tore through the Prva Iskra explosives factory in Baric, about eighteen miles southwest of Belgrade.
+
+24
+00:01:34.515 --> 00:01:38.321
+Narrator: At least fourteen people were killed and more than one thousand seven hundred were injured.
+
+25
+00:01:38.321 --> 00:01:42.796
+Narrator: Authorities evacuated the town of about six thousand people, and investigators have not ruled out sabotage.
+
+26
+00:01:42.796 --> 00:01:45.096
+Narrator: Serbia began three days of national mourning on Sunday.
+
+27
+00:01:45.446 --> 00:01:51.691
+Narrator: Here at home, police in Milwaukee say a nineteen-year-old gunman opened fire Friday at the Islamic Dawah Center around a scheduled prayer service.
+
+28
+00:01:51.691 --> 00:01:53.659
+Narrator: One person was killed and another was wounded.
+
+29
+00:01:53.659 --> 00:01:58.920
+Narrator: Police say the attack targeted the Muslim community, and the suspect had multiple rifles and body armor bearing a swastika.
+
+30
+00:01:58.920 --> 00:02:01.145
+Narrator: An armed bystander shot the suspect, who later died.
+
+31
+00:02:01.145 --> 00:02:02.171
+Narrator: The F.B.I. is assisting.
+
+32
+00:02:02.521 --> 00:02:09.610
+Narrator: And in Israel, Gadi Eisenkot is the new prime minister after the Knesset approved his government fifty-eight to fifty, ending Benjamin Netanyahu's tenure.
+
+33
+00:02:09.610 --> 00:02:13.016
+Narrator: President Trump has invited him to the White House, though no date is set.
+
+34
+00:02:13.016 --> 00:02:20.151
+Narrator: Also this week, the United States hosts the G twenty leaders' summit at Trump National Doral near Miami, the first U.S.-hosted G twenty in seventeen years.
+
+35
+00:02:20.151 --> 00:02:22.084
+Narrator: China's Xi Jinping is confirmed to attend.
+
+36
+00:02:22.084 --> 00:02:25.214
+Narrator: Russia is sending its foreign minister, and Ukraine was not invited.
+
+37
+00:02:25.564 --> 00:02:26.203
+Narrator: To the markets.
+
+38
+00:02:26.203 --> 00:02:26.927
+Narrator: Friday was mixed.
+
+39
+00:02:26.927 --> 00:02:31.911
+Narrator: The Dow slipped about one hundred fifty-five points, or three-tenths of a percent, to just under forty-nine thousand.
+
+40
+00:02:31.911 --> 00:02:41.921
+Narrator: The S and P five hundred rose three-tenths of a percent to about seven thousand sixty-six, and the Nasdaq jumped one point one percent to about twenty-three thousand five hundred eighty-eight, led by tech and A.I. infrastructure names.
+
+41
+00:02:41.921 --> 00:02:42.858
+Narrator: Oil was the big story.
+
+42
+00:02:42.858 --> 00:02:49.673
+Narrator: Brent crude fell about six percent Friday to a four-month low as supply worries eased, which dragged energy stocks down almost five percent and helped airlines.
+
+43
+00:02:49.673 --> 00:02:50.781
+Narrator: Treasury yields eased too.
+
+44
+00:02:50.781 --> 00:02:52.399
+Narrator: But zoom out, and it was a rough week.
+
+45
+00:02:52.399 --> 00:02:55.637
+Narrator: All three major indexes fell around three percent, and small caps fell more.
+
+46
+00:02:55.637 --> 00:03:04.454
+Narrator: The backdrop: on Wednesday the Fed raised its target range to four to four and a quarter percent, and Thursday's November inflation report showed consumer prices up three point seven percent from a year ago.
+
+47
+00:03:04.454 --> 00:03:07.436
+Narrator: Today's calendar is light on data, but Oracle reports after the close.
+
+48
+00:03:07.436 --> 00:03:11.184
+Narrator: Tomorrow brings producer prices, Wednesday is retail sales, and Micron reports Thursday.
+
+49
+00:03:11.534 --> 00:03:13.889
+Narrator: Alright, here's the one you'll want to act on first.
+
+50
+00:03:13.889 --> 00:03:18.464
+Narrator: Microsoft pushed an emergency out-of-band update on Thursday for an actively exploited flaw in I.I.S.
+
+51
+00:03:18.464 --> 00:03:22.949
+Narrator: It's a path-handling weakness that's remote and unauthenticated, with no user interaction required.
+
+52
+00:03:22.949 --> 00:03:28.067
+Narrator: Depending on configuration, it lets attackers bypass access restrictions, reach sensitive data, or even run code.
+
+53
+00:03:28.067 --> 00:03:32.914
+Narrator: Exploitation requires apps using A.S.P. dot NET Forms authentication with configuration-based access rules.
+
+54
+00:03:32.914 --> 00:03:38.304
+Narrator: The update is cumulative, so it also includes last week's fix for the related flaw researchers are calling Nemes-I.I.S.
+
+55
+00:03:38.304 --> 00:03:41.973
+Narrator: Here's the catch: Microsoft says you are not protected until the server restarts.
+
+56
+00:03:41.973 --> 00:03:45.461
+Narrator: So if you approved that update and deferred the reboot, you're still exposed.
+
+57
+00:03:45.461 --> 00:03:47.545
+Narrator: Start with any internet-facing I.I.S. servers.
+
+58
+00:03:47.545 --> 00:03:55.789
+Narrator: And if you run classic A.S.P. dot NET on the dot NET Framework, Microsoft advises checking for stolen machine keys, because rotating keys alone won't clean up an existing compromise.
+
+59
+00:03:56.139 --> 00:03:57.185
+Narrator: Second, Exchange Server.
+
+60
+00:03:57.185 --> 00:04:02.462
+Narrator: December's Patch Tuesday fixed more than thirteen hundred vulnerabilities, but not the one people are most worried about.
+
+61
+00:04:02.462 --> 00:04:06.387
+Narrator: An Exchange Server cross-site scripting flaw is being exploited, and it's still unpatched.
+
+62
+00:04:06.387 --> 00:04:10.660
+Narrator: A crafted email opened in Outlook on the web can run malicious script and potentially expose mail.
+
+63
+00:04:10.660 --> 00:04:13.887
+Narrator: Microsoft says to keep its existing mitigation in place until a fix ships.
+
+64
+00:04:13.887 --> 00:04:20.385
+Narrator: This is on-premises Exchange, not Exchange Online, but if any of your tenants still run a hybrid server, confirm that mitigation is actually applied.
+
+65
+00:04:20.385 --> 00:04:24.353
+Narrator: Also in that release: a publicly disclosed privilege escalation flaw in Entra Connect Sync.
+
+66
+00:04:24.353 --> 00:04:28.453
+Narrator: Exploitation is rated less likely, but Entra Connect boxes are tier zero, so patch those soon.
+
+67
+00:04:28.803 --> 00:04:31.352
+Narrator: Third, CISA's Known Exploited Vulnerabilities catalog.
+
+68
+00:04:31.352 --> 00:04:32.957
+Narrator: On Friday CISA added four entries.
+
+69
+00:04:32.957 --> 00:04:40.321
+Narrator: Palo Alto Networks PAN-O.S. firewalls and Panorama, with attackers actively going after unpatched devices, and a federal due date of December twenty-fourth.
+
+70
+00:04:40.321 --> 00:04:48.062
+Narrator: Fortinet FortiManager and FortiAnalyzer, including the cloud versions, with confirmed in-the-wild exploitation and a federal deadline that already passed yesterday.
+
+71
+00:04:48.062 --> 00:04:53.397
+Narrator: JetBrains TeamCity, a flaw that could let an unauthenticated attacker take over build agents, also due yesterday.
+
+72
+00:04:53.397 --> 00:04:55.096
+Narrator: And the I.I.S. flaw we just covered.
+
+73
+00:04:55.096 --> 00:05:02.177
+Narrator: Earlier in the week CISA also flagged exploited bugs in WhatsApp, the Linux kernel, Cisco Secure Email Gateway, the dot NET Framework, and F5 BIG-I.P.
+
+74
+00:05:02.177 --> 00:05:03.215
+Narrator: Access Policy Manager.
+
+75
+00:05:03.215 --> 00:05:10.391
+Narrator: So your patch order: I.I.S. reboots first, then any Fortinet management appliances and Palo Alto firewalls, then Exchange mitigations and Entra Connect.
+
+76
+00:05:10.741 --> 00:05:11.308
+Narrator: Over to A.I.
+
+77
+00:05:11.308 --> 00:05:16.936
+Narrator: OpenAI released G.P.T. six point three Astra, a closed-weights flagship aimed at coding, design, and professional work.
+
+78
+00:05:16.936 --> 00:05:24.077
+Narrator: It's available in ChatGPT, Codex, and the A.P.I., and OpenAI says a persistent reasoning mode can work on a single problem for up to twenty-four hours.
+
+79
+00:05:24.077 --> 00:05:34.434
+Narrator: On the open-weight side, Cloudflare released Clef two under the Apache license, a fifty-seven-billion-parameter mixture-of-experts model for scoring and decision tasks, now accepting up to thirty-two images per request.
+
+80
+00:05:34.434 --> 00:05:39.069
+Narrator: And for the local L.L.M. crowd, MINIX announced a compact workstation built on A.M.D.'s Ryzen A.I.
+
+81
+00:05:39.069 --> 00:05:42.568
+Narrator: Max plus PRO chip with one hundred ninety-two gigabytes of unified memory.
+
+82
+00:05:42.568 --> 00:05:46.967
+Narrator: They claim it can run models up to three hundred billion parameters at four-bit quantization.
+
+83
+00:05:46.967 --> 00:05:50.750
+Narrator: No price yet, but that's the kind of box that makes a home lab very interesting.
+
+84
+00:05:51.100 --> 00:05:52.685
+Narrator: In big tech, Meta had a rough night.
+
+85
+00:05:52.685 --> 00:05:57.133
+Narrator: Starting around ten Central last night, Instagram, Facebook, and WhatsApp failed for users worldwide.
+
+86
+00:05:57.133 --> 00:06:00.568
+Narrator: Instagram drew more than thirty-two thousand outage reports in the U.S. alone.
+
+87
+00:06:00.568 --> 00:06:06.469
+Narrator: WhatsApp texts mostly went through, but photos, voice notes, and WhatsApp Web struggled, and the WhatsApp Business A.P.I. was hit too.
+
+88
+00:06:06.469 --> 00:06:10.213
+Narrator: As of early this morning, Meta hadn't said what caused it or confirmed full recovery.
+
+89
+00:06:10.213 --> 00:06:14.881
+Narrator: If the church's social team schedules posts or runs a WhatsApp group, expect a few questions this morning.
+
+90
+00:06:15.231 --> 00:06:16.933
+Narrator: Okay, let's recap your action items.
+
+91
+00:06:16.933 --> 00:06:23.362
+Narrator: One: make sure every server that took Microsoft's emergency I.I.S. update has actually rebooted, starting with anything internet-facing.
+
+92
+00:06:23.362 --> 00:06:28.563
+Narrator: Two: patch any Fortinet FortiManager or FortiAnalyzer appliances and Palo Alto firewalls in your client fleet.
+
+93
+00:06:28.563 --> 00:06:34.047
+Narrator: Three: confirm the Exchange Server mitigation is in place on any hybrid boxes, and schedule the Entra Connect patch.
+
+94
+00:06:34.047 --> 00:06:37.262
+Narrator: And four: protect outdoor plumbing before tomorrow morning's freeze.
+
+95
+00:06:37.612 --> 00:06:38.810
+Narrator: That's your Daily Briefing.
+
+96
+00:06:38.810 --> 00:06:42.005
+Narrator: Stay warm, enjoy the possible snowflakes, and have a great Monday, Chad.
+
+97
+00:06:42.005 --> 00:06:43.159
+Narrator: I'll talk to you tomorrow.

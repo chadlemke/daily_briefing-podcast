@@ -1,0 +1,497 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:00.816
+Narrator: Good morning, Chad!
+
+2
+00:00:00.816 --> 00:00:03.864
+Narrator: It's Tuesday, December eighth, and welcome back to your Daily Briefing.
+
+3
+00:00:03.864 --> 00:00:10.133
+Narrator: Today: an unpatched Exchange zero-day that's already being exploited, it's Patch Tuesday, and Wall Street is bracing for a Fed rate hike tomorrow.
+
+4
+00:00:10.483 --> 00:00:11.360
+Narrator: Let's start outside.
+
+5
+00:00:11.360 --> 00:00:12.631
+Narrator: It's a cold one this morning.
+
+6
+00:00:12.631 --> 00:00:19.511
+Narrator: Forecasts out of the weekend had North Texas starting the day somewhere between the upper twenties and mid thirties, so some spots may have touched freezing.
+
+7
+00:00:19.511 --> 00:00:21.133
+Narrator: After that, it's a nice December day.
+
+8
+00:00:21.133 --> 00:00:23.630
+Narrator: Mostly sunny, light winds, and a high in the mid fifties.
+
+9
+00:00:23.630 --> 00:00:28.057
+Narrator: Wednesday looks about the same, then a gradual warm-up toward the low sixties by Thursday and Friday.
+
+10
+00:00:28.057 --> 00:00:32.877
+Narrator: No rain in the outlook, and I didn't see any watches or warnings for Tarrant County in the forecasts I pulled.
+
+11
+00:00:33.227 --> 00:00:35.512
+Narrator: Locally, the big civic story is still settling in.
+
+12
+00:00:35.512 --> 00:00:39.578
+Narrator: Fort Worth Mayor Mattie Parker announced last Thursday that she won't seek a fourth term.
+
+13
+00:00:39.578 --> 00:00:41.085
+Narrator: She said it's not about politics.
+
+14
+00:00:41.085 --> 00:00:44.420
+Narrator: She pointed to raising her kids, her careers, and caring for her parents.
+
+15
+00:00:44.420 --> 00:00:48.166
+Narrator: The mayor's race is on the May first ballot, along with all ten council districts.
+
+16
+00:00:48.166 --> 00:00:51.182
+Narrator: Candidate filing runs January twelfth through February thirteenth.
+
+17
+00:00:51.182 --> 00:00:57.029
+Narrator: Four people had already filed treasurer paperwork before her announcement, so expect names to start surfacing over the holidays.
+
+18
+00:00:57.379 --> 00:00:59.184
+Narrator: Okay, here's the one you'll want to act on.
+
+19
+00:00:59.184 --> 00:01:03.550
+Narrator: Microsoft has disclosed a zero-day in on-premises Exchange Server, and it's being exploited in the wild.
+
+20
+00:01:03.550 --> 00:01:05.859
+Narrator: It's a cross-site scripting flaw in Outlook on the web.
+
+21
+00:01:05.859 --> 00:01:09.595
+Narrator: An attacker sends a crafted email, and script can run in the recipient's browser session.
+
+22
+00:01:09.595 --> 00:01:11.232
+Narrator: No login needed on the attacker's side.
+
+23
+00:01:11.232 --> 00:01:12.450
+Narrator: It scores a nine point three.
+
+24
+00:01:12.450 --> 00:01:15.430
+Narrator: CISA added it to the Known Exploited Vulnerabilities catalog yesterday.
+
+25
+00:01:15.430 --> 00:01:16.144
+Narrator: Here's the catch.
+
+26
+00:01:16.144 --> 00:01:18.495
+Narrator: There's no patch yet, and Microsoft hasn't given a date.
+
+27
+00:01:18.495 --> 00:01:22.021
+Narrator: The affected product is Exchange Server Subscription Edition, at every update level.
+
+28
+00:01:22.021 --> 00:01:23.364
+Narrator: Exchange Online is not affected.
+
+29
+00:01:23.364 --> 00:01:28.989
+Narrator: And if anyone still has Exchange twenty sixteen or twenty nineteen hanging around, those are out of support, so treat them as exposed.
+
+30
+00:01:29.339 --> 00:01:30.116
+Narrator: So what do you do?
+
+31
+00:01:30.116 --> 00:01:37.023
+Narrator: If any of your clients run hybrid or on-prem Exchange, make sure the Exchange Emergency Mitigation Service is on and the server is current enough to receive it.
+
+32
+00:01:37.023 --> 00:01:39.311
+Narrator: Then confirm with the Exchange Health Checker script.
+
+33
+00:01:39.311 --> 00:01:46.217
+Narrator: If the mitigation service can't run, use the Exchange On-premises Mitigation Tool and apply the mitigation for the earlier May flaw, which also covers this one.
+
+34
+00:01:46.217 --> 00:01:46.735
+Narrator: Two gotchas.
+
+35
+00:01:46.735 --> 00:01:52.519
+Narrator: The mitigation doesn't protect sessions in Internet Explorer or Edge I.E. mode, and it can break Print Calendar in Outlook on the web.
+
+36
+00:01:52.519 --> 00:01:54.677
+Narrator: Tell the help desk before somebody files a ticket.
+
+37
+00:01:55.027 --> 00:01:57.096
+Narrator: And speaking of patches, today is Patch Tuesday.
+
+38
+00:01:57.096 --> 00:01:59.855
+Narrator: Microsoft's December release drops later this morning, our time.
+
+39
+00:01:59.855 --> 00:02:03.303
+Narrator: As of this recording, the counts aren't out yet, so the main question is simple.
+
+40
+00:02:03.303 --> 00:02:05.199
+Narrator: Does today's release fix that Exchange flaw?
+
+41
+00:02:05.199 --> 00:02:05.760
+Narrator: Watch for it.
+
+42
+00:02:05.760 --> 00:02:07.699
+Narrator: If it does, that goes to the top of the list.
+
+43
+00:02:08.049 --> 00:02:09.433
+Narrator: A few more security quick hits.
+
+44
+00:02:09.433 --> 00:02:11.398
+Narrator: CISA's federal deadline for the Azure A.P.I.
+
+45
+00:02:11.398 --> 00:02:12.871
+Narrator: Management flaw passed yesterday.
+
+46
+00:02:12.871 --> 00:02:18.452
+Narrator: That one is an authorization bypass that lets an unauthenticated attacker run admin operations, including secrets management.
+
+47
+00:02:18.452 --> 00:02:23.408
+Narrator: It only hits the classic tier, and Norway's security authority says it was used against energy companies there.
+
+48
+00:02:23.408 --> 00:02:27.025
+Narrator: Microsoft fixed it on their side back in November, but here's the important part.
+
+49
+00:02:27.025 --> 00:02:29.927
+Narrator: The fix doesn't invalidate credentials that were already exposed.
+
+50
+00:02:29.927 --> 00:02:31.177
+Narrator: So if any client runs A.P.I.
+
+51
+00:02:31.177 --> 00:02:36.758
+Narrator: Management classic, rotate the secrets stored in it and the Key Vault secrets it references, then check for unusual activity.
+
+52
+00:02:37.108 --> 00:02:43.595
+Narrator: Two flaws in Ping Identity's Ping I.D.M. product, the old ForgeRock identity manager, also landed in the catalog with that same deadline.
+
+53
+00:02:43.595 --> 00:02:46.625
+Narrator: They're a script execution flaw and a privilege escalation flaw.
+
+54
+00:02:46.625 --> 00:02:50.271
+Narrator: Fixed releases also need a configuration change, so don't stop at the update.
+
+55
+00:02:50.621 --> 00:02:55.261
+Narrator: For the M.S.P. crowd specifically, Veeam Service Provider Console has two flaws reported as exploited.
+
+56
+00:02:55.261 --> 00:02:57.171
+Narrator: They're fixed in version nine point three.
+
+57
+00:02:57.171 --> 00:03:00.401
+Narrator: Given Veeam's history with ransomware crews, I'd move that up the list.
+
+58
+00:03:00.401 --> 00:03:05.541
+Narrator: An Acronis backup plugin flaw for c-Panel and Plesk is also in the catalog, with a December seventeenth deadline.
+
+59
+00:03:05.541 --> 00:03:09.908
+Narrator: TeamViewer just shipped fixes for a maximum severity remote code execution chain in its clients.
+
+60
+00:03:09.908 --> 00:03:13.365
+Narrator: There's no sign of exploitation, but it's a perfect ten, so push the update.
+
+61
+00:03:13.365 --> 00:03:20.097
+Narrator: And in the breach column, LG Energy Solution, South Korea's largest battery maker, halted production worldwide after a cyberattack over the weekend.
+
+62
+00:03:20.447 --> 00:03:23.249
+Narrator: Over in Entra land, there's a deadline to put on the calendar.
+
+63
+00:03:23.249 --> 00:03:27.858
+Narrator: Microsoft is retiring S.M.S. as a first-factor sign-in method for workforce tenants on February first.
+
+64
+00:03:27.858 --> 00:03:33.687
+Narrator: After that, users who sign in with just a phone number and a text code are locked out unless they have another method registered.
+
+65
+00:03:33.687 --> 00:03:39.878
+Narrator: Microsoft also posted an action-required notice about preparing users who can't use passkeys for the broader S.M.S. and voice retirement.
+
+66
+00:03:39.878 --> 00:03:48.644
+Narrator: My advice: pull your authentication methods report in each tenant this month, find the S.M.S.-only users, and move them to passkeys or the Authenticator app before the holidays eat your January.
+
+67
+00:03:48.994 --> 00:03:49.607
+Narrator: Now, headlines.
+
+68
+00:03:49.607 --> 00:03:51.896
+Narrator: The war with Iran continues around the Strait of Hormuz.
+
+69
+00:03:51.896 --> 00:03:56.391
+Narrator: Over the weekend, U.S. forces disabled a commercial tanker trying to get around the blockade of Iranian ports.
+
+70
+00:03:56.391 --> 00:03:58.108
+Narrator: That's the seventh such strike since July.
+
+71
+00:03:58.108 --> 00:04:01.050
+Narrator: Five commercial vessels near the strait have been attacked since Friday.
+
+72
+00:04:01.050 --> 00:04:04.565
+Narrator: And an Air Force F-16 was apparently brought down by another U.S. aircraft by mistake.
+
+73
+00:04:04.565 --> 00:04:06.935
+Narrator: The pilot was rescued and is reportedly in good condition.
+
+74
+00:04:07.285 --> 00:04:09.901
+Narrator: That conflict is tangled up in Washington's next deadline.
+
+75
+00:04:09.901 --> 00:04:11.479
+Narrator: Government funding runs out Friday.
+
+76
+00:04:11.479 --> 00:04:14.681
+Narrator: Republicans need Democratic votes in the Senate to pass a stopgap bill.
+
+77
+00:04:14.681 --> 00:04:20.905
+Narrator: Some Senate Democrats have proposed an amendment that would cut off funding for military action against Iran until Congress authorizes it.
+
+78
+00:04:20.905 --> 00:04:23.115
+Narrator: Expect this to dominate the week on Capitol Hill.
+
+79
+00:04:23.465 --> 00:04:30.309
+Narrator: And in the Middle East more broadly, the Israeli military says it killed the head of Hamas's armed wing in a Gaza air strike, amid a shaky ceasefire.
+
+80
+00:04:30.309 --> 00:04:32.467
+Narrator: That claim hasn't been independently confirmed.
+
+81
+00:04:32.817 --> 00:04:33.513
+Narrator: Let's talk money.
+
+82
+00:04:33.513 --> 00:04:34.658
+Narrator: Rough Monday on Wall Street.
+
+83
+00:04:34.658 --> 00:04:39.484
+Narrator: The Dow fell three hundred forty points, about two thirds of a percent, to roughly fifty thousand four hundred twenty.
+
+84
+00:04:39.484 --> 00:04:43.082
+Narrator: The S and P five hundred dropped one percent to about seven thousand two hundred twenty.
+
+85
+00:04:43.082 --> 00:04:44.677
+Narrator: The Nasdaq lost one and a half percent.
+
+86
+00:04:44.677 --> 00:04:46.968
+Narrator: The biggest story was Tesla, down more than ten percent.
+
+87
+00:04:46.968 --> 00:04:51.548
+Narrator: Its filing said merger talks with SpaceX ended after the two sides couldn't agree on terms, including valuation.
+
+88
+00:04:51.548 --> 00:04:52.489
+Narrator: Chips got hit hard too.
+
+89
+00:04:52.489 --> 00:04:54.493
+Narrator: The semiconductor index fell almost four percent.
+
+90
+00:04:54.493 --> 00:05:01.691
+Narrator: Nvidia dropped nearly six percent, its fourth straight loss, after it said it couldn't file its quarterly report on time and disclosed material weaknesses in internal controls.
+
+91
+00:05:01.691 --> 00:05:05.494
+Narrator: Memory names fell even harder, with SanDisk down eleven percent and Micron down nearly seven.
+
+92
+00:05:05.844 --> 00:05:08.715
+Narrator: The ten-year Treasury yield is sitting right around five percent.
+
+93
+00:05:08.715 --> 00:05:12.558
+Narrator: Gold rose about half a percent to around three thousand eight hundred dollars an ounce.
+
+94
+00:05:12.558 --> 00:05:13.927
+Narrator: And the main event is tomorrow.
+
+95
+00:05:13.927 --> 00:05:20.861
+Narrator: The Federal Reserve announces its rate decision Wednesday afternoon, and markets are pricing in roughly a ninety-plus percent chance of a quarter-point hike.
+
+96
+00:05:20.861 --> 00:05:25.278
+Narrator: That's despite a weak jobs report Friday that showed the economy lost six thousand jobs in November.
+
+97
+00:05:25.278 --> 00:05:27.222
+Narrator: November inflation data follows on Thursday.
+
+98
+00:05:27.222 --> 00:05:28.149
+Narrator: One more market note.
+
+99
+00:05:28.149 --> 00:05:33.538
+Narrator: U.S. stock trading now runs twenty-three hours a day on weekdays, with a new overnight session from nine p.m. to four a.m.
+
+100
+00:05:33.538 --> 00:05:33.891
+Narrator: Eastern.
+
+101
+00:05:34.241 --> 00:05:34.731
+Narrator: On to A.I.
+
+102
+00:05:34.731 --> 00:05:36.397
+Narrator: Mostly smaller releases this time.
+
+103
+00:05:36.397 --> 00:05:40.366
+Narrator: OpenBMB released Mini C.P.M. five, an open-license model built to run on a phone.
+
+104
+00:05:40.366 --> 00:05:44.628
+Narrator: They say it does about thirty tokens per second using around three gigabytes of memory.
+
+105
+00:05:44.628 --> 00:05:52.418
+Narrator: Cohere released Transcribe two and a Nano version, open-weight speech recognition models under Apache two point oh, with Nano built to run on everyday devices.
+
+106
+00:05:52.418 --> 00:05:58.102
+Narrator: Europe's Open Euro L.L.M. project put out a nine-billion-parameter open base model trained in thirty-five languages.
+
+107
+00:05:58.102 --> 00:05:59.963
+Narrator: No new G.P.U. announcements to report.
+
+108
+00:06:00.313 --> 00:06:01.280
+Narrator: Big tech quick hits.
+
+109
+00:06:01.280 --> 00:06:06.741
+Narrator: The Justice Department says it's investigating companies suspected of sending restricted Nvidia servers to China.
+
+110
+00:06:06.741 --> 00:06:12.058
+Narrator: It says Nvidia is cooperating, and neither the company nor Jensen Huang is a target based on current evidence.
+
+111
+00:06:12.058 --> 00:06:19.984
+Narrator: Cloudflare says about seventy-three percent of human connections to its network already use post-quantum encryption, and it's speeding up post-quantum certificates.
+
+112
+00:06:19.984 --> 00:06:23.608
+Narrator: And Apple is reportedly exploring mushroom-based material for iPhone cases.
+
+113
+00:06:23.608 --> 00:06:24.333
+Narrator: Fungus fashion.
+
+114
+00:06:24.333 --> 00:06:25.203
+Narrator: You heard it here.
+
+115
+00:06:25.553 --> 00:06:27.265
+Narrator: Okay, let's recap your action items.
+
+116
+00:06:27.265 --> 00:06:32.638
+Narrator: One: check every on-prem and hybrid Exchange server for the emergency mitigation, and verify with Health Checker.
+
+117
+00:06:32.638 --> 00:06:37.535
+Narrator: Two: watch today's Patch Tuesday release for an Exchange fix, and prioritize anything marked exploited.
+
+118
+00:06:37.535 --> 00:06:41.101
+Narrator: Three: patch Veeam Service Provider Console and push the TeamViewer update.
+
+119
+00:06:41.101 --> 00:06:42.860
+Narrator: Four: if any client runs Azure A.P.I.
+
+120
+00:06:42.860 --> 00:06:44.810
+Narrator: Management classic, rotate those secrets.
+
+121
+00:06:44.810 --> 00:06:48.566
+Narrator: And five: find your S.M.S.-only sign-in users before the February first cutoff.
+
+122
+00:06:48.916 --> 00:06:50.649
+Narrator: That's your Daily Briefing for Tuesday.
+
+123
+00:06:50.649 --> 00:06:54.383
+Narrator: Bundle up this morning, keep an eye on that Exchange advisory, and have a great day.
+
+124
+00:06:54.383 --> 00:06:55.316
+Narrator: Talk to you tomorrow!

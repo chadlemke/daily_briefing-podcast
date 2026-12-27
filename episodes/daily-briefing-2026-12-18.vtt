@@ -1,0 +1,421 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:00.808
+Narrator: Good morning, Chad!
+
+2
+00:00:00.808 --> 00:00:03.956
+Narrator: It's Friday, December eighteenth, and welcome back to your Daily Briefing.
+
+3
+00:00:03.956 --> 00:00:13.525
+Narrator: Today: three more exploited flaws hit CISA's catalog with a Sunday deadline, chip stocks deliver the S and P five hundred's second-best day of the year, and Congress overrides a presidential veto for the first time this term.
+
+4
+00:00:13.875 --> 00:00:14.732
+Narrator: Let's start outside.
+
+5
+00:00:14.732 --> 00:00:20.642
+Narrator: A dry cold front is sliding through North Texas today, so expect breezy north and west winds and highs in the upper fifties to near sixty.
+
+6
+00:00:20.642 --> 00:00:21.413
+Narrator: Tonight gets cold.
+
+7
+00:00:21.413 --> 00:00:29.422
+Narrator: Fox Four has the metro bottoming out in the mid thirties, with outlying areas in the upper twenties to low thirties, and up your way in the Alliance area you're closer to that colder end.
+
+8
+00:00:29.422 --> 00:00:33.020
+Narrator: The weather service has Saturday morning lows in the upper twenties to mid thirties.
+
+9
+00:00:33.020 --> 00:00:34.305
+Narrator: So yes, scrape the windshield.
+
+10
+00:00:34.305 --> 00:00:40.172
+Narrator: Then we warm up: low sixties Saturday, mid to upper sixties Sunday, and back into the seventies Monday and Tuesday on strong south winds.
+
+11
+00:00:40.172 --> 00:00:44.369
+Narrator: Rain chances return Tuesday evening into Wednesday morning, followed by a real December cool-down.
+
+12
+00:00:44.369 --> 00:00:46.168
+Narrator: No watches or warnings for Tarrant County.
+
+13
+00:00:46.518 --> 00:00:48.977
+Narrator: Closer to home, a business item right in your backyard.
+
+14
+00:00:48.977 --> 00:00:56.844
+Narrator: Fort Worth City Council unanimously approved an incentive deal to try to land the headquarters of B K V Corporation, a publicly traded natural gas producer now based in Denver.
+
+15
+00:00:56.844 --> 00:01:02.252
+Narrator: The target site is fourteen thousand six hundred Heritage Parkway, the former Galderma building in the Alliance corridor.
+
+16
+00:01:02.252 --> 00:01:09.002
+Narrator: The deal calls for at least one hundred ten full-time jobs averaging about a hundred thousand dollars a year, and twenty million dollars in investment.
+
+17
+00:01:09.002 --> 00:01:12.355
+Narrator: The city grant is capped at five hundred thousand dollars over seven years.
+
+18
+00:01:12.355 --> 00:01:16.869
+Narrator: One caveat: B K V hasn't confirmed the move yet, and it's also seeking a Texas Enterprise Fund grant.
+
+19
+00:01:17.219 --> 00:01:19.119
+Narrator: Okay, here's the one you'll want to act on.
+
+20
+00:01:19.119 --> 00:01:27.603
+Narrator: On Thursday, CISA added three more actively exploited vulnerabilities to its Known Exploited Vulnerabilities catalog, and all three carry a federal due date of this Sunday, December twentieth.
+
+21
+00:01:27.603 --> 00:01:29.017
+Narrator: That's a three-day window again.
+
+22
+00:01:29.367 --> 00:01:32.415
+Narrator: The big one for M.S.P. land is Barracuda's Email Security Gateway.
+
+23
+00:01:32.415 --> 00:01:35.833
+Narrator: It's an unauthenticated command injection flaw in a mail-log web endpoint.
+
+24
+00:01:35.833 --> 00:01:38.836
+Narrator: Crafted mail metadata gets turned into operating system commands.
+
+25
+00:01:38.836 --> 00:01:41.007
+Narrator: Mandiant disclosed it, and it's rated critical.
+
+26
+00:01:41.007 --> 00:01:46.365
+Narrator: CISA is also requiring forensic triage on these appliances, which tells you they're not just worried about patching.
+
+27
+00:01:46.365 --> 00:01:48.351
+Narrator: They're worried about who's already inside.
+
+28
+00:01:48.351 --> 00:01:54.171
+Narrator: If any client still has a Barracuda E S G in front of their mail, check the build, patch it, and look for signs of compromise.
+
+29
+00:01:54.521 --> 00:01:56.047
+Narrator: Second, Ping Identity's Ping A M.
+
+30
+00:01:56.047 --> 00:01:59.377
+Narrator: This one's an identity flaw, so it should get your attention as a CISSP.
+
+31
+00:01:59.377 --> 00:02:08.903
+Narrator: On default, unhardened self-hosted deployments with self-service registration open in the top-level realm, an attacker can register a username that collides with a reserved identity and get elevated access.
+
+32
+00:02:08.903 --> 00:02:09.643
+Narrator: No login needed.
+
+33
+00:02:09.643 --> 00:02:13.574
+Narrator: Ping's fix details sit behind a support login, so confirm your fixed build with Ping.
+
+34
+00:02:13.574 --> 00:02:19.817
+Narrator: In the meantime, turn off user registration in the top-level realm if you don't need it, and save your logs before you change anything.
+
+35
+00:02:20.167 --> 00:02:23.086
+Narrator: Third, a medium-severity Drupal core authorization flaw.
+
+36
+00:02:23.086 --> 00:02:26.215
+Narrator: Unauthenticated JSON A P I queries can leak restricted data.
+
+37
+00:02:26.215 --> 00:02:28.926
+Narrator: If a site doesn't use JSON A P I, it's not affected.
+
+38
+00:02:28.926 --> 00:02:31.324
+Narrator: If it does, update to the fixed core releases.
+
+39
+00:02:31.674 --> 00:02:33.172
+Narrator: And one more on the security side.
+
+40
+00:02:33.172 --> 00:02:37.314
+Narrator: Trellix confirmed attackers exploited a critical flaw in its H X endpoint security appliances.
+
+41
+00:02:37.314 --> 00:02:44.188
+Narrator: The H X Console bug is a server-side request forgery rated a perfect ten, and an unauthenticated attacker could take full control of an internet-facing box.
+
+42
+00:02:44.188 --> 00:02:46.656
+Narrator: Trellix began auto-pushing hotfixes on December twelfth.
+
+43
+00:02:46.656 --> 00:02:49.167
+Narrator: Its advice is simple: confirm the hotfix actually landed.
+
+44
+00:02:49.517 --> 00:02:55.437
+Narrator: Quick reminder from yesterday: the Cisco A S A and Firepower V P N flaw, plus the rest of that big batch of eighteen, are due today.
+
+45
+00:02:55.437 --> 00:02:56.334
+Narrator: So here's the order.
+
+46
+00:02:56.334 --> 00:02:58.352
+Narrator: Cisco firewalls first if you haven't already.
+
+47
+00:02:58.352 --> 00:03:01.357
+Narrator: Then Barracuda E S G, then Ping A M, then Trellix H X, then Drupal.
+
+48
+00:03:01.707 --> 00:03:02.456
+Narrator: Now the headlines.
+
+49
+00:03:02.456 --> 00:03:04.161
+Narrator: First, the Epstein files bill is now law.
+
+50
+00:03:04.161 --> 00:03:11.315
+Narrator: President Trump vetoed it just before midnight Wednesday, and on Thursday the Senate voted ninety-eight to one and the House voted four hundred fifteen to five to override.
+
+51
+00:03:11.315 --> 00:03:13.811
+Narrator: PBS reports it's the first veto override of his second term.
+
+52
+00:03:13.811 --> 00:03:21.006
+Narrator: The law limits the reasons the administration can give for withholding records, and lets state attorneys general, survivors, and members of Congress sue to force compliance.
+
+53
+00:03:21.006 --> 00:03:25.872
+Narrator: The President called the issue "old, yesterday's news" and said every permissible document has already been released.
+
+54
+00:03:25.872 --> 00:03:31.653
+Narrator: Attorney General Todd Blanche said some provisions are unconstitutional and the Justice Department may challenge parts of the law in court.
+
+55
+00:03:32.003 --> 00:03:38.479
+Narrator: Second, Commerce Secretary Howard Lutnick faced bipartisan questioning before the Senate Banking Committee over Nvidia chips ending up in China.
+
+56
+00:03:38.479 --> 00:03:48.688
+Narrator: According to Axios and Bloomberg, Lutnick told senators that Nvidia's internal no-sale list works like the government's Entity List, a claim senators disputed, and said he expects indictments in a chip smuggling case very soon.
+
+57
+00:03:48.688 --> 00:03:53.051
+Narrator: He also said a rule requiring location verification on advanced chips should arrive within weeks.
+
+58
+00:03:53.051 --> 00:04:01.011
+Narrator: That follows a CBS News report on a classified State Department cable from June that warned of what it called industrial-scale smuggling of Nvidia chips to China through Taiwan.
+
+59
+00:04:01.361 --> 00:04:02.012
+Narrator: Third, overseas.
+
+60
+00:04:02.012 --> 00:04:11.377
+Narrator: Iran's Revolutionary Guard navy said two oil tankers exploded after hitting mines in the eastern Strait of Hormuz, and a Hong Kong-flagged tanker was separately hit by projectiles, leaving three crew missing, according to Reuters.
+
+61
+00:04:11.377 --> 00:04:17.404
+Narrator: And in the Golan Heights, the B B C reports four Nepalese U N peacekeepers were killed and twelve wounded when Israeli artillery hit their position.
+
+62
+00:04:17.404 --> 00:04:19.643
+Narrator: Israel expressed deep regret and called it inadvertent.
+
+63
+00:04:19.993 --> 00:04:20.731
+Narrator: Let's talk money.
+
+64
+00:04:20.731 --> 00:04:21.425
+Narrator: What a Thursday.
+
+65
+00:04:21.425 --> 00:04:28.324
+Narrator: The S and P five hundred jumped three point two percent to about seven thousand one hundred ninety-seven, its second-best day of the year according to the A P.
+
+66
+00:04:28.324 --> 00:04:32.359
+Narrator: The Nasdaq soared four point one percent to roughly twenty-four thousand four hundred twenty.
+
+67
+00:04:32.359 --> 00:04:38.476
+Narrator: The Dow gained about one thousand fifty-seven points, or two point two percent, to close near forty-eight thousand nine hundred seventy-four.
+
+68
+00:04:38.476 --> 00:04:41.470
+Narrator: Even the small-cap Russell two thousand rose two point three percent.
+
+69
+00:04:41.820 --> 00:04:42.755
+Narrator: Chips did the lifting.
+
+70
+00:04:42.755 --> 00:04:46.369
+Narrator: Nvidia rose nearly twelve percent, its best day since Jensen Huang returned as C E O.
+
+71
+00:04:46.369 --> 00:04:48.835
+Narrator: Arm climbed about thirteen percent and A M D about twelve.
+
+72
+00:04:48.835 --> 00:04:49.005
+Narrator: Why?
+
+73
+00:04:49.005 --> 00:04:56.487
+Narrator: TipRanks points to a Bloomberg report that Anthropic is in talks to raise roughly seventeen billion dollars in debt to buy Nvidia chips, plus hopes for looser exports to China.
+
+74
+00:04:56.487 --> 00:04:59.676
+Narrator: And CNN reports traders felt Lutnick's testimony didn't deepen the scandal.
+
+75
+00:05:00.026 --> 00:05:01.853
+Narrator: But this morning, futures are pulling back.
+
+76
+00:05:01.853 --> 00:05:03.170
+Narrator: Micron reported after the bell.
+
+77
+00:05:03.170 --> 00:05:12.561
+Narrator: Revenue beat expectations, up more than three hundred sixty percent from a year ago, yet the stock slid about five percent in extended trading, likely because expectations were sky high in the middle of a memory shortage.
+
+78
+00:05:12.561 --> 00:05:16.852
+Narrator: Micron also announced a twenty-five billion dollar high-bandwidth memory packaging plant in New York.
+
+79
+00:05:16.852 --> 00:05:26.327
+Narrator: The ten-year Treasury yield is near five percent at four point nine seven, gold slipped about one and a half percent to around three thousand six hundred seventy-three dollars an ounce, and oil is just under eighty dollars.
+
+80
+00:05:26.327 --> 00:05:30.704
+Narrator: Today, watch the University of Michigan's final December consumer sentiment and inflation expectations.
+
+81
+00:05:30.704 --> 00:05:32.233
+Narrator: Carnival and Darden report earnings.
+
+82
+00:05:32.583 --> 00:05:32.956
+Narrator: Now A.I.
+
+83
+00:05:32.956 --> 00:05:37.481
+Narrator: Google DeepMind announced Gemini Titanium, a frontier model built specifically for cybersecurity.
+
+84
+00:05:37.481 --> 00:05:46.342
+Narrator: Google says it found five times as many Chrome vulnerabilities as comparable models, and GB Hackers reports researchers used it to surface more than a hundred zero-days in forty-eight hours.
+
+85
+00:05:46.342 --> 00:05:51.473
+Narrator: Access is gated to approved critical infrastructure operators, allied governments, red teams, and researchers.
+
+86
+00:05:51.473 --> 00:05:56.603
+Narrator: Why it matters to you: the time between a bug existing and a bug being found is shrinking fast, on both sides.
+
+87
+00:05:56.603 --> 00:06:00.055
+Narrator: Patch windows like CISA's three-day deadlines are probably the new normal.
+
+88
+00:06:00.405 --> 00:06:06.669
+Narrator: On the local L.L.M. front, Mistral previewed open-weight Mistral five Nano and Flash models, developed with Nvidia, and claims Flash beats American open models.
+
+89
+00:06:06.669 --> 00:06:14.305
+Narrator: And Huawei reportedly aims to double its A.I. chip shipments to more than two million next year, according to Reuters, though it's asking some customers to source their own high-bandwidth memory.
+
+90
+00:06:14.305 --> 00:06:16.341
+Narrator: That memory crunch just keeps showing up everywhere.
+
+91
+00:06:16.691 --> 00:06:17.540
+Narrator: Big tech quick hits.
+
+92
+00:06:17.540 --> 00:06:28.067
+Narrator: Starting February first, third-party A.I. tools that touch Gmail, Drive, and Workspace data must go through Google's M C P servers or its Workspace command line tool, not direct A P I calls, and can't keep account-derived memory beyond thirty days.
+
+93
+00:06:28.067 --> 00:06:31.165
+Narrator: If you manage any Google tenants alongside Microsoft, that's one to note.
+
+94
+00:06:31.165 --> 00:06:36.429
+Narrator: The Information reports Microsoft withheld its Copilot seat count, around thirty-eight million, after growth slowed sharply.
+
+95
+00:06:36.429 --> 00:06:42.754
+Narrator: Samsung raised its Texas chip investment to as much as one hundred thirty-three billion dollars, with three new two-nanometer fabs planned in Taylor.
+
+96
+00:06:42.754 --> 00:06:45.725
+Narrator: Replit bought the open-source coding agent Cline in an all-stock deal.
+
+97
+00:06:45.725 --> 00:06:50.989
+Narrator: And a federal appeals court overturned a five hundred twenty-five million dollar patent verdict against Amazon Web Services.
+
+98
+00:06:51.339 --> 00:06:53.150
+Narrator: Alright, let's recap your action items.
+
+99
+00:06:53.150 --> 00:06:57.237
+Narrator: One: if the Cisco A S A and Firepower patches aren't done, today's the federal deadline.
+
+100
+00:06:57.237 --> 00:07:02.764
+Narrator: Two: find every Barracuda Email Security Gateway in your client base, patch it, and check for compromise before Sunday.
+
+101
+00:07:02.764 --> 00:07:08.616
+Narrator: Three: if anyone runs self-hosted Ping A M, disable top-level self-service registration and confirm the fixed build with Ping.
+
+102
+00:07:08.616 --> 00:07:11.217
+Narrator: Four: verify the Trellix H X hotfix is actually applied.
+
+103
+00:07:11.217 --> 00:07:15.397
+Narrator: And five: bring the plants in tonight, because north Fort Worth is flirting with freezing.
+
+104
+00:07:15.747 --> 00:07:17.395
+Narrator: That's your Daily Briefing for Friday.
+
+105
+00:07:17.395 --> 00:07:20.995
+Narrator: Knock out those patches, enjoy a warm-ish weekend, and I'll catch you Monday, Chad!
