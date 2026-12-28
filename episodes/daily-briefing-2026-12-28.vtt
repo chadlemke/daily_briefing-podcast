@@ -1,0 +1,393 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:00.793
+Narrator: Good morning, Chad!
+
+2
+00:00:00.793 --> 00:00:04.006
+Narrator: It's Monday, December twenty-eighth, and welcome back to your Daily Briefing.
+
+3
+00:00:04.006 --> 00:00:13.355
+Narrator: Today: the U.S. launched overnight strikes on Cuba, a new chip export law is about to take effect without the president's signature, and a twenty-six billion parameter reasoning model that squeezes into under five gigabytes.
+
+4
+00:00:13.705 --> 00:00:15.248
+Narrator: Let's start at home with the weather.
+
+5
+00:00:15.248 --> 00:00:21.757
+Narrator: The National Weather Service forecast for Tarrant County calls for a sunny Monday with a high around sixty and light winds turning northwest this afternoon.
+
+6
+00:00:21.757 --> 00:00:25.136
+Narrator: Tonight is mostly clear with a low in the mid thirties, so it's a jacket morning.
+
+7
+00:00:25.136 --> 00:00:27.013
+Narrator: Tuesday is partly sunny in the upper fifties.
+
+8
+00:00:27.013 --> 00:00:33.104
+Narrator: Then the warm-up kicks in: mid sixties Wednesday, upper sixties Thursday, and New Year's Day looks mostly sunny with highs in the lower seventies.
+
+9
+00:00:33.104 --> 00:00:35.941
+Narrator: The only rain chance this week is Saturday, at about thirty percent.
+
+10
+00:00:35.941 --> 00:00:38.653
+Narrator: No watches or warnings for Tarrant County in the latest forecast.
+
+11
+00:00:38.653 --> 00:00:44.035
+Narrator: One thing to keep in mind: FOX 4 reports drought is worsening across D.F.W., so that dry stretch isn't doing the lawn any favors.
+
+12
+00:00:44.385 --> 00:00:47.493
+Narrator: Locally, one item worth your attention, especially given your tech hat.
+
+13
+00:00:47.493 --> 00:00:55.284
+Narrator: Texas Attorney General Ken Paxton issued a nine-page opinion saying Hood County officials do not have the legal authority to halt data center construction or impose a moratorium.
+
+14
+00:00:55.284 --> 00:00:58.786
+Narrator: The opinion says the legislature gave that power to cities, but not to counties.
+
+15
+00:00:58.786 --> 00:01:02.638
+Narrator: Hood County's commissioners had already voted three to two, twice, against a moratorium.
+
+16
+00:01:02.638 --> 00:01:06.796
+Narrator: Three data centers are planned in unincorporated parts of the county, and one more in Granbury.
+
+17
+00:01:06.796 --> 00:01:15.376
+Narrator: Residents have raised concerns about water, emissions, and traffic, and FOX 4 reports incoming Governor Gina Hinojosa plans to keep new permits paused until the legislature regulates data centers.
+
+18
+00:01:15.376 --> 00:01:17.083
+Narrator: So expect this fight to move to Austin.
+
+19
+00:01:17.433 --> 00:01:18.327
+Narrator: Okay, the headlines.
+
+20
+00:01:18.327 --> 00:01:19.758
+Narrator: And the big one broke overnight.
+
+21
+00:01:20.108 --> 00:01:22.063
+Narrator: Early this morning, starting around two a.m.
+
+22
+00:01:22.063 --> 00:01:24.906
+Narrator: Eastern, the United States carried out military strikes on Cuba.
+
+23
+00:01:24.906 --> 00:01:25.750
+Narrator: According to C.B.S.
+
+24
+00:01:25.750 --> 00:01:31.481
+Narrator: News, U.S. officials say the targets were four warehouse units in Havana that housed Cuban military underwater and aerial drones.
+
+25
+00:01:31.481 --> 00:01:40.677
+Narrator: President Trump said the Cuban government had been building and testing attack drones that could threaten the United States, that no ground troops were involved, and that American aircraft met no resistance.
+
+26
+00:01:40.677 --> 00:01:45.520
+Narrator: Defense Secretary Pete Hegseth said the strikes were led by Southern Command and flown by F-thirty-five jets.
+
+27
+00:01:45.520 --> 00:01:48.896
+Narrator: Officials described the strikes as limited, with no further strikes planned.
+
+28
+00:01:48.896 --> 00:01:51.962
+Narrator: Cuba's government called the attack a violation of international law.
+
+29
+00:01:51.962 --> 00:02:00.047
+Narrator: In Congress, Senator Mike Lee asked for a briefing and questioned why no authorization or declaration of war was sought, and House Minority Leader Hakeem Jeffries opposed the action.
+
+30
+00:02:00.047 --> 00:02:02.357
+Narrator: No casualty figures had been reported at last check.
+
+31
+00:02:02.707 --> 00:02:03.404
+Narrator: Second, Ukraine.
+
+32
+00:02:03.404 --> 00:02:07.016
+Narrator: After a short Christmas ceasefire ended, Russian missile and drone attacks resumed.
+
+33
+00:02:07.016 --> 00:02:15.763
+Narrator: The A.P. reports attacks killed ten people on Sunday, and President Zelenskyy said Russia launched more than seventeen hundred fifty attack drones and nearly a thousand guided bombs over the past week.
+
+34
+00:02:16.113 --> 00:02:17.052
+Narrator: Third, the Middle East.
+
+35
+00:02:17.052 --> 00:02:20.767
+Narrator: Hezbollah confirmed its military commander was killed in an Israeli strike south of Beirut.
+
+36
+00:02:20.767 --> 00:02:24.767
+Narrator: It was the closest Israeli strike to the Lebanese capital since a U.S.-brokered ceasefire in June.
+
+37
+00:02:24.767 --> 00:02:32.115
+Narrator: And a quick hit: a nor'easter is soaking the I ninety-five corridor and New England today with heavy rain, coastal wind gusts up to fifty miles an hour, and possible power outages.
+
+38
+00:02:32.115 --> 00:02:34.972
+Narrator: Expect some flight delays if you're connecting through the East Coast.
+
+39
+00:02:35.322 --> 00:02:36.147
+Narrator: Now to the markets.
+
+40
+00:02:36.147 --> 00:02:41.009
+Narrator: Wall Street was closed Friday for Christmas, so the last session was Thursday's shortened Christmas Eve trading.
+
+41
+00:02:41.009 --> 00:02:46.305
+Narrator: The Dow gained about four hundred thirty points, or point nine percent, to close around fifty thousand five hundred forty.
+
+42
+00:02:46.305 --> 00:02:50.559
+Narrator: The S and P five hundred rose point seven percent to about seven thousand four hundred thirty-one.
+
+43
+00:02:50.559 --> 00:02:54.553
+Narrator: The Nasdaq added point six percent to roughly twenty-five thousand one hundred eighty-seven.
+
+44
+00:02:54.553 --> 00:02:56.159
+Narrator: That made two straight winning weeks.
+
+45
+00:02:56.509 --> 00:02:57.786
+Narrator: This morning looks different.
+
+46
+00:02:57.786 --> 00:03:00.870
+Narrator: Stock futures are lower after the Cuba strikes and the chip bill news.
+
+47
+00:03:00.870 --> 00:03:07.918
+Narrator: Reuters reported Nasdaq one hundred futures down about point nine percent early, with Nvidia, Intel, and Micron each down roughly three percent before the open.
+
+48
+00:03:07.918 --> 00:03:11.045
+Narrator: Oil is barely moving, with U.S. crude near eighty-one dollars a barrel.
+
+49
+00:03:11.045 --> 00:03:17.785
+Narrator: The ten-year Treasury yield is sitting right around five percent, and gold futures were down about one percent, near thirty-six hundred dollars an ounce.
+
+50
+00:03:17.785 --> 00:03:19.855
+Narrator: It's a holiday-shortened week with thin volume.
+
+51
+00:03:19.855 --> 00:03:24.172
+Narrator: One calendar lists the advance goods trade balance today, and weekly jobless claims come Thursday.
+
+52
+00:03:24.522 --> 00:03:25.658
+Narrator: So, about that chip bill.
+
+53
+00:03:25.658 --> 00:03:27.066
+Narrator: That's your big tech story too.
+
+54
+00:03:27.066 --> 00:03:33.472
+Narrator: President Trump says he won't sign the Export Controls Modernization Act, but he'll let it become law without his signature on January first.
+
+55
+00:03:33.472 --> 00:03:34.880
+Narrator: Congress passed it unanimously.
+
+56
+00:03:34.880 --> 00:03:43.103
+Narrator: The A.P. reports it requires exported chips to include location verification or other anti-diversion measures, raises penalties, and bans sales of Nvidia's Blackwell chips to China.
+
+57
+00:03:43.103 --> 00:03:49.327
+Narrator: The president called it ridiculous and said it does serious damage to the relationship with China, and Beijing has warned of retaliation.
+
+58
+00:03:49.677 --> 00:03:51.808
+Narrator: Okay, here's the one you'll want to act on.
+
+59
+00:03:51.808 --> 00:03:52.799
+Narrator: Threats and C.V.E.s.
+
+60
+00:03:52.799 --> 00:03:59.886
+Narrator: CISA added two flaws to the Known Exploited Vulnerabilities catalog on December twenty-second: an unsafe reflection flaw in the ServiceNow A.I.
+
+61
+00:03:59.886 --> 00:04:03.107
+Narrator: Platform, and a S.Q.L. injection flaw in Apple i.O.S. and iPadOS.
+
+62
+00:04:03.107 --> 00:04:09.401
+Narrator: Both carried a federal due date of December twenty-fifth, so if you manage iPhones or iPads, push the latest i.O.S. update now.
+
+63
+00:04:09.401 --> 00:04:13.564
+Narrator: Earlier additions for Movable Type and Quantum CatDV were due December twenty-sixth.
+
+64
+00:04:13.914 --> 00:04:19.961
+Narrator: Beyond the catalog, a December twenty-third threat brief from Carthage Electronics flags three actively exploited flaws in Trellix H.X.
+
+65
+00:04:19.961 --> 00:04:23.723
+Narrator: Console, including an unauthenticated remote code execution bug rated a perfect ten.
+
+66
+00:04:23.723 --> 00:04:29.366
+Narrator: It also flags an unpatched password reset flaw in MongoDB Ops Manager that can lead to full account takeover, with no fix yet.
+
+67
+00:04:29.366 --> 00:04:33.935
+Narrator: And two items aimed right at your M.S.P. world, both from that same brief: attackers abused Entra I.D.
+
+68
+00:04:33.935 --> 00:04:45.222
+Narrator: Temporary Access Passes to bypass M.F.A. across dozens of customer tenants at the distributor Dicker Data, and a group tracked as Storm thirty-four twenty-nine used stolen credentials to add Entra I.D. app client secrets and harvest Azure storage keys.
+
+69
+00:04:45.222 --> 00:04:48.447
+Narrator: Those come from a single vendor brief, so treat them as leads to verify.
+
+70
+00:04:48.797 --> 00:04:52.910
+Narrator: Your patch order: Trellix appliances first if you have any; patch and pull them off the internet.
+
+71
+00:04:52.910 --> 00:04:53.885
+Narrator: Then the i.O.S. update.
+
+72
+00:04:53.885 --> 00:04:55.539
+Narrator: Isolate any MongoDB Ops Manager server.
+
+73
+00:04:55.539 --> 00:05:02.578
+Narrator: And in your tenants, review who can issue Temporary Access Passes, check for recently added app secrets and credentials, and make sure Conditional Access covers them.
+
+74
+00:05:02.928 --> 00:05:03.392
+Narrator: On to A.I.
+
+75
+00:05:03.392 --> 00:05:11.611
+Narrator: On the big model front, Anthropic released Claude Opus five point six and Sonnet five point six on December twenty-first, with pricing unchanged from the five point five models.
+
+76
+00:05:11.961 --> 00:05:14.768
+Narrator: Now the local A.I. story, and it's a fun one for your hardware.
+
+77
+00:05:14.768 --> 00:05:23.014
+Narrator: Fermion Research released Neutrino-two, a compressed version of a twenty-six billion parameter reasoning model, shrunk from about nineteen and a half gigabytes down to four point eight.
+
+78
+00:05:23.014 --> 00:05:33.844
+Narrator: The New Stack reports it used about six point three gigabytes of R.A.M. at its full hundred-and-thirty-thousand-token context, and hit about forty-four tokens a second on a sixteen gigabyte M five MacBook Air, faster with speculative decoding.
+
+79
+00:05:33.844 --> 00:05:37.275
+Narrator: Quality slipped a little, about one point on the company's benchmark average.
+
+80
+00:05:37.275 --> 00:05:41.064
+Narrator: On your Mac Studio, this is easy: it'll run comfortably with plenty of room to spare.
+
+81
+00:05:41.064 --> 00:05:46.055
+Narrator: On the Mac mini, the memory math works, even alongside Homebridge, but keep the context short to leave headroom.
+
+82
+00:05:46.055 --> 00:05:53.097
+Narrator: Two caveats: it runs through Fermion's own server with custom Metal kernels, not M.L.X., llama dot c p p, or Ollama, and I didn't find testing on M one chips.
+
+83
+00:05:53.097 --> 00:05:55.682
+Narrator: It's also free for personal use under a community license.
+
+84
+00:05:56.032 --> 00:05:59.090
+Narrator: Two bigger open-weight releases this week won't fit on either machine.
+
+85
+00:05:59.090 --> 00:06:06.210
+Narrator: Tencent's Hy four point one Flash is about two hundred twenty billion total parameters, and Ant Group's Ling three point three Flash is five hundred sixty billion.
+
+86
+00:06:06.210 --> 00:06:10.709
+Narrator: Both are mixture-of-experts models, and both need far more than sixty-four gigabytes, even at four-bit.
+
+87
+00:06:11.059 --> 00:06:20.209
+Narrator: And in the smart home: Home Assistant's December release adds a built-in M.C.P. server, so an A.I. app like Claude or ChatGPT can manage your setup, plus a preview of a more accurate wake word engine.
+
+88
+00:06:20.209 --> 00:06:24.920
+Narrator: Heads up, the full-control tool set makes changes without asking first, and there's a read-only option.
+
+89
+00:06:24.920 --> 00:06:31.188
+Narrator: Also, version twenty twenty-six point twelve point two is a critical security update that fixes vulnerabilities in its J.S.O.N. handling.
+
+90
+00:06:31.188 --> 00:06:33.155
+Narrator: If you run Home Assistant anywhere, update.
+
+91
+00:06:33.505 --> 00:06:35.298
+Narrator: Alright, let's recap your action items.
+
+92
+00:06:35.298 --> 00:06:38.287
+Narrator: One, push the latest i.O.S. and iPadOS update to managed devices.
+
+93
+00:06:38.287 --> 00:06:42.334
+Narrator: Two, if you have any Trellix H.X. appliances, patch them and take them off the internet.
+
+94
+00:06:42.334 --> 00:06:47.484
+Narrator: Three, in your client tenants, review Temporary Access Pass permissions and look for recently added app secrets.
+
+95
+00:06:47.484 --> 00:06:51.209
+Narrator: Four, update Home Assistant to twenty twenty-six point twelve point two or later.
+
+96
+00:06:51.209 --> 00:06:54.704
+Narrator: And five, if you want a weekend project, try Neutrino-two on the Mac Studio.
+
+97
+00:06:55.054 --> 00:06:56.170
+Narrator: That's your Daily Briefing.
+
+98
+00:06:56.170 --> 00:07:00.387
+Narrator: Stay warm this morning, enjoy that seventy degree New Year's Day, and I'll talk to you tomorrow, Chad!
