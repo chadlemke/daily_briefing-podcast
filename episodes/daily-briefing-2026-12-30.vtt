@@ -1,0 +1,397 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:00.793
+Narrator: Good morning, Chad!
+
+2
+00:00:00.793 --> 00:00:03.966
+Narrator: It's Wednesday, December thirtieth, and welcome back to your Daily Briefing.
+
+3
+00:00:03.966 --> 00:00:12.565
+Narrator: Today: fallout from the U.S. strikes on Cuba, a hacker walking off with Google's Gemini code, four new must-patch flaws from CISA, and a wild little reasoning model that might actually fit on your Mac mini.
+
+4
+00:00:12.915 --> 00:00:13.730
+Narrator: Let's start outside.
+
+5
+00:00:13.730 --> 00:00:16.868
+Narrator: The National Weather Service out of Fort Worth has a warming trend locked in.
+
+6
+00:00:16.868 --> 00:00:22.125
+Narrator: After a couple of frosty mornings, today clears out after a partly sunny start, with highs in the low sixties and a south breeze.
+
+7
+00:00:22.125 --> 00:00:24.407
+Narrator: Tonight, mostly clear and mild, lows in the mid forties.
+
+8
+00:00:24.407 --> 00:00:28.890
+Narrator: New Year's Eve tomorrow gets close to seventy and breezy, and New Year's Day looks sunny in the mid seventies.
+
+9
+00:00:28.890 --> 00:00:33.617
+Narrator: Our next real rain chance is Saturday night into Sunday morning, with showers likely and a slight chance of thunder.
+
+10
+00:00:33.617 --> 00:00:35.369
+Narrator: No watches or warnings posted for the area.
+
+11
+00:00:35.369 --> 00:00:42.460
+Narrator: One thing to keep in mind: Fox Four says all of North Texas is in drought, the metro is running more than eight inches below normal for the year, and fire danger is elevated.
+
+12
+00:00:42.460 --> 00:00:45.720
+Narrator: So if anybody at church is planning backyard fireworks, maybe keep a hose handy.
+
+13
+00:00:46.070 --> 00:00:47.880
+Narrator: Locally, a quieter news day, and that's fine.
+
+14
+00:00:47.880 --> 00:00:55.160
+Narrator: Fort Worth Weekly reports the historic Ridglea Theater, along with the Ridglea Room and Ridglea Lounge, had been listed for sale, with market expectations above ten million dollars.
+
+15
+00:00:55.160 --> 00:01:01.715
+Narrator: The owners, Jerry Shults and his daughter Amy Herrig, say they'll keep running the venues until further notice and are planning more events in twenty twenty-seven.
+
+16
+00:01:01.715 --> 00:01:04.651
+Narrator: Also on the calendar: the Texas Legislature gavels in on January twelfth.
+
+17
+00:01:05.001 --> 00:01:05.891
+Narrator: Okay, the headlines.
+
+18
+00:01:05.891 --> 00:01:06.780
+Narrator: The big one is Cuba.
+
+19
+00:01:06.780 --> 00:01:07.981
+Narrator: Before dawn on Monday, U.S.
+
+20
+00:01:07.981 --> 00:01:10.515
+Narrator: F thirty-five fighters struck a naval shipyard in Havana.
+
+21
+00:01:10.515 --> 00:01:15.762
+Narrator: President Trump said the target was a Cuban drone and missile program that posed a direct threat to the U.S. homeland.
+
+22
+00:01:15.762 --> 00:01:21.765
+Narrator: The Associated Press notes the administration hasn't provided evidence of those capabilities, and Cuba denies having offensive weapons.
+
+23
+00:01:21.765 --> 00:01:23.766
+Narrator: Cuba's president says one person was injured.
+
+24
+00:01:23.766 --> 00:01:27.145
+Narrator: Havana cut its remaining diplomatic ties and ordered American diplomats out.
+
+25
+00:01:27.145 --> 00:01:29.547
+Narrator: The president told N.B.C. there could be more strikes.
+
+26
+00:01:29.547 --> 00:01:35.861
+Narrator: Reaction abroad has been mostly critical, including from Russia, China, Mexico, Brazil and France, while Colombia's president backed the move.
+
+27
+00:01:35.861 --> 00:01:36.216
+Narrator: The U.N.
+
+28
+00:01:36.216 --> 00:01:38.040
+Narrator: Security Council was set to meet Tuesday.
+
+29
+00:01:38.040 --> 00:01:46.355
+Narrator: Practical stuff: the U.S. embassy told Americans in Cuba to shelter in place, the F.A.A. barred U.S. airlines from Cuban airspace for now, and American Airlines canceled its Cuba flights.
+
+30
+00:01:46.705 --> 00:01:48.667
+Narrator: Second, a changing of the guard in Washington.
+
+31
+00:01:48.667 --> 00:01:53.830
+Narrator: The new Congress convenes this Sunday, January third, at noon Eastern, with Democrats taking majorities in both chambers.
+
+32
+00:01:53.830 --> 00:01:58.609
+Narrator: Chuck Schumer returns as Senate Majority Leader, and Hakeem Jeffries is expected to become Speaker of the House.
+
+33
+00:01:58.609 --> 00:02:02.534
+Narrator: Also Friday, Mike Waltz, currently the U.N. ambassador, becomes White House press secretary.
+
+34
+00:02:02.884 --> 00:02:10.671
+Narrator: Third, overseas: the Kremlin confirmed Russia and Ukraine will each hand over seven hundred prisoners of war today and tomorrow, an outcome of U.S.-brokered talks in November.
+
+35
+00:02:11.021 --> 00:02:11.603
+Narrator: Now the money.
+
+36
+00:02:11.603 --> 00:02:15.305
+Narrator: Stocks slipped for a second straight day Tuesday, mostly on another pullback in big tech.
+
+37
+00:02:15.305 --> 00:02:19.714
+Narrator: The Dow lost about twenty-six points, basically flat, to close near fifty thousand four hundred fifty-six.
+
+38
+00:02:19.714 --> 00:02:24.164
+Narrator: The S and P five hundred fell three tenths of a percent to about seven thousand three hundred ninety-three.
+
+39
+00:02:24.164 --> 00:02:27.741
+Narrator: The Nasdaq dropped six tenths of a percent and closed just under twenty-five thousand.
+
+40
+00:02:27.741 --> 00:02:28.947
+Narrator: Chip stocks led the way down.
+
+41
+00:02:28.947 --> 00:02:34.063
+Narrator: Micron fell about four and a half percent after the Pentagon pulled a Chinese memory rival off its military-companies list.
+
+42
+00:02:34.063 --> 00:02:37.848
+Narrator: Alphabet fell about one and a half percent on that Gemini breach, more on that in a second.
+
+43
+00:02:37.848 --> 00:02:40.593
+Narrator: Moderna jumped nearly seven percent after winning a patent appeal.
+
+44
+00:02:40.593 --> 00:02:45.085
+Narrator: The number to watch is the ten-year Treasury yield, sitting just above five percent, at five point zero six.
+
+45
+00:02:45.085 --> 00:02:50.534
+Narrator: Gold futures settled around three thousand six hundred dollars an ounce on Monday, down more than one percent on a stronger dollar.
+
+46
+00:02:50.534 --> 00:02:54.568
+Narrator: Today's big event: the Federal Reserve releases the minutes from its December meeting at two p.m.
+
+47
+00:02:54.568 --> 00:02:56.107
+Narrator: Eastern, that's one o'clock our time.
+
+48
+00:02:56.457 --> 00:02:59.525
+Narrator: Alright, here's the one you'll want to think about as a security guy.
+
+49
+00:02:59.525 --> 00:03:05.660
+Narrator: Google disclosed in a regulatory filing that an attacker copied code from two Gemini models, called Gemini 4 Hydrogen and Gemini 4 Carbon.
+
+50
+00:03:05.660 --> 00:03:09.661
+Narrator: The intrusion happened on Christmas Eve and Christmas Day, in a cloud testing environment.
+
+51
+00:03:09.661 --> 00:03:12.506
+Narrator: The way in was a vulnerability involving an employee credential.
+
+52
+00:03:12.506 --> 00:03:20.286
+Narrator: Google says it found no evidence that customer, user or training data was accessed, that its unreleased models weren't compromised, and that it's working with law enforcement.
+
+53
+00:03:20.286 --> 00:03:25.088
+Narrator: Why it matters to you: even Google got popped through one credential into a test environment over a holiday.
+
+54
+00:03:25.088 --> 00:03:27.533
+Narrator: That's exactly the pattern to hunt for in your tenants.
+
+55
+00:03:27.533 --> 00:03:33.846
+Narrator: Test and dev environments with production-grade access, holiday weekends with thin monitoring, and identities that nobody is watching closely.
+
+56
+00:03:33.846 --> 00:03:36.424
+Narrator: Worth a quick look at your sign-in logs from the holidays.
+
+57
+00:03:36.774 --> 00:03:38.479
+Narrator: Which brings us to threats and C.V.Es.
+
+58
+00:03:38.479 --> 00:03:45.882
+Narrator: CISA added four actively exploited vulnerabilities to its Known Exploited Vulnerabilities catalog on Tuesday, and the federal due date is this Friday, January first.
+
+59
+00:03:45.882 --> 00:03:47.946
+Narrator: They are: a file-exposure flaw in the G.L.P.I.
+
+60
+00:03:47.946 --> 00:04:02.437
+Narrator: I.T. service management platform, a code-injection bug in G.L.P.I.'s generic object plugin that's been chained into unauthenticated remote code execution, a weak built-in admin credential in CAREL boss supervisors, which run refrigeration and H.V.A.C. controls, and a critical code-generation flaw in the Nu HTML validator.
+
+61
+00:04:02.437 --> 00:04:03.649
+Narrator: That last one is the story.
+
+62
+00:04:03.649 --> 00:04:16.436
+Narrator: The Hacker News reports attackers used it against the World Wide Web Consortium, the W three C, on December nineteenth and twentieth, then moved laterally for thirty-two hours using SSH keys and passwords they found lying around, and reached config management, backups and source code.
+
+63
+00:04:16.436 --> 00:04:20.967
+Narrator: Patch-first order: if you or any client runs G.L.P.I., update it and the generic object plugin today.
+
+64
+00:04:20.967 --> 00:04:25.857
+Narrator: If you've got building controls from CAREL anywhere, including on a church campus, get them off the internet.
+
+65
+00:04:25.857 --> 00:04:30.568
+Narrator: And the W three C lesson is the same one as Google's: stored credentials turn one bug into a full breach.
+
+66
+00:04:30.568 --> 00:04:35.593
+Narrator: Quick hit: Bloomberg reports a wave of cyberattacks in Singapore has exposed millions of people's personal data.
+
+67
+00:04:35.943 --> 00:04:38.242
+Narrator: On the A.I. desk, one item lands close to home for us.
+
+68
+00:04:38.242 --> 00:04:41.988
+Narrator: Anthropic disabled a module in Claude Desktop called Umber Finch after users flagged it.
+
+69
+00:04:41.988 --> 00:04:51.737
+Narrator: SiliconANGLE reports it ran on a subset of Windows, Mac and Linux installs and collected over a hundred thirty data points about the machine, things like time zone, network setup, proxy ports, and Secure Boot and T.P.M. settings.
+
+70
+00:04:51.737 --> 00:04:56.419
+Narrator: Anthropic says it was built to catch account farms and people reselling access, and that it didn't read chats.
+
+71
+00:04:56.419 --> 00:04:58.250
+Narrator: An update reverted it on the twenty-eighth.
+
+72
+00:04:58.250 --> 00:05:01.783
+Narrator: If Claude Desktop is on any managed machines, make sure those installs are current.
+
+73
+00:05:01.783 --> 00:05:06.551
+Narrator: Also from The Information: Anthropic will keep Opus five point six A.P.I. usage data for thirty days by default.
+
+74
+00:05:06.901 --> 00:05:08.416
+Narrator: Now, local A.I. for your hardware.
+
+75
+00:05:08.416 --> 00:05:15.011
+Narrator: Fermion Research released Neutrino two, a twenty-six point four billion parameter reasoning model squeezed down to a four point eight gigabyte file.
+
+76
+00:05:15.011 --> 00:05:23.744
+Narrator: The New Stack reports it used about six point three gigabytes of RAM at a full hundred and thirty-one thousand token context, and ran around forty-four tokens a second on a fanless M5 MacBook Air.
+
+77
+00:05:23.744 --> 00:05:30.473
+Narrator: The company says it keeps nearly ninety-nine percent of its parent model's benchmark scores, with the biggest drop on graduate-level science questions.
+
+78
+00:05:30.473 --> 00:05:33.102
+Narrator: For you: the Mac Studio runs it with tons of room to spare.
+
+79
+00:05:33.102 --> 00:05:37.379
+Narrator: On paper it even fits on the Mac mini alongside Homebridge, which is wild for a model this size.
+
+80
+00:05:37.379 --> 00:05:37.914
+Narrator: Two caveats.
+
+81
+00:05:37.914 --> 00:05:44.464
+Narrator: It uses its own custom Metal kernels and its own server, not Ollama or a standard GGUF, and testing was on M5, so expect slower speeds on your M1s.
+
+82
+00:05:44.464 --> 00:05:51.015
+Narrator: And the license is free for personal use, but commercial use needs registration or a paid license, so it's a home-lab toy, not a church deployment.
+
+83
+00:05:51.015 --> 00:05:53.822
+Narrator: On the smart home front, nothing new this week worth your time.
+
+84
+00:05:54.172 --> 00:05:55.095
+Narrator: Big tech quick hits.
+
+85
+00:05:55.095 --> 00:06:02.850
+Narrator: The Financial Times says Amazon, Alphabet, Meta, Microsoft and Oracle are expected to spend about one point two trillion dollars combined on capital spending next year.
+
+86
+00:06:02.850 --> 00:06:08.574
+Narrator: Reuters reports Google expects to match Nvidia's A.I. chip production volumes at contract chipmakers in twenty twenty-seven.
+
+87
+00:06:08.574 --> 00:06:13.698
+Narrator: Sony is telling PlayStation users about a privacy policy change that lets their data be used for A.I. training.
+
+88
+00:06:13.698 --> 00:06:19.191
+Narrator: And Notebookcheck reports what appears to be the Windows three point one source code showed up on the Internet Archive.
+
+89
+00:06:19.191 --> 00:06:20.022
+Narrator: Nostalgia, anyone?
+
+90
+00:06:20.372 --> 00:06:21.746
+Narrator: Let's recap your action items.
+
+91
+00:06:21.746 --> 00:06:26.554
+Narrator: One: patch G.L.P.I. and its generic object plugin, and pull any CAREL building controls off the internet.
+
+92
+00:06:26.554 --> 00:06:27.791
+Narrator: Federal deadline is Friday.
+
+93
+00:06:27.791 --> 00:06:31.867
+Narrator: Two: review holiday sign-in logs and stored credentials, especially in test environments.
+
+94
+00:06:31.867 --> 00:06:34.294
+Narrator: That's the lesson from both Google and the W three C.
+
+95
+00:06:34.294 --> 00:06:36.904
+Narrator: Three: make sure any Claude Desktop installs are updated.
+
+96
+00:06:36.904 --> 00:06:41.209
+Narrator: And four: watch the Fed minutes at one o'clock our time, with the ten-year above five percent.
+
+97
+00:06:41.559 --> 00:06:42.429
+Narrator: That's your briefing.
+
+98
+00:06:42.429 --> 00:06:46.572
+Narrator: Stay warm this morning, enjoy that seventy-degree New Year's Eve, and I'll catch you tomorrow, Chad.
+
+99
+00:06:46.572 --> 00:06:47.276
+Narrator: Have a great day!
